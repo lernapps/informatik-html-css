@@ -59,6 +59,16 @@
       "competencies": [
         "css"
       ]
+    },
+    {
+      "path": "webseite/trennen/",
+      "title": {
+        "de": "Inhalt und Darstellung trennen",
+        "en": "Separating content from presentation"
+      },
+      "competencies": [
+        "css"
+      ]
     }
   ]
 }
