@@ -31,6 +31,16 @@
       ]
     },
     {
+      "path": "webseite/grundgeruest/",
+      "title": {
+        "de": "Das Grundgerüst",
+        "en": "The basic structure"
+      },
+      "competencies": [
+        "html-grundgeruest"
+      ]
+    },
+    {
       "path": "webseite/attribute-und-links/",
       "title": {
         "de": "Attribute und Links",
