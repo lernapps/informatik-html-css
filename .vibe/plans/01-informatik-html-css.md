@@ -458,9 +458,9 @@ coding, Herkunft im Kopf, CC BY 4.0).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -489,12 +489,23 @@ coding, Herkunft im Kopf, CC BY 4.0).
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit bis zum Checkpoint „publish“: Recherche, Plan und Musterseite bestätigt; ganze App fachlich und als Lernende
+geprüft, Selbsteinschätzung drin, Vorschau-PR offen. Veröffentlichen, Merge und Eintrag macht der Orchestrator, nicht
+diese Sitzung (Auftrag).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3 (Antworten des Orchestrators als Auftraggeber): Plan bestätigt (Geschichte Schulfest, GeteilteAnsicht mit eigenem
+Parser); Musterseite angenommen, die anderen Seiten folgen ihr; Nachträge zu app-templates 0.33 (`@code html`,
+umbrechender Inline-Code) und „Veröffentlichen mit beiden Prüfern über die ganze App melden“. Dazu vor dem Plan eine
+Erlaubnis für `npx`.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Typische Fehler der Lernenden je Seite: aus den Quellen geschätzt, dann durch die fachliche Prüfung korrigiert.
+- Musterseite `attribute-und-links` statt `syntaxfehler` gewählt (vom Orchestrator angenommen).
+- Kein `generated`: die Übungen sind feste Fragen, die Werkstatt liefert das freie Schreiben.
+- Hausregel „jedes li und p bekommt ein End-Tag“: in HTML erlaubt wegzulassen; die App verlangt es als Regel der 9b.
+- Selbsteinschätzung: zwei Schritte je Kapitel, 14 Aufgaben; Aufgaben mit Bezug auf Bens Entwurf nur mit Material.
+- Suchbegriffe für den Eintrag (HTML, CSS, Webseite, Syntax, Klasse 9): nicht gefragt, Eintrag ist nicht mein Auftrag.
+- Lücke der Skills: Das Werkstatt-Prüfskript prüft HTML-Lösungen nicht → eigene Live-Prüfung mit Playwright.
