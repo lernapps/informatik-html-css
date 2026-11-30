@@ -1,5 +1,5 @@
 {
   "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li><img src=\"waffel.svg\" alt=\"Eine Waffel\"> Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n</ul>\n<a href=\"flohmarkt.html\"><p>Um 16 Uhr beginnt der Bücherflohmarkt.</p></a>\n",
   "css": "",
-  "meldung": "Im Absatz soll ein Link"
+  "meldung": "Der Linktext ist das"
 }

@@ -6,8 +6,8 @@
     "en": "A link and a picture for the school fair"
   },
   "task": {
-    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. Im ersten Listenpunkt steht vor „Waffel“ das Bild waffel.svg, mit einem Alternativtext für alle, die das Bild nicht sehen. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
-    "en": "Add two things to the school fair page. 1. In the first list item, the picture waffel.svg comes before “Waffel”, with an alt text for everyone who cannot see the picture. 2. In the last paragraph, the word “Bücherflohmarkt” becomes a link to the page flohmarkt.html."
+    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. In den ersten Listenpunkt kommt das Bild waffel.svg mit dem Alternativtext „Eine Waffel“. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
+    "en": "Add two things to the school fair page (it is in German). 1. The picture waffel.svg goes into the first list item, with the alt text “Eine Waffel” (a waffle). 2. In the last paragraph, the word “Bücherflohmarkt” (book sale) becomes a link to the page flohmarkt.html."
   },
   "world": {
     "type": "html",
@@ -30,11 +30,11 @@
         {
           "selektor": "img",
           "attribut": {
-            "alt": "*"
+            "alt": "Eine Waffel"
           },
           "meldung": {
-            "de": "Das Bild braucht das Attribut alt mit einem Text, der sagt, was zu sehen ist.",
-            "en": "The picture needs the attribute alt with a text that says what can be seen."
+            "de": "Das Bild braucht das Attribut alt mit dem Text „Eine Waffel“.",
+            "en": "The picture needs the attribute alt with the text “Eine Waffel”."
           }
         },
         {
@@ -56,20 +56,20 @@
         },
         {
           "selektor": "p a",
-          "attribut": {
-            "href": "flohmarkt.html"
-          },
-          "meldung": {
-            "de": "Im Absatz soll ein Link <a> mit href=\"flohmarkt.html\" stehen.",
-            "en": "The paragraph should have a link <a> with href=\"flohmarkt.html\"."
-          }
-        },
-        {
-          "selektor": "p a",
           "text": "Bücherflohmarkt",
           "meldung": {
             "de": "Der Linktext ist das, worauf man klickt: nur das Wort „Bücherflohmarkt“ steht zwischen <a …> und </a>.",
             "en": "The link text is what you click: only the word “Bücherflohmarkt” goes between <a …> and </a>."
+          }
+        },
+        {
+          "selektor": "p a",
+          "attribut": {
+            "href": "flohmarkt.html"
+          },
+          "meldung": {
+            "de": "Im Absatz soll ein Link <a> stehen. Sein Ziel steht im Attribut href: href=\"flohmarkt.html\".",
+            "en": "The paragraph should have a link <a>. Its target goes in the attribute href: href=\"flohmarkt.html\"."
           }
         },
         {

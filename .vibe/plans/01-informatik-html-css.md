@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2, explainer-readable-without-js: 1, usable-at-360px: 1 }
+failedChecks: { checks-pass: 3, explainer-readable-without-js: 1, usable-at-360px: 1 }
 ---
 
 # Plan: informatik-html-css, first version
