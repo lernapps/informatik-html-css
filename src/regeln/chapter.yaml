@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Regeln einer Sprache
+  en: Rules of a language
+summary:
+  de: Computersprachen haben feste Schreibregeln und eine Bedeutung. Du findest Fehler in Bens Entwurf und behebst sie.
+  en: Computer languages have fixed rules for writing and a meaning. You find the mistakes in Ben's draft and fix them.
+pages: [quelltext, syntax-und-semantik, syntaxfehler]

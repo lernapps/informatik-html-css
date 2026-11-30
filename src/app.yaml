@@ -14,7 +14,7 @@ intro:
     (syntax) and a meaning (semantics), find mistakes in source code and build a page with HTML and CSS. You can write
     and try it out in the programming workshop. For years 9 and 10.
 languages: [de, en]
-chapters: [webseite]
+chapters: [regeln, webseite]
 tasks: { start: first }
 sources:
   - title:

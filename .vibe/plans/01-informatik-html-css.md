@@ -416,14 +416,15 @@ coding, Herkunft im Kopf, CC BY 4.0).
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite webseite/attribute-und-links: GeteilteAnsicht (Komponente, Test, nojs), Bilder (Piktogramme aus coding), Chat, 4–5 Übungen mit eigenen Hinweisen, Challenge schulfest-links mit scripts/challenges.mjs (Lösung, abgeleitete falsche Lösungen, Link); zeigt das Muster aller Seiten
+- [x] Musterseite webseite/attribute-und-links: GeteilteAnsicht (Komponente, Test, nojs), Bilder (Piktogramme aus coding), Chat, 4–5 Übungen mit eigenen Hinweisen, Challenge schulfest-links mit scripts/challenges.mjs (Lösung, abgeleitete falsche Lösungen, Link); zeigt das Muster aller Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite regeln/quelltext (Recap textbasierte-programmierung) mit klasse-9b.svg und Vorstellung der Figuren
-- [ ] Seite regeln/syntax-und-semantik mit Chat-Sätzen sortieren, GeteilteAnsicht und 4 Übungen
-- [ ] Seite regeln/syntaxfehler mit Fehlerzeile finden, Meldungen deuten und Challenge schulfest-reparieren (+ #html-1, #html-2)
+      Creator: Orchestrator: Musterseite attribute-und-links ist angenommen, die übrigen Seiten folgen diesem Muster. Gut: Fehlerzeile ohne verratende Farben.
+- [x] Seite regeln/quelltext (Recap textbasierte-programmierung) mit klasse-9b.svg und Vorstellung der Figuren
+- [x] Seite regeln/syntax-und-semantik mit Chat-Sätzen sortieren, GeteilteAnsicht und 4 Übungen
+- [x] Seite regeln/syntaxfehler mit Fehlerzeile finden, Meldungen deuten und Challenge schulfest-reparieren (+ #html-1, #html-2)
 - [ ] Seite webseite/grundgeruest mit Gerüst ordnen, Verschachtelung und Challenge flohmarkt-grundgeruest im Dokument-Modus (+ #html-3, #html-4, #html-9)
 - [ ] Seite webseite/css mit Vorhersagen, Selektor zuordnen und Challenge schulfest-gestalten (+ #html-7)
 - [ ] Seite webseite/trennen mit Inhalt/Darstellung, zwei Stilen und Challenge schulfest-ein-stil mit verdeckten Seiten (+ #html-8); Rückblick
