@@ -67,7 +67,7 @@ The element link in the head connects the page to stil.css. You cannot click on 
 </head>
 ```
 
-That brings three things. First: one style file applies to many pages. Second: the same page can look different on a phone, when printed or in another style, without the HTML changing. Third: a screen reader reads out the meaning, not the look. That is why Ben's heading for the prices was wrong, even though it looked big.
+That brings three things. First: one style file applies to many pages. Second: the same page can look different on a phone, when printed or in another style, without the HTML changing. Third: the HTML stays built by meaning, and a screen reader reads out the meaning, not the look. That is why Ben's heading for the prices was wrong, even though it looked big.
 
 ### The same page, two styles
 
@@ -131,11 +131,11 @@ You can now tell syntax from semantics, find syntax errors with the help of the 
 
 ### Exercise wohin-link
 
-- Task: Where does `&lt;link rel="stylesheet" href="stil.css">` belong?
+- Task: Where does `&lt;link rel="stylesheet" href="stil.css">` usually go?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ in the head – It is a detail about the page and cannot be seen on it.
-  - ✗ in the body – The body holds what you see. You do not see the reference to the style file.
+  - ✗ in the body – It is allowed there, but the body holds what you see. You do not see the reference to the style file, so it usually goes in the head.
   - ✗ in the file stil.css – stil.css only holds CSS rules. HTML does not go there.
 - Solution: in the head
 - Explanation: The head holds details for the browser, including where the look is.

@@ -45,7 +45,7 @@ Mit Attributen gibst du einem HTML-Element mehr Angaben: wohin ein Link führt u
 
 **Mia:** Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?
 
-**Lea:** Und vor die Waffel in der Liste soll unser Waffel-Bild.
+**Lea:** Und unter „Unsere Stände“ soll unser Waffel-Bild.
 
 **Selin:** Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.
 
@@ -75,9 +75,9 @@ Element img mit den Attributen src und alt, ohne End-Tag:
 
 ### Die Schulfest-Seite mit Link und Bild
 
-Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild erscheint als Rahmen mit seinem Alternativtext.
+Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite. In dieser Ansicht erscheint das Bild als Rahmen mit seinem Alternativtext.
 
-Interaktiv: Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.
+Interaktiv: Links Selins Quelltext der Schulfest-Seite. In Zeile 5 und 6 steht das Bild (Element img mit src „waffel.svg“ und alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, unter „Unsere Stände“ das Bild „Eine Waffel“, die Liste der Stände und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.
 
 **Merke: Hausregel der Werkstatt**
 
@@ -99,7 +99,7 @@ HTML erlaubt einfache Werte ohne Anführungszeichen. Die Programmierwerkstatt ve
 
 In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.
 
-- [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU)
+- [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVfNbttGEH6VwZ6SgpIioy1aQhbgIEYRoIeijhEgsQ9LckguuJxVd5eWfyBA6HPYOQU59RF885voSYpZitSPFRjtRRC43J2Zb77vm-WdyI2tpRfxOBIqE7FwadnoHJ0faEWVE5HwymsU8Z3IUMTid0UVNJTBW6UzyJ8eLWTSwVm3TUQCScTiBHg_SMpAwkylvrEIubHgSwSXlsZoyKWyYhEJL13VBzi1xdNXukXIFG6OHZyh8ghNDbdzVPBOUYFDGA_hnbJYeWjIow1bnu4TtC4trco9rJZfzsmhRTjzT18pw9XyHipT1x5QEaAqkNDCSeKkv4VaeciwbkubyzxHPXRXRSiXn59oj5akV1cer8Php4oQPoY3V8v7IRwN4X0NGv2tR-qOnSubBZA-Ght2vX16TEu0uTZlLW3lOSlOJ2B721hoi-3Xh6Wv9bBHNsvAzw34UlHhwJt9SGEmC4RXyoNyoAh-Q1tLeh3g-lMVpYcEtZmHbSXKTFEBq-X9PlAPUBh03D1pZWHlrASTg_IOzJxgrnwZTuh6u4UXN52XpPawRup-B6kHeCXDBo2vW9AobNDS-U24KDybG5vxAc9Be4BXiTEVOKnxNSSYmjrkG4i3hiVAsQ_kIhJzY3XGnPM3M2YdL4hIXKF1ylCQQ2ooVwW_ExZjMSnH056QkKGFX5PJqBxPL2gym57J2nlZRDD-ERLlYPwLnJd2Mprxcnk03YV3MiqPeKHR0wsCmGg1bcGBo-inN7D6-5_JSKt-7UzmHsa7K5NR2DyZTc9rGP_M0SDBQhG1ye0DNmxzEZFInROxEJFIUNqEuUYbCNDOpfXoRfz5TjjUWHljRSy0AlUXIhKSbmWpRfwmEjXqrKGi1-476VrxOI-lh6Awwnqts04QEZBK22XO83flPPbs_rBFqcA_Rd-hYARkwiGBOcr5oVgsop2cZ13K3luVNJ4TdTYVsdiwldmwX8d56yZod90kx1K3xrFW9mQ23TWNiaqLafALZ9Pji60wF6Iv8e2--qKdCvnQZ-pqD5YHD2aZ18o5RcVzCJ4DILVnm93o8RACfScTKxtuFvvXyfqUIOyu7g-HrfBQPwkxc60zrE9qPaKv9rBZfLeoNRHHz9M_deCM1lAgySZ0LBQjmzx0tfVXh4q287QIrjQNF42A1zL1-gYMbfI31HvK85waDVptZXUUCS5HxOIHcQBfhS3x2zxVabGdbH80VHkM6AZkEyyl9riTaGB7l2uFOAuS4JmgPNZujSdeH1SEFH1i-w5xKM8gUE7pmsdJ4EHEnsxQ1pKg0iqtfAzU2BdnXOsKt3Pl0hIJJhJWy2-tXCYjOd0rkU28jQrzUnq4MQ2kHC0GQ_rmxeEQ3CNBP8etWLKPdRiZbaGUFnMRi93pcUgs7-vOEEIz-1E-kdNQM9KQKUfwSaHuvLHeyIkDxeH3-GIv3JZtBCX1LrHufimvsBt5EzkdwntmgrQF-t4-dwX3QrB9WOR_FVqo_H8KLZSxp7LLBd8QjdGJuRbx5077IhJBbjNxGQnnpfUipkZrflwr70R8x_vQ8d_Pl5FIS0wr_i_cDXl5PTCViERm6sFMOuf5mFJReLurjY2-61HftTOONfjAk55FetzfDj-iDePohPKnx9I2VLhbVMz0ONj32rlXy28Xgm2v-7_h_Qlt9Wm7e2aGxLe0cL8I6j7uL1lXUjfIL_7VGC-9MgTcUfdiUG50qLOdLSxu7p9GtOjgVGON5GM4dcDqq3jtlDKufMgPK0n0vQm_Zn3Msyxkwdrj60dfahcTJFwZlQF24ZSHUjogA6k2bl000xpSSeA8l_3dK8GhgIvLSFwpnIu4tb1IJDINnxuN1T2PR4raLyFVDVgKg9S50RwTxwQe9V0ZNJS1H0ajrpKDO5Fe2LyIhJYJbhL41Ninx3T7-r9afjnp2cAkY2W51fK-v0fIdPeeu1re9ztcIIhutzyIxWLxLw)
 - Zum Üben: [Webseite 5: Ein Link](https://lernapps.net/coding/app/#html-5) und [Webseite 6: Ein Bild](https://lernapps.net/coding/app/#html-6)
 
 **Ali:** Link und Waffel sitzen. Aber die Preise gehen in dem ganzen Text unter.
@@ -164,7 +164,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 
 ### Aufgabe guter-alternativtext
 
-- Aufgabe: Lea baut dieses Bild vor „Waffel 2,50 €“ ein. Welche Alternativtexte sind gut?
+- Aufgabe: Lea setzt dieses Bild unter die Überschrift „Unsere Stände“. Welche Alternativtexte sind gut?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ `alt="Eine Waffel"` – Kurz, und sagt, was zu sehen ist.
@@ -172,5 +172,5 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
   - ✗ `alt="waffel.svg"` – Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand.
   - ✗ `alt="Bild"` – Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt.
 - Lösung: `alt="Eine Waffel"`; `alt="Waffel in Herzform"`
-- Erklärung: Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.
+- Erklärung: Ein guter Alternativtext beschreibt kurz, was zu sehen ist. Stünde daneben schon „Waffel“, wäre alt="" (leer) richtig.
 - Link: [../?via=tutor#guter-alternativtext](../?via=tutor#guter-alternativtext)

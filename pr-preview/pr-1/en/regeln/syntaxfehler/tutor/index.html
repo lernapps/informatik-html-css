@@ -64,10 +64,10 @@ direkt in einer Liste &lt;ul&gt; oder &lt;ol&gt;.
 </ul>
 <p>Always fix one mistake after the other, and check again afterwards: one mistake can cause more messages that disappear with it. When a message is gone, the next one may come.</p>
 <p><strong>Remember: The browser forgives, the workshop does not</strong></p>
-<p>A browser shows a page even with many syntax errors. It repairs them by fixed rules, often not the way you want. The programming workshop reports them to you. It is even stricter than HTML: its workshop rule asks you to close every element, including p and li.</p>
+<p>A browser shows a page even with many syntax errors. It repairs them by fixed rules, often not the way you want. The programming workshop reports them to you. It is even stricter than HTML: its workshop rule asks you to close every element that has a closing tag, including p and li.</p>
 <h3>Ben&#39;s whole draft</h3>
-<p>Ben&#39;s draft has three syntax errors. Look at what the browser makes of it. The marked line is to blame for almost everything being big and bold.</p>
-<p>Interactive: On the left Ben&#39;s source code in nine lines. Line 1 is marked: the heading starts with h1 but ends with /h2. In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing. On the right the page: because h1 is never closed, almost everything is big and bold, including the list and the paragraphs.</p>
+<p>Ben&#39;s draft has three mistakes: two syntax errors and one break of the workshop rule. Look at what the browser makes of it. The marked line is to blame for almost everything being big and bold.</p>
+<p>Interactive: On the left Ben&#39;s source code in nine lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1. In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing. On the right the page: because h1 is never closed, almost everything is big and bold, including the list and the paragraphs.</p>
 <h3>Practice</h3>
 <ul>
 <li><p>Exercise <code>meldung-reparatur</code> (below)</p>
@@ -82,7 +82,7 @@ direkt in einer Liste &lt;ul&gt; oder &lt;ol&gt;.
 <h3>Repair it yourself in the workshop</h3>
 <p>In the programming workshop (a web page of lernapps.net) you repair Ben&#39;s draft yourself. A target picture shows what the page should look like.</p>
 <ul>
-<li><a href="https://lernapps.net/coding/en/app/?c=tVZLjhs3EL1KgZt80JKsyQdJQxBgx3YcxHYMawwDtmfBblY3CbHJBos9mg8ECDnHTFZe5gjezU10koCkpGlpJjGy8EZoiMVivapXr-qSVdY13LN8nDElWM6olJ2ukPzAYcudQoeGZcwrr5Hll0wgy9kjNARPjF90roI9OzQsZ6-x5crBIzRfEQjHK8-WGfOc5n0PILkHoRBmuydnqDwCNzVW4ccM4TcDhMpgA8-OXzwH8ljO0UCNhncgHCqYnRvPzyqUGt0QHrubT-Uc1qu_XrmbTxWa9eoqh8cK4QVq0ZkaDBrjIfiEd6g0QmcECDTwq-uMGMLrLZxoY-Bp9AyGlxIENsCNCFgzKBSBiH42YXdECqWHhUIQnOCdQl0oLYbbvCTQBOS58yjASwQqpbUaqpCwltc4hGeKEthgime89PocvHSIQBEroHPW0RBeOSSC9erqF4nlfL26zqPLBol4jWB4gwQcdIiRm_SeQ07WJJjKgTWY3AGvPLpoYr1EB53xSsO57VJcoK2dE2g1x2jkuavRQ6tK3zkchgIvrNMiVNift6HG0jeaZewUHSlrIsVKaypVB5t4mLOJHE939QeBDn4uJiN5NP1gJu10xhvyvM5g_H1M9_gneCPdZNSG405PPxiAiVbTt7yqUMNR9sMDWP_592Sk1e5sxisP4-1J7-D3rpRo4Ch70L80GUW_k3b6poHxj-E9KLBWgTQhvAl5Z009fXTzqZToKm1lw93cD1NULGMlEcsZy1iB3BWBGuY2GRcK9efhj78U_NEXwz8ZbQ7uJGKZMXSLwHjP8veXjFDj3FsXkjIO0oJnnuXsMA0sY01q2Z1ohDa-uSrQUSmdqjyQ1Tq1ckgkNMrHFj3GMx8k4NDlenUV1WTXkMcSQSIXytRA0nZaQBFaJblbKC8T15O_q7v-rodsucz2MHUatGIZ4-aCS83y73YIv_0XSM8VeUxYoqK96szcI0heoMkhFTeDWMigValuexi0Ir8FIPkpbuRCeWzowAPvebg39Nx4OSil0uLr77_p4Xjw2eB7otyHkEVBVM1dPbw39H3FixAy4ATK3K87BxhaSDy8JdYhU--pwsvORcV-a10kzuGVSJwAUZldA4RZJP8L3R8mokBYWCcCfe56ve6xruf6f-Htlejos1RLk6pwvCulByUdwsUCFTws6Oajv0CYtKmNQgvt1SnOAIMoCJQn8AsLLXe8dryVFK-ldon3lsuTZZj41urCnrH8fer0EGsXVDA2yKZOJ-GLO89y02kdzhrlieWXwQFS-Hx_krEyjLjwzdIQHNg5y5iwzaDlRD64kcpE6w3e5wop7hfbyR_5mcMLbkrZcJ2WidTLmyHf2woEP7VueLvRcLE3W0vusOq0Ps-BbINehVEbDNIwVRQna5y8BVY2TchNYLMAd3DM69jOT4yI37FXwiJCqMPXS96EBeiJMj0Tv1lKZqV0Nx9r8k6VMoeo3Xvlsi2aoGqe17vRX2pL2_82KoFAvEmbwhAeHliE3YE0p9sHlicZO1W4YHkiWsYKXsalrnN6R7SRMmmrVPNBmHODkmjksEZtRtTb1kbbgO-9gOb-O8uMaV7g7XPvurTzXXRuw-8g_b07UCkj4ia4W8R4OQdvYwIisderq6fKpDnQ37HWq2u2XC7_AQ">Open the task “Repair Ben&#39;s draft”</a></li>
+<li><a href="https://lernapps.net/coding/en/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A">Open the task “Repair Ben&#39;s draft”</a></li>
 <li>For practice: <a href="https://lernapps.net/coding/en/app/#html-1">Web page 1: Repair the recipe</a></li>
 </ul>
 <p><strong>Ben:</strong> No more messages! My page works.</p>
@@ -92,7 +92,7 @@ direkt in einer Liste &lt;ul&gt; oder &lt;ol&gt;.
 <li>Task: The message names line 5. In which line must Ben change something?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ Line 4 – At the end of line 4 there is <code>&amp;lt;li&gt;</code> instead of <code>&amp;lt;/li&gt;</code>. So the first list item is still open when line 5 starts.</li>
+<li>✓ Line 4 – At the end of line 4 there is <code>&amp;lt;li&gt;</code> instead of <code>&amp;lt;/li&gt;</code>. So a new, empty list item starts there. HTML allows that, the workshop rule does not.</li>
 <li>✗ Line 5 – Line 5 is written correctly. This is just where the program notices that something does not fit.</li>
 <li>✗ Line 6 – The closing tag closes the list from line 3. That is right.</li>
 </ul>
@@ -105,7 +105,7 @@ direkt in einer Liste &lt;ul&gt; oder &lt;ol&gt;.
 <ul>
 <li>Task: Which repair fits which message from the workshop?</li>
 <li>Answer format: match each item on the left with one on the right</li>
-<li>Solution: Line 1: <code>&amp;lt;/h2&gt;</code> does not match <code>&amp;lt;h1&gt;</code> from line 1. – replace &lt;/h2&gt; with &lt;/h1&gt;; Line 9: <code>&amp;lt;/p&gt;</code> comes too early. First <code>&amp;lt;strong&gt;</code> must be closed with <code>&amp;lt;/strong&gt;</code>. – put &lt;/strong&gt; before &lt;/p&gt;; Line 4: in the tag <code>&amp;lt;a&gt;</code> the value of href has no quotation marks. – put the value in &quot;…&quot;</li>
+<li>Solution: Line 1: this workshop does not know the tag <code>&amp;lt;hl&gt;</code>. A typo? – replace &lt;/hl&gt; with &lt;/h1&gt;; Line 9: <code>&amp;lt;/p&gt;</code> comes too early. First <code>&amp;lt;strong&gt;</code> must be closed with <code>&amp;lt;/strong&gt;</code>. – put &lt;/strong&gt; before &lt;/p&gt;; Line 5: a list item <code>&amp;lt;li&gt;</code> only stands directly inside a list <code>&amp;lt;ul&gt;</code> or <code>&amp;lt;ol&gt;</code>. – &lt;/li&gt; instead of &lt;li&gt; in line 5</li>
 <li>Explanation: The message says what does not fit. The repair changes exactly that, nothing more.</li>
 <li>The app&#39;s hint: Each message names a tag and what is wrong with it.</li>
 <li>Link: <a href="../?via=tutor#meldung-reparatur">../?via=tutor#meldung-reparatur</a></li>
@@ -129,7 +129,7 @@ direkt in einer Liste &lt;ul&gt; oder &lt;ol&gt;.
 </ul>
 <h3>Exercise warum-zeigt-der-browser</h3>
 <ul>
-<li>Task: Why does the browser show Ben&#39;s page at all, although it has three syntax errors?</li>
+<li>Task: Why does the browser show Ben&#39;s page at all, although it has mistakes in it?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
 <li>✓ It repairs mistakes by fixed rules. – That way it almost always shows something. But the result can look quite different from what Ben wanted.</li>

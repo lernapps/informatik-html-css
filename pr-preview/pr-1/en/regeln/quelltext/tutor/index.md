@@ -65,4 +65,4 @@ anzahl = 4
 print(preis * anzahl)
 ```
 
-A web page is source code too. It is written in **HTML**, and later its look in **CSS**. A browser, the program you use to look at web pages, reads the source code and shows the page.
+A web page has source code too. It is written in **HTML**, a **markup language**: it describes what is on the page and is not a programming language. The look comes later with **CSS**. A browser, the program you use to look at web pages, reads the source code and shows the page.

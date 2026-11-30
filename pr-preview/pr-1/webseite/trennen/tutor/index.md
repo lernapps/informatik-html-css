@@ -67,7 +67,7 @@ Das Element link im head verbindet die Seite mit stil.css. Anklicken kann man es
 </head>
 ```
 
-Das bringt drei Dinge. Erstens: Eine Stildatei gilt für viele Seiten. Zweitens: Dieselbe Seite kann auf dem Handy, beim Drucken oder in einem anderen Stil anders aussehen, ohne dass sich das HTML ändert. Drittens: Ein Screenreader liest die Bedeutung vor, nicht das Aussehen. Darum war Bens Überschrift für die Preise falsch, auch wenn sie groß aussah.
+Das bringt drei Dinge. Erstens: Eine Stildatei gilt für viele Seiten. Zweitens: Dieselbe Seite kann auf dem Handy, beim Drucken oder in einem anderen Stil anders aussehen, ohne dass sich das HTML ändert. Drittens: Das HTML bleibt nach der Bedeutung gebaut, und ein Screenreader liest die Bedeutung vor, nicht das Aussehen. Darum war Bens Überschrift für die Preise falsch, auch wenn sie groß aussah.
 
 ### Dieselbe Seite, zwei Stile
 
@@ -131,11 +131,11 @@ Du kannst jetzt Syntax und Semantik unterscheiden, Syntaxfehler mit Hilfe der Me
 
 ### Aufgabe wohin-link
 
-- Aufgabe: Wohin gehört `&lt;link rel="stylesheet" href="stil.css">`?
+- Aufgabe: Wo steht `&lt;link rel="stylesheet" href="stil.css">` üblicherweise?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ in den head – Es ist eine Angabe über die Seite und auf ihr nicht zu sehen.
-  - ✗ in den body – Im body steht, was man sieht. Den Verweis auf die Stildatei sieht man nicht.
+  - ✗ in den body – Erlaubt ist es dort, aber im body steht, was man sieht. Den Verweis auf die Stildatei sieht man nicht, darum steht er üblicherweise im head.
   - ✗ in die Datei stil.css – stil.css enthält nur CSS-Regeln. HTML steht dort nicht.
 - Lösung: in den head
 - Erklärung: Im head stehen Angaben für den Browser, auch, wo das Aussehen steht.

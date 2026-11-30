@@ -61,7 +61,7 @@ Hier lernst du zwei Wörter, mit denen man über jede Computersprache spricht: S
 
 - **Semantik**: Die Bedeutung dessen, was dasteht. Ein Bedeutungsfehler heißt: Der Quelltext ist richtig gebaut, sagt aber etwas anderes, als du meinst.
 
-Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest, und jedes Wort hat genau eine Bedeutung. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist. Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li ein Punkt einer Liste.
+Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest und sind eindeutig, darum kann ein Programm sie lesen. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist. Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li ein Punkt einer Liste.
 
 ### Bens Entwurf ist laut
 
@@ -69,7 +69,7 @@ Ben will, dass die Preise auffallen. Darum schreibt er jeden Stand als Überschr
 
 Interaktiv: Links Bens Quelltext in vier Zeilen: drei Überschriften h1 („Schulfest der 9b“, „Waffel 2,50 €“, „Saft 1,50 €“) und ein Absatz p mit „Unsere Stände“. Rechts die Seite: alle drei Zeilen groß und fett, „Unsere Stände“ klein darunter.
 
-Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für den Browser und für einen Screenreader, der Seiten vorliest, sind die Preise jetzt Hauptüberschriften, und „Unsere Stände“ ist keine Überschrift mehr. Wie die Preise auffallen, legt später CSS fest.
+Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für den Browser und für einen Screenreader, der Seiten vorliest, sind die Preise jetzt Überschriften der obersten Stufe, und „Unsere Stände“ ist keine Überschrift mehr. Wie die Preise auffallen, legt später CSS fest.
 
 ### Übung
 
@@ -89,7 +89,7 @@ Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für d
 
 - Aufgabe: Was stimmt bei welchem Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Waffel 2,50 € kostet eine. – falsch gebaut; Ein Saft kostet 1,50 €. – richtig gebaut und sinnvoll; Der Kuchen spielt um 15 Uhr Fußball. – richtig gebaut, aber unsinnig
+- Lösung: Waffel 2,50 € kostet eine. – falsch gebaut; Ein Saft kostet 1,50 €. – beides stimmt; Der Kuchen spielt um 15 Uhr Fußball. – Bedeutung stimmt nicht
 - Erklärung: Bens Satz versteht man, aber die Wörter stehen falsch. Toms Satz ist richtig gebaut, sagt aber Unsinn. Nur Alis Satz stimmt in beidem.
 - Tipp der App: Prüf bei jedem Satz zwei Dinge. Stehen die Wörter in der richtigen Ordnung? Und stimmt, was er sagt?
 - Link: [../?via=tutor#saetze-sortieren](../?via=tutor#saetze-sortieren)
@@ -116,7 +116,7 @@ Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für d
 - Aufgabe: Welche Aussagen sind Regeln der Syntax von HTML?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu einem Start-Tag gehört ein End-Tag mit demselben Namen. – Das ist eine Bauregel. Ausnahmen sind leere Elemente wie img.
+  - ✓ Zu einem Start-Tag gehört ein End-Tag mit demselben Namen. – Das ist eine Bauregel. Ausnahmen sind leere Elemente wie img. Bei p und li erlaubt HTML auch, das End-Tag wegzulassen, die Werkstatt nicht.
   - ✓ Elemente dürfen sich nicht überkreuzen. – Ein Element muss ganz innerhalb eines anderen liegen. Das ist Satzbau.
   - ✗ h1 ist eine Überschrift der obersten Stufe. – Das sagt, was h1 bedeutet. Das ist Semantik.
   - ✗ Die Preise sollen auf der Seite auffallen. – Das ist ein Wunsch an das Aussehen, keine Regel der Sprache.
@@ -130,7 +130,7 @@ Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ A – Eine Liste ul mit drei Punkten li. Gebaut und gemeint stimmen überein.
-  - ✗ B – Richtig gebaut, aber drei Hauptüberschriften. Das ist ein Bedeutungsfehler.
+  - ✗ B – Richtig gebaut, aber drei Überschriften der obersten Stufe. Das ist ein Bedeutungsfehler.
   - ✗ C – Am Ende überkreuzen sich li und ul. Das ist ein Syntaxfehler.
 - Lösung: A
 - Erklärung: Eine Aufzählung ist eine Liste. Nur A ist richtig gebaut und bedeutet, was Ali meint.

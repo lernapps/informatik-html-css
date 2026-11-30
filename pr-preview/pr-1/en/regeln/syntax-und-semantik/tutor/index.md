@@ -61,7 +61,7 @@ Here you learn two words for talking about any computer language: syntax and sem
 
 - **semantics**: The meaning of what is written. A semantic error means: the source code is built correctly but says something other than what you mean.
 
-This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not. A computer language is a **formal language**: its rules are fixed, and every word has exactly one meaning. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
+This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not. A computer language is a **formal language**: its rules are fixed and clear, so a program can read it. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
 
 ### Ben's draft is loud
 
@@ -69,7 +69,7 @@ Ben wants the prices to stand out. So he writes each stand as a heading h1. On t
 
 Interactive: On the left Ben's source code in four lines: three headings h1 (“Schulfest der 9b”, “Waffel 2,50 €”, “Saft 1,50 €”) and a paragraph p with “Unsere Stände”. On the right the page: all three lines big and bold, “Unsere Stände” small below.
 
-The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now top-level headings, and “Unsere Stände” is no longer a heading. How the prices stand out is set later with CSS.
+The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is no longer a heading. How the prices stand out is set later with CSS.
 
 ### Practice
 
@@ -89,7 +89,7 @@ The syntax is right: every opening tag has its closing tag. The meaning is not. 
 
 - Task: What is true of each sentence?
 - Answer format: match each item on the left with one on the right
-- Solution: Waffle €2.50 costs one. – badly built; A juice costs €1.50. – well built and sensible; The cake plays football at 3 pm. – well built, but nonsense
+- Solution: Waffle €2.50 costs one. – badly built; A juice costs €1.50. – both are right; The cake plays football at 3 pm. – meaning is wrong
 - Explanation: You understand Ben's sentence, but the words are in the wrong order. Tom's sentence is built correctly but says nonsense. Only Ali's sentence is right in both.
 - The app's hint: Check two things for each sentence. Are the words in the right order? And is what it says true?
 - Link: [../?via=tutor#saetze-sortieren](../?via=tutor#saetze-sortieren)
@@ -116,7 +116,7 @@ The syntax is right: every opening tag has its closing tag. The meaning is not. 
 - Task: Which statements are rules of HTML syntax?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ An opening tag goes with a closing tag of the same name. – That is a rule for building. The exceptions are void elements like img.
+  - ✓ An opening tag goes with a closing tag of the same name. – That is a rule for building. The exceptions are void elements like img. For p and li, HTML also allows leaving out the closing tag, the workshop does not.
   - ✓ Elements must not cross each other. – An element must lie completely inside another one. That is grammar.
   - ✗ h1 is a heading of the top level. – That says what h1 means. That is semantics.
   - ✗ The prices should stand out on the page. – That is a wish for the look, not a rule of the language.
@@ -130,7 +130,7 @@ The syntax is right: every opening tag has its closing tag. The meaning is not. 
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ A – A list ul with three items li. What is built and what is meant match.
-  - ✗ B – Built correctly, but three top-level headings. That is a semantic error.
+  - ✗ B – Built correctly, but three headings of the top level. That is a semantic error.
   - ✗ C – At the end li and ul cross each other. That is a syntax error.
 - Solution: A
 - Explanation: A set of items is a list. Only A is built correctly and means what Ali means.

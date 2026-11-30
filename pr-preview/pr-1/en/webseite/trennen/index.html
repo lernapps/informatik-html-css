@@ -11,7 +11,7 @@
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../../webseite/trennen/" />
     <link rel="alternate" hreflang="en" href="../../../en/webseite/trennen/" />
-    <script type="module" crossorigin src="../../../assets/islands-BkcS1Nsg.js"></script>
+    <script type="module" crossorigin src="../../../assets/islands-xCzQcsWe.js"></script>
     <meta name="robots" content="noindex" />
   </head>
   <body>
@@ -107,8 +107,8 @@
 <span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
 </code></pre><figcaption>The element link in the head connects the page to stil.css. You cannot click on it.</figcaption></figure>
 </div>
-<div class="explainer-block" data-block="erklaerung/3" data-block-id="b418f915" data-block-type="text" data-block-order="6">
-<div class="block-text"><p>That brings three things. First: one style file applies to many pages. Second: the same page can look different on a phone, when printed or in another style, without the HTML changing. Third: a screen reader reads out the meaning, not the look. That is why Ben&#39;s heading for the prices was wrong, even though it looked big.</p></div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="be6fc123" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>That brings three things. First: one style file applies to many pages. Second: the same page can look different on a phone, when printed or in another style, without the HTML changing. Third: the HTML stays built by meaning, and a screen reader reads out the meaning, not the look. That is why Ben&#39;s heading for the prices was wrong, even though it looked big.</p></div>
 </div>
 </section>
 <section class="explainer-section">
@@ -185,13 +185,13 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"nur-ordentlicher","text":"You separate content from presentation only so that the source code looks tidier.","explanation":"The reasons are solid: one style for many pages, different devices, and a screen reader reads out the meaning.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="b382a29e" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-block" data-block="uebung/3" data-block-id="13e3d896" data-block-type="single-choice" data-block-order="11">
 <div class="explainer-exercise explainer-question" id="wohin-link">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-wohin-link" data-id="wohin-link" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Where does <code>&lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;</code> belong?</legend>
+<legend class="question-text">Where does <code>&lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;</code> usually go?</legend>
 <label class="question-option"><input type="radio" name="frage-wohin-link" value="0"> <span>in the head</span></label>
 <label class="question-option"><input type="radio" name="frage-wohin-link" value="1"> <span>in the body</span></label>
 <label class="question-option"><input type="radio" name="frage-wohin-link" value="2"> <span>in the file stil.css</span></label>
@@ -200,7 +200,7 @@
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>in the head</strong> <span class="question-badge question-badge-right">right answer</span></p><p>It is a detail about the page and cannot be seen on it.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>in the body</strong></p><p>The body holds what you see. You do not see the reference to the style file.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>in the body</strong></p><p>It is allowed there, but the body holds what you see. You do not see the reference to the style file, so it usually goes in the head.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>in the file stil.css</strong></p><p>stil.css only holds CSS rules. HTML does not go there.</p></li>
 </ul>
 <p class="question-explanation">The head holds details for the browser, including where the look is.</p>
@@ -211,12 +211,12 @@
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>in the head</strong> <span class="question-badge question-badge-right">right answer</span></p><p>It is a detail about the page and cannot be seen on it.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>in the body</strong></p><p>The body holds what you see. You do not see the reference to the style file.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>in the body</strong></p><p>It is allowed there, but the body holds what you see. You do not see the reference to the style file, so it usually goes in the head.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>in the file stil.css</strong></p><p>stil.css only holds CSS rules. HTML does not go there.</p></li>
 </ul>
 <p class="question-explanation">The head holds details for the browser, including where the look is.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wohin-link","text":"Where does `\u003clink rel=\"stylesheet\" href=\"stil.css\">` belong?","explanation":"The head holds details for the browser, including where the look is.","links":[],"type":"single-choice","options":[{"text":"in the head","correct":true,"info":"It is a detail about the page and cannot be seen on it."},{"text":"in the body","correct":false,"info":"The body holds what you see. You do not see the reference to the style file."},{"text":"in the file stil.css","correct":false,"info":"stil.css only holds CSS rules. HTML does not go there."}]},"rendered":{"Where does `\u003clink rel=\"stylesheet\" href=\"stil.css\">` belong?":"Where does \u003ccode>&lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;\u003c/code> belong?"}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wohin-link","text":"Where does `\u003clink rel=\"stylesheet\" href=\"stil.css\">` usually go?","explanation":"The head holds details for the browser, including where the look is.","links":[],"type":"single-choice","options":[{"text":"in the head","correct":true,"info":"It is a detail about the page and cannot be seen on it."},{"text":"in the body","correct":false,"info":"It is allowed there, but the body holds what you see. You do not see the reference to the style file, so it usually goes in the head."},{"text":"in the file stil.css","correct":false,"info":"stil.css only holds CSS rules. HTML does not go there."}]},"rendered":{"Where does `\u003clink rel=\"stylesheet\" href=\"stil.css\">` usually go?":"Where does \u003ccode>&lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;\u003c/code> usually go?"}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/4" data-block-id="6ec69a4c" data-block-type="ordering" data-block-order="12">
@@ -309,7 +309,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"1249f39","page":{"title":"Separating content from presentation","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"416a1f3","page":{"title":"Separating content from presentation","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

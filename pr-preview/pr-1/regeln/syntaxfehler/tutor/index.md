@@ -66,13 +66,13 @@ Behebe immer einen Fehler nach dem anderen, und prüf danach neu: Ein Fehler kan
 
 **Merke: Der Browser verzeiht, die Werkstatt nicht**
 
-Ein Browser zeigt eine Seite auch mit vielen Syntaxfehlern. Er repariert sie nach festen Regeln, oft anders, als du willst. Die Programmierwerkstatt meldet sie dir. Sie ist sogar strenger als HTML: Ihre Hausregel verlangt, dass du jedes Element schließt, auch p und li.
+Ein Browser zeigt eine Seite auch mit vielen Syntaxfehlern. Er repariert sie nach festen Regeln, oft anders, als du willst. Die Programmierwerkstatt meldet sie dir. Sie ist sogar strenger als HTML: Ihre Hausregel verlangt, dass du jedes Element mit End-Tag auch schließt, auch p und li.
 
 ### Bens ganzer Entwurf
 
-Bens Entwurf hat drei Syntaxfehler. Sieh dir an, was der Browser daraus macht. Die markierte Zeile ist schuld daran, dass fast alles groß und fett ist.
+Bens Entwurf hat drei Fehler: zwei Syntaxfehler und einen Verstoß gegen die Hausregel. Sieh dir an, was der Browser daraus macht. Die markierte Zeile ist schuld daran, dass fast alles groß und fett ist.
 
-Interaktiv: Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, endet aber mit /h2. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong. Rechts die Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
+Interaktiv: Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong. Rechts die Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
 
 ### Übung
 
@@ -88,7 +88,7 @@ Interaktiv: Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Über
 
 In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens Entwurf selbst. Ein Zielbild zeigt, wie die Seite aussehen soll.
 
-- [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVZLjhs3EL1KgZt80JKsyQdJQxBgx3YcxHYMawwDtmfBblY3CbHJBos9mg8ECDnHTFZe5gjezU10koCkpGlpJjGy8EZoiMVivapXr-qSVdY13LN8nDElWM6olJ2ukPzAYcudQoeGZcwrr5Hll0wgy9kjNARPjF90roI9OzQsZ6-x5crBIzRfEQjHK8-WGfOc5n0PILkHoRBmuydnqDwCNzVW4ccM4TcDhMpgA8-OXzwH8ljO0UCNhncgHCqYnRvPzyqUGt0QHrubT-Uc1qu_XrmbTxWa9eoqh8cK4QVq0ZkaDBrjIfiEd6g0QmcECDTwq-uMGMLrLZxoY-Bp9AyGlxIENsCNCFgzKBSBiH42YXdECqWHhUIQnOCdQl0oLYbbvCTQBOS58yjASwQqpbUaqpCwltc4hGeKEthgime89PocvHSIQBEroHPW0RBeOSSC9erqF4nlfL26zqPLBol4jWB4gwQcdIiRm_SeQ07WJJjKgTWY3AGvPLpoYr1EB53xSsO57VJcoK2dE2g1x2jkuavRQ6tK3zkchgIvrNMiVNift6HG0jeaZewUHSlrIsVKaypVB5t4mLOJHE939QeBDn4uJiN5NP1gJu10xhvyvM5g_H1M9_gneCPdZNSG405PPxiAiVbTt7yqUMNR9sMDWP_592Sk1e5sxisP4-1J7-D3rpRo4Ch70L80GUW_k3b6poHxj-E9KLBWgTQhvAl5Z009fXTzqZToKm1lw93cD1NULGMlEcsZy1iB3BWBGuY2GRcK9efhj78U_NEXwz8ZbQ7uJGKZMXSLwHjP8veXjFDj3FsXkjIO0oJnnuXsMA0sY01q2Z1ohDa-uSrQUSmdqjyQ1Tq1ckgkNMrHFj3GMx8k4NDlenUV1WTXkMcSQSIXytRA0nZaQBFaJblbKC8T15O_q7v-rodsucz2MHUatGIZ4-aCS83y73YIv_0XSM8VeUxYoqK96szcI0heoMkhFTeDWMigValuexi0Ir8FIPkpbuRCeWzowAPvebg39Nx4OSil0uLr77_p4Xjw2eB7otyHkEVBVM1dPbw39H3FixAy4ATK3K87BxhaSDy8JdYhU--pwsvORcV-a10kzuGVSJwAUZldA4RZJP8L3R8mokBYWCcCfe56ve6xruf6f-Htlejos1RLk6pwvCulByUdwsUCFTws6Oajv0CYtKmNQgvt1SnOAIMoCJQn8AsLLXe8dryVFK-ldon3lsuTZZj41urCnrH8fer0EGsXVDA2yKZOJ-GLO89y02kdzhrlieWXwQFS-Hx_krEyjLjwzdIQHNg5y5iwzaDlRD64kcpE6w3e5wop7hfbyR_5mcMLbkrZcJ2WidTLmyHf2woEP7VueLvRcLE3W0vusOq0Ps-BbINehVEbDNIwVRQna5y8BVY2TchNYLMAd3DM69jOT4yI37FXwiJCqMPXS96EBeiJMj0Tv1lKZqV0Nx9r8k6VMoeo3Xvlsi2aoGqe17vRX2pL2_82KoFAvEmbwhAeHliE3YE0p9sHlicZO1W4YHkiWsYKXsalrnN6R7SRMmmrVPNBmHODkmjksEZtRtTb1kbbgO-9gOb-O8uMaV7g7XPvurTzXXRuw-8g_b07UCkj4ia4W8R4OQdvYwIisderq6fKpDnQ37HWq2u2XC7_AQ)
+- [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A)
 - Zum Üben: [Webseite 1: Repariere das Rezept](https://lernapps.net/coding/app/#html-1)
 
 **Ben:** Keine Meldung mehr! Meine Seite läuft.
@@ -100,7 +100,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens
 - Aufgabe: Die Meldung nennt Zeile 5. In welcher Zeile muss Ben etwas ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zeile 4 – Am Ende von Zeile 4 steht `&lt;li>` statt `&lt;/li>`. Der erste Listenpunkt ist darum noch offen, wenn Zeile 5 beginnt.
+  - ✓ Zeile 4 – Am Ende von Zeile 4 steht `&lt;li>` statt `&lt;/li>`. So beginnt dort ein neuer, leerer Listenpunkt. HTML erlaubt das, die Hausregel der Werkstatt nicht.
   - ✗ Zeile 5 – Zeile 5 ist richtig geschrieben. Hier merkt das Programm nur, dass etwas nicht passt.
   - ✗ Zeile 6 – Das End-Tag schließt die Liste aus Zeile 3. Das ist richtig.
 - Lösung: Zeile 4
@@ -111,7 +111,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens
 
 - Aufgabe: Welche Reparatur passt zu welcher Meldung der Werkstatt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Zeile 1: `&lt;/h2>` passt nicht zu `&lt;h1>` aus Zeile 1. – &lt;/h2> durch &lt;/h1> ersetzen; Zeile 9: `&lt;/p>` kommt zu früh. Erst muss `&lt;strong>` mit `&lt;/strong>` geschlossen werden. – &lt;/strong> vor &lt;/p> setzen; Zeile 4: Im Tag `&lt;a>` steht der Wert von href ohne Anführungszeichen. – den Wert in "…" setzen
+- Lösung: Zeile 1: Das Tag `&lt;hl>` kennt diese Werkstatt nicht. Ein Tippfehler? – &lt;/hl> durch &lt;/h1> ersetzen; Zeile 9: `&lt;/p>` kommt zu früh. Erst muss `&lt;strong>` mit `&lt;/strong>` geschlossen werden. – &lt;/strong> vor &lt;/p> setzen; Zeile 5: Ein Listenpunkt `&lt;li>` steht nur direkt in einer Liste `&lt;ul>` oder `&lt;ol>`. – in Zeile 5 &lt;/li> statt &lt;li>
 - Erklärung: Die Meldung sagt, was nicht passt. Die Reparatur ändert genau das, nicht mehr.
 - Tipp der App: Jede Meldung nennt ein Tag und was daran nicht stimmt.
 - Link: [../?via=tutor#meldung-reparatur](../?via=tutor#meldung-reparatur)
@@ -135,7 +135,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens
 
 ### Aufgabe warum-zeigt-der-browser
 
-- Aufgabe: Warum zeigt der Browser Bens Seite überhaupt an, obwohl drei Syntaxfehler darin sind?
+- Aufgabe: Warum zeigt der Browser Bens Seite überhaupt an, obwohl Fehler darin sind?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er repariert Fehler nach festen Regeln. – So zeigt er fast immer etwas. Aber das Ergebnis kann ganz anders aussehen, als Ben wollte.

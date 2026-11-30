@@ -65,4 +65,4 @@ anzahl = 4
 print(preis * anzahl)
 ```
 
-Auch eine Webseite ist ein Quelltext. Sie ist in **HTML** geschrieben, das Aussehen später in **CSS**. Ein Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.
+Auch eine Webseite hat einen Quelltext. Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Das Aussehen kommt später mit **CSS** dazu. Ein Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.
