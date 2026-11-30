@@ -6,8 +6,8 @@
     "en": "A link and a picture for the school fair"
   },
   "task": {
-    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. In den ersten Listenpunkt kommt das Bild waffel.svg mit dem Alternativtext „Eine Waffel“. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
-    "en": "Add two things to the school fair page (it is in German). 1. The picture waffel.svg goes into the first list item, with the alt text “Eine Waffel” (a waffle). 2. In the last paragraph, the word “Bücherflohmarkt” (book sale) becomes a link to the page flohmarkt.html."
+    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. Direkt unter die Überschrift „Unsere Stände“ kommt ein eigener Absatz mit dem Bild waffel.svg und dem Alternativtext „Eine Waffel“. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
+    "en": "Add two things to the school fair page (it is in German). 1. Right below the heading “Unsere Stände” goes a paragraph of its own with the picture waffel.svg and the alt text “Eine Waffel” (a waffle). 2. In the last paragraph, the word “Bücherflohmarkt” (book sale) becomes a link to the page flohmarkt.html."
   },
   "world": {
     "type": "html",
@@ -18,13 +18,21 @@
       "bearbeiten": "html",
       "erwartet": [
         {
-          "selektor": "ul li:nth-child(1) img",
+          "selektor": "li img",
+          "anzahl": 0,
+          "meldung": {
+            "de": "Das Bild steht in einem eigenen Absatz, nicht in der Liste.",
+            "en": "The picture goes in a paragraph of its own, not in the list."
+          }
+        },
+        {
+          "selektor": "p img",
           "attribut": {
             "src": "waffel.svg"
           },
           "meldung": {
-            "de": "Im ersten Listenpunkt fehlt das Bild <img> mit src=\"waffel.svg\".",
-            "en": "The picture <img> with src=\"waffel.svg\" is missing in the first list item."
+            "de": "Unter der Überschrift fehlt ein Absatz <p> mit dem Bild <img> und src=\"waffel.svg\".",
+            "en": "Below the heading, a paragraph <p> with the picture <img> and src=\"waffel.svg\" is missing."
           }
         },
         {
@@ -94,8 +102,8 @@
       "en": "An attribute goes in the opening tag, with = and the value in quotation marks: <img src=\"…\" alt=\"…\">."
     },
     {
-      "de": "<img> ist ein leeres Element: Es hat kein End-Tag. Der Linktext steht zwischen <a href=\"…\"> und </a>.",
-      "en": "<img> is a void element: it has no closing tag. The link text goes between <a href=\"…\"> and </a>."
+      "de": "<img> ist ein leeres Element: Es hat kein End-Tag. Es kann in einem eigenen Absatz stehen: <p><img …></p>.",
+      "en": "<img> is a void element: it has no closing tag. It can stand in a paragraph of its own: <p><img …></p>."
     }
   ],
   "view": "text",

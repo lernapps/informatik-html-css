@@ -55,14 +55,14 @@ blocks:
               de: Ein Saft kostet 1,50 €.
               en: A juice costs €1.50.
             right:
-              de: richtig gebaut und sinnvoll
-              en: well built and sensible
+              de: beides stimmt
+              en: both are right
           - left:
               de: Der Kuchen spielt um 15 Uhr Fußball.
               en: The cake plays football at 3 pm.
             right:
-              de: richtig gebaut, aber unsinnig
-              en: well built, but nonsense
+              de: Bedeutung stimmt nicht
+              en: meaning is wrong
         hint:
           de: Prüf bei jedem Satz zwei Dinge. Stehen die Wörter in der richtigen Ordnung? Und stimmt, was er sagt?
           en: Check two things for each sentence. Are the words in the right order? And is what it says true?
@@ -101,13 +101,13 @@ blocks:
         text:
           de: >-
             Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine
-            Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest, und jedes Wort hat genau eine
-            Bedeutung. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist.
+            Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest und sind eindeutig, darum kann ein
+            Programm sie lesen. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist.
             Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li
             ein Punkt einer Liste.
           en: >-
             This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not.
-            A computer language is a **formal language**: its rules are fixed, and every word has exactly one meaning.
+            A computer language is a **formal language**: its rules are fixed and clear, so a program can read it.
             In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag.
             Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
   - type: section
@@ -152,11 +152,11 @@ blocks:
         text:
           de: >-
             Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für den Browser und für einen
-            Screenreader, der Seiten vorliest, sind die Preise jetzt Hauptüberschriften, und „Unsere Stände“ ist keine
+            Screenreader, der Seiten vorliest, sind die Preise jetzt Überschriften der obersten Stufe, und „Unsere Stände“ ist keine
             Überschrift mehr. Wie die Preise auffallen, legt später CSS fest.
           en: >-
             The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a
-            screen reader that reads pages aloud, the prices are now top-level headings, and “Unsere Stände” is no longer
+            screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is no longer
             a heading. How the prices stand out is set later with CSS.
   - type: section
     id: uebung
@@ -222,8 +222,8 @@ blocks:
               en: An opening tag goes with a closing tag of the same name.
             correct: true
             info:
-              de: Das ist eine Bauregel. Ausnahmen sind leere Elemente wie img.
-              en: That is a rule for building. The exceptions are void elements like img.
+              de: Das ist eine Bauregel. Ausnahmen sind leere Elemente wie img. Bei p und li erlaubt HTML auch, das End-Tag wegzulassen, die Werkstatt nicht.
+              en: That is a rule for building. The exceptions are void elements like img. For p and li, HTML also allows leaving out the closing tag, the workshop does not.
           - text:
               de: Elemente dürfen sich nicht überkreuzen.
               en: Elements must not cross each other.
@@ -278,8 +278,8 @@ blocks:
           - text: { de: B, en: B }
             correct: false
             info:
-              de: Richtig gebaut, aber drei Hauptüberschriften. Das ist ein Bedeutungsfehler.
-              en: Built correctly, but three top-level headings. That is a semantic error.
+              de: Richtig gebaut, aber drei Überschriften der obersten Stufe. Das ist ein Bedeutungsfehler.
+              en: Built correctly, but three headings of the top level. That is a semantic error.
           - text: { de: C, en: C }
             correct: false
             info:

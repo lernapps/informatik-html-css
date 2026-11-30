@@ -110,3 +110,19 @@ test("Syntaxfarben: die Teile ergeben die Zeile wieder", () => {
   expect(css[0]).toEqual(["selektor", ".preis "]);
   expect(css.find((t) => t[0] === "eigenschaft")?.[1].trim()).toBe("color");
 });
+
+test("ein End-Tag einer anderen Überschrift schließt die offene, wie im Browser", () => {
+  expect(inWorten(seite("<h1>Fest</h2><p>Zeit</p>").wurzel)).toEqual(["h1: Fest", "p: Zeit"]);
+  // a typo in the end tag leaves h1 open: everything after it is inside
+  expect(inWorten(seite("<h1>Fest</hl><p>Zeit</p>").wurzel)).toEqual(["h1: Fest", "  p: Zeit"]);
+});
+
+test("Spezifität: eine Klasse wiegt mehr als ein Element, bei Gleichstand gilt die spätere Regel", () => {
+  const w = gestalten(
+    seite('<span class="preis">2,50 €</span>').wurzel,
+    regeln(".preis { color: red; } span { color: blue; }"),
+  );
+  expect((w.kinder[0] as Knoten).stil).toEqual({ color: "red" });
+  const v = gestalten(seite("<span>x</span>").wurzel, regeln("span { color: red; } span { color: blue; }"));
+  expect((v.kinder[0] as Knoten).stil).toEqual({ color: "blue" });
+});

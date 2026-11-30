@@ -60,7 +60,11 @@ export function seite(html: string): { titel: string; wurzel: Knoten } {
       continue;
     }
     if (m[1] === "/") {
-      schliessen(tag);
+      // an end tag h1 to h3 closes whatever heading is open (a parse error, but the browser does it)
+      if (/^h[1-6]$/.test(tag)) {
+        const offen = [...stapel].reverse().find((k) => /^h[1-6]$/.test(k.tag));
+        if (offen !== undefined) schliessen(offen.tag);
+      } else schliessen(tag);
       continue;
     }
     if (!TAGS.has(tag)) continue;
@@ -129,11 +133,23 @@ export function trifft(sel: string[], k: Knoten, vorfahren: Knoten[]): boolean {
   return i < 0;
 }
 
-/** Applies the rules to the tree in their order: a later rule wins (no specificity; the pages say so). */
+/** The weight of a selector: classes count more than elements (CSS specificity, without ids). */
+export const gewicht = (sel: string[]): number =>
+  sel.reduce((g, teil) => {
+    const [tag = "", ...klassen] = teil.split(".");
+    return g + klassen.length * 100 + (tag === "" ? 0 : 1);
+  }, 0);
+
+/** Applies the rules to the tree: the heavier selector wins, and of equal ones the later rule (CSS Cascade 4). */
 export function gestalten(wurzel: Knoten, rs: Regel[]): Knoten {
   const lauf = (k: Knoten, vorfahren: Knoten[]): void => {
-    for (const r of rs)
-      if (r.selektoren.some((sel) => trifft(sel, k, vorfahren))) for (const [n, w] of r.dekl) k.stil[n] = w;
+    const treffer: { g: number; i: number; dekl: [string, string][] }[] = [];
+    rs.forEach((r, i) => {
+      const g = Math.max(-1, ...r.selektoren.filter((sel) => trifft(sel, k, vorfahren)).map(gewicht));
+      if (g >= 0) treffer.push({ g, i, dekl: r.dekl });
+    });
+    treffer.sort((a, b) => a.g - b.g || a.i - b.i);
+    for (const t of treffer) for (const [n, w] of t.dekl) k.stil[n] = w;
     for (const c of k.kinder) if (typeof c !== "string") lauf(c, [...vorfahren, k]);
   };
   for (const c of wurzel.kinder) if (typeof c !== "string") lauf(c, []);

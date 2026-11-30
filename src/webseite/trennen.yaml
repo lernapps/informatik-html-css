@@ -87,13 +87,13 @@ blocks:
         text:
           de: >-
             Das bringt drei Dinge. Erstens: Eine Stildatei gilt für viele Seiten. Zweitens: Dieselbe Seite kann auf dem
-            Handy, beim Drucken oder in einem anderen Stil anders aussehen, ohne dass sich das HTML ändert. Drittens: Ein
-            Screenreader liest die Bedeutung vor, nicht das Aussehen. Darum war Bens Überschrift für die Preise falsch,
+            Handy, beim Drucken oder in einem anderen Stil anders aussehen, ohne dass sich das HTML ändert. Drittens: Das
+            HTML bleibt nach der Bedeutung gebaut, und ein Screenreader liest die Bedeutung vor, nicht das Aussehen. Darum war Bens Überschrift für die Preise falsch,
             auch wenn sie groß aussah.
           en: >-
             That brings three things. First: one style file applies to many pages. Second: the same page can look
-            different on a phone, when printed or in another style, without the HTML changing. Third: a screen reader
-            reads out the meaning, not the look. That is why Ben's heading for the prices was wrong, even though it
+            different on a phone, when printed or in another style, without the HTML changing. Third: the HTML
+            stays built by meaning, and a screen reader reads out the meaning, not the look. That is why Ben's heading for the prices was wrong, even though it
             looked big.
   - type: section
     id: beispiel
@@ -196,8 +196,8 @@ blocks:
       - type: single-choice
         id: wohin-link
         text:
-          de: 'Wohin gehört `<link rel="stylesheet" href="stil.css">`?'
-          en: 'Where does `<link rel="stylesheet" href="stil.css">` belong?'
+          de: 'Wo steht `<link rel="stylesheet" href="stil.css">` üblicherweise?'
+          en: 'Where does `<link rel="stylesheet" href="stil.css">` usually go?'
         options:
           - text: { de: in den head, en: in the head }
             correct: true
@@ -207,8 +207,8 @@ blocks:
           - text: { de: in den body, en: in the body }
             correct: false
             info:
-              de: Im body steht, was man sieht. Den Verweis auf die Stildatei sieht man nicht.
-              en: The body holds what you see. You do not see the reference to the style file.
+              de: Erlaubt ist es dort, aber im body steht, was man sieht. Den Verweis auf die Stildatei sieht man nicht, darum steht er üblicherweise im head.
+              en: It is allowed there, but the body holds what you see. You do not see the reference to the style file, so it usually goes in the head.
           - text: { de: in die Datei stil.css, en: in the file stil.css }
             correct: false
             info:

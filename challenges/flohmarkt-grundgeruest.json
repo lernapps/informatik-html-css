@@ -6,8 +6,8 @@
     "en": "The page for the book sale"
   },
   "task": {
-    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der 9b“. Im body stehen die Überschrift „Bücherflohmarkt“, ein Absatz mit Zeit und Ort (Samstag ab 16 Uhr in der Schulbibliothek) und eine Liste mit drei Arten von Büchern: Krimis, Comics, Sachbücher.",
-    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der 9b”. The body holds the heading “Bücherflohmarkt”, a paragraph with the time and place (Samstag ab 16 Uhr in der Schulbibliothek) and a list with three kinds of books: Krimis, Comics, Sachbücher."
+    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der 9b“. Im body stehen die Überschrift „Bücherflohmarkt“, der Absatz „Am Samstag ab 16 Uhr in der Schulbibliothek.“ und eine Liste mit drei Punkten: Krimis, Comics, Sachbücher.",
+    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der 9b”. The body holds the heading “Bücherflohmarkt”, the paragraph “Am Samstag ab 16 Uhr in der Schulbibliothek.” and a list with three items: Krimis, Comics, Sachbücher."
   },
   "world": {
     "type": "html",
@@ -36,19 +36,42 @@
         },
         {
           "selektor": "body p",
-          "text": "*",
+          "text": "Am Samstag ab 16 Uhr in der Schulbibliothek.",
           "meldung": {
-            "de": "In <body> fehlt ein Absatz <p> mit Zeit und Ort.",
-            "en": "A paragraph <p> with the time and place is missing in <body>."
+            "de": "In <body> fehlt der Absatz <p> „Am Samstag ab 16 Uhr in der Schulbibliothek.“",
+            "en": "The paragraph <p> “Am Samstag ab 16 Uhr in der Schulbibliothek.” is missing in <body>."
           }
         },
         {
           "selektor": "body ul li",
           "anzahl": 3,
-          "text": "*",
           "meldung": {
-            "de": "In <body> fehlt eine Liste <ul> mit drei Punkten <li>.",
-            "en": "A list <ul> with three items <li> is missing in <body>."
+            "de": "In <body> fehlt eine Liste <ul> mit den drei Punkten <li> Krimis, Comics, Sachbücher.",
+            "en": "A list <ul> with the three items <li> Krimis, Comics, Sachbücher is missing in <body>."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(1)",
+          "text": "Krimis",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(2)",
+          "text": "Comics",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(3)",
+          "text": "Sachbücher",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
           }
         }
       ]

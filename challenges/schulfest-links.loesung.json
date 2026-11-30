@@ -1,4 +1,4 @@
 {
-  "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li><img src=\"waffel.svg\" alt=\"Eine Waffel\"> Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der <a href=\"flohmarkt.html\">Bücherflohmarkt</a>.</p>\n",
+  "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<p><img src=\"waffel.svg\" alt=\"Eine Waffel\"></p>\n<ul>\n  <li>Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der <a href=\"flohmarkt.html\">Bücherflohmarkt</a>.</p>\n",
   "css": ""
 }

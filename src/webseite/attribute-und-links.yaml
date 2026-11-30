@@ -18,13 +18,13 @@ blocks:
           de: |
             **Mia:** Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?
 
-            **Lea:** Und vor die Waffel in der Liste soll unser Waffel-Bild.
+            **Lea:** Und unter „Unsere Stände“ soll unser Waffel-Bild.
 
             **Selin:** Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.
           en: |
             **Mia:** Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?
 
-            **Lea:** And our waffle picture should go in front of the waffle in the list.
+            **Lea:** And our waffle picture should go below “Unsere Stände”.
 
             **Selin:** The basic structure is done. Now we need attributes.
       - type: text
@@ -134,11 +134,11 @@ blocks:
       - type: text
         text:
           de: >-
-            Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild
-            erscheint als Rahmen mit seinem Alternativtext.
+            Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite. In dieser Ansicht
+            erscheint das Bild als Rahmen mit seinem Alternativtext.
           en: >-
-            On the left Selin's source code (tags blue, attribute names purple, values green), on the right the page in
-            the browser. The picture shows as a frame with its alt text.
+            On the left Selin's source code (tags blue, attribute names purple, values green), on the right the page. In
+            this view the picture shows as a frame with its alt text.
       - type: vue-component
         component: GeteilteAnsicht
         props:
@@ -146,12 +146,12 @@ blocks:
             <h1>Schulfest der 9b</h1>
             <p>Samstag, 14 bis 18 Uhr</p>
             <h2>Unsere Stände</h2>
+            <p>
+              <img src="waffel.svg"
+                alt="Eine Waffel">
+            </p>
             <ul>
-              <li>
-                <img src="waffel.svg"
-                  alt="Eine Waffel">
-                Waffel 2,50 €
-              </li>
+              <li>Waffel 2,50 €</li>
               <li>Saft 1,50 €</li>
             </ul>
             <p>
@@ -169,16 +169,16 @@ blocks:
             markiert: { de: markierte Zeile, en: marked line }
         nojs:
           de: >-
-            Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und
+            Links Selins Quelltext der Schulfest-Seite. In Zeile 5 und 6 steht das Bild (Element img mit src „waffel.svg“ und
             alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext
-            „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit
-            dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen
+            „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, unter „Unsere Stände“
+            das Bild „Eine Waffel“, die Liste der Stände und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen
             ist.
           en: >-
-            On the left Selin's source code of the school fair page. Lines 6 and 7 hold the picture (element img with src
+            On the left Selin's source code of the school fair page. Lines 5 and 6 hold the picture (element img with src
             “waffel.svg” and alt “Eine Waffel”, a waffle); line 14 is marked, with the link (element a with href
             “flohmarkt.html” and the link text “Bücherflohmarkt”). On the right the page: the heading “Schulfest der 9b”,
-            the time, the list of stands with the picture “Eine Waffel” in front of “Waffel 2,50 €” and the paragraph in
+            the time, below “Unsere Stände” the picture “Eine Waffel”, the list of stands and the paragraph in
             which “Bücherflohmarkt” is underlined as a link.
       - type: note
         title:
@@ -192,7 +192,7 @@ blocks:
                 man genau, wo ein Wert aufhört, auch bei alt="Eine Waffel" mit Leerzeichen.
               en: >-
                 HTML allows simple values without quotation marks. The programming workshop always asks for them: that
-                way you see exactly where a value ends, even with a space as in alt="A waffle".
+                way you see exactly where a value ends, even with a space as in alt="Eine Waffel".
   - type: section
     id: uebung
     title:
@@ -348,8 +348,8 @@ blocks:
       - type: multiple-choice
         id: guter-alternativtext
         text:
-          de: Lea baut dieses Bild vor „Waffel 2,50 €“ ein. Welche Alternativtexte sind gut?
-          en: Lea puts this picture in front of “Waffel 2,50 €”. Which alt texts are good?
+          de: Lea setzt dieses Bild unter die Überschrift „Unsere Stände“. Welche Alternativtexte sind gut?
+          en: Lea puts this picture below the heading “Unsere Stände”. Which alt texts are good?
         material:
           - type: figure
             image: images/waffel.svg
@@ -393,8 +393,8 @@ blocks:
               de: Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt.
               en: The screen reader already says that it is a picture. What it shows is missing.
         explanation:
-          de: Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.
-          en: A good alt text replaces the picture. It briefly describes what can be seen.
+          de: Ein guter Alternativtext beschreibt kurz, was zu sehen ist. Stünde daneben schon „Waffel“, wäre alt="" (leer) richtig.
+          en: A good alt text briefly describes what can be seen. If “Waffel” already stood next to it, alt="" (empty) would be right.
   - type: section
     id: werkstatt
     title:
@@ -406,12 +406,12 @@ blocks:
           de: |
             In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.
 
-            - [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU)
+            - [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVfNbttGEH6VwZ6SgpIioy1aQhbgIEYRoIeijhEgsQ9LckguuJxVd5eWfyBA6HPYOQU59RF885voSYpZitSPFRjtRRC43J2Zb77vm-WdyI2tpRfxOBIqE7FwadnoHJ0faEWVE5HwymsU8Z3IUMTid0UVNJTBW6UzyJ8eLWTSwVm3TUQCScTiBHg_SMpAwkylvrEIubHgSwSXlsZoyKWyYhEJL13VBzi1xdNXukXIFG6OHZyh8ghNDbdzVPBOUYFDGA_hnbJYeWjIow1bnu4TtC4trco9rJZfzsmhRTjzT18pw9XyHipT1x5QEaAqkNDCSeKkv4VaeciwbkubyzxHPXRXRSiXn59oj5akV1cer8Php4oQPoY3V8v7IRwN4X0NGv2tR-qOnSubBZA-Ght2vX16TEu0uTZlLW3lOSlOJ2B721hoi-3Xh6Wv9bBHNsvAzw34UlHhwJt9SGEmC4RXyoNyoAh-Q1tLeh3g-lMVpYcEtZmHbSXKTFEBq-X9PlAPUBh03D1pZWHlrASTg_IOzJxgrnwZTuh6u4UXN52XpPawRup-B6kHeCXDBo2vW9AobNDS-U24KDybG5vxAc9Be4BXiTEVOKnxNSSYmjrkG4i3hiVAsQ_kIhJzY3XGnPM3M2YdL4hIXKF1ylCQQ2ooVwW_ExZjMSnH056QkKGFX5PJqBxPL2gym57J2nlZRDD-ERLlYPwLnJd2Mprxcnk03YV3MiqPeKHR0wsCmGg1bcGBo-inN7D6-5_JSKt-7UzmHsa7K5NR2DyZTc9rGP_M0SDBQhG1ye0DNmxzEZFInROxEJFIUNqEuUYbCNDOpfXoRfz5TjjUWHljRSy0AlUXIhKSbmWpRfwmEjXqrKGi1-476VrxOI-lh6Awwnqts04QEZBK22XO83flPPbs_rBFqcA_Rd-hYARkwiGBOcr5oVgsop2cZ13K3luVNJ4TdTYVsdiwldmwX8d56yZod90kx1K3xrFW9mQ23TWNiaqLafALZ9Pji60wF6Iv8e2--qKdCvnQZ-pqD5YHD2aZ18o5RcVzCJ4DILVnm93o8RACfScTKxtuFvvXyfqUIOyu7g-HrfBQPwkxc60zrE9qPaKv9rBZfLeoNRHHz9M_deCM1lAgySZ0LBQjmzx0tfVXh4q287QIrjQNF42A1zL1-gYMbfI31HvK85waDVptZXUUCS5HxOIHcQBfhS3x2zxVabGdbH80VHkM6AZkEyyl9riTaGB7l2uFOAuS4JmgPNZujSdeH1SEFH1i-w5xKM8gUE7pmsdJ4EHEnsxQ1pKg0iqtfAzU2BdnXOsKt3Pl0hIJJhJWy2-tXCYjOd0rkU28jQrzUnq4MQ2kHC0GQ_rmxeEQ3CNBP8etWLKPdRiZbaGUFnMRi93pcUgs7-vOEEIz-1E-kdNQM9KQKUfwSaHuvLHeyIkDxeH3-GIv3JZtBCX1LrHufimvsBt5EzkdwntmgrQF-t4-dwX3QrB9WOR_FVqo_H8KLZSxp7LLBd8QjdGJuRbx5077IhJBbjNxGQnnpfUipkZrflwr70R8x_vQ8d_Pl5FIS0wr_i_cDXl5PTCViERm6sFMOuf5mFJReLurjY2-61HftTOONfjAk55FetzfDj-iDePohPKnx9I2VLhbVMz0ONj32rlXy28Xgm2v-7_h_Qlt9Wm7e2aGxLe0cL8I6j7uL1lXUjfIL_7VGC-9MgTcUfdiUG50qLOdLSxu7p9GtOjgVGON5GM4dcDqq3jtlDKufMgPK0n0vQm_Zn3Msyxkwdrj60dfahcTJFwZlQF24ZSHUjogA6k2bl000xpSSeA8l_3dK8GhgIvLSFwpnIu4tb1IJDINnxuN1T2PR4raLyFVDVgKg9S50RwTxwQe9V0ZNJS1H0ajrpKDO5Fe2LyIhJYJbhL41Ninx3T7-r9afjnp2cAkY2W51fK-v0fIdPeeu1re9ztcIIhutzyIxWLxLw)
             - Zum Üben: [Webseite 5: Ein Link](https://lernapps.net/coding/app/#html-5) und [Webseite 6: Ein Bild](https://lernapps.net/coding/app/#html-6)
           en: |
             In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once.
 
-            - [Open the task “A link and a picture for the school fair”](https://lernapps.net/coding/en/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU)
+            - [Open the task “A link and a picture for the school fair”](https://lernapps.net/coding/en/app/?c=nVfNbttGEH6VwZ6SgpIioy1aQhbgIEYRoIeijhEgsQ9LckguuJxVd5eWfyBA6HPYOQU59RF885voSYpZitSPFRjtRRC43J2Zb77vm-WdyI2tpRfxOBIqE7FwadnoHJ0faEWVE5HwymsU8Z3IUMTid0UVNJTBW6UzyJ8eLWTSwVm3TUQCScTiBHg_SMpAwkylvrEIubHgSwSXlsZoyKWyYhEJL13VBzi1xdNXukXIFG6OHZyh8ghNDbdzVPBOUYFDGA_hnbJYeWjIow1bnu4TtC4trco9rJZfzsmhRTjzT18pw9XyHipT1x5QEaAqkNDCSeKkv4VaeciwbkubyzxHPXRXRSiXn59oj5akV1cer8Php4oQPoY3V8v7IRwN4X0NGv2tR-qOnSubBZA-Ght2vX16TEu0uTZlLW3lOSlOJ2B721hoi-3Xh6Wv9bBHNsvAzw34UlHhwJt9SGEmC4RXyoNyoAh-Q1tLeh3g-lMVpYcEtZmHbSXKTFEBq-X9PlAPUBh03D1pZWHlrASTg_IOzJxgrnwZTuh6u4UXN52XpPawRup-B6kHeCXDBo2vW9AobNDS-U24KDybG5vxAc9Be4BXiTEVOKnxNSSYmjrkG4i3hiVAsQ_kIhJzY3XGnPM3M2YdL4hIXKF1ylCQQ2ooVwW_ExZjMSnH056QkKGFX5PJqBxPL2gym57J2nlZRDD-ERLlYPwLnJd2Mprxcnk03YV3MiqPeKHR0wsCmGg1bcGBo-inN7D6-5_JSKt-7UzmHsa7K5NR2DyZTc9rGP_M0SDBQhG1ye0DNmxzEZFInROxEJFIUNqEuUYbCNDOpfXoRfz5TjjUWHljRSy0AlUXIhKSbmWpRfwmEjXqrKGi1-476VrxOI-lh6Awwnqts04QEZBK22XO83flPPbs_rBFqcA_Rd-hYARkwiGBOcr5oVgsop2cZ13K3luVNJ4TdTYVsdiwldmwX8d56yZod90kx1K3xrFW9mQ23TWNiaqLafALZ9Pji60wF6Iv8e2--qKdCvnQZ-pqD5YHD2aZ18o5RcVzCJ4DILVnm93o8RACfScTKxtuFvvXyfqUIOyu7g-HrfBQPwkxc60zrE9qPaKv9rBZfLeoNRHHz9M_deCM1lAgySZ0LBQjmzx0tfVXh4q287QIrjQNF42A1zL1-gYMbfI31HvK85waDVptZXUUCS5HxOIHcQBfhS3x2zxVabGdbH80VHkM6AZkEyyl9riTaGB7l2uFOAuS4JmgPNZujSdeH1SEFH1i-w5xKM8gUE7pmsdJ4EHEnsxQ1pKg0iqtfAzU2BdnXOsKt3Pl0hIJJhJWy2-tXCYjOd0rkU28jQrzUnq4MQ2kHC0GQ_rmxeEQ3CNBP8etWLKPdRiZbaGUFnMRi93pcUgs7-vOEEIz-1E-kdNQM9KQKUfwSaHuvLHeyIkDxeH3-GIv3JZtBCX1LrHufimvsBt5EzkdwntmgrQF-t4-dwX3QrB9WOR_FVqo_H8KLZSxp7LLBd8QjdGJuRbx5077IhJBbjNxGQnnpfUipkZrflwr70R8x_vQ8d_Pl5FIS0wr_i_cDXl5PTCViERm6sFMOuf5mFJReLurjY2-61HftTOONfjAk55FetzfDj-iDePohPKnx9I2VLhbVMz0ONj32rlXy28Xgm2v-7_h_Qlt9Wm7e2aGxLe0cL8I6j7uL1lXUjfIL_7VGC-9MgTcUfdiUG50qLOdLSxu7p9GtOjgVGON5GM4dcDqq3jtlDKufMgPK0n0vQm_Zn3Msyxkwdrj60dfahcTJFwZlQF24ZSHUjogA6k2bl000xpSSeA8l_3dK8GhgIvLSFwpnIu4tb1IJDINnxuN1T2PR4raLyFVDVgKg9S50RwTxwQe9V0ZNJS1H0ajrpKDO5Fe2LyIhJYJbhL41Ninx3T7-r9afjnp2cAkY2W51fK-v0fIdPeeu1re9ztcIIhutzyIxWLxLw)
             - For practice: [Web page 5: A link](https://lernapps.net/coding/en/app/#html-5) and [Web page 6: A picture](https://lernapps.net/coding/en/app/#html-6)
       - type: text
         text:

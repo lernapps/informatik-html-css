@@ -149,7 +149,8 @@ lets learners read and interpret code, and links workshop challenges. It never r
   source (HTML, optional CSS) with line numbers, syntax colours and an optional marked line; right the page in a drawn
   browser window with the page title in the tab. The page is built by our own small parser from the props into Vue
   elements of a whitelist (h1–h3 p strong em ul ol li a img br span div; attributes class, href, src, alt; CSS
-  properties as in the workshop; selectors type, `.class`, descendant). Links lead nowhere. No `v-html`, no
+  properties as in the workshop; selectors type, `.class`, descendant; a class outweighs a type, of equal ones the later
+  rule wins; an end tag h1–h6 closes any open heading, as in a browser). Links lead nowhere. No `v-html`, no
   `innerHTML`. Stacked below ~40rem. Without JS: the `nojs` text (code block + one sentence on the page). Syntax
   colours: tag blue #2f5fb3, attribute name violet #6a4c93, value green #23704a, marked line red #b3261e background
   #fde8e6.
@@ -196,3 +197,9 @@ lets learners read and interpret code, and links workshop challenges. It never r
 - The workshop task must not accept what a page calls wrong (an alt text like „waffel.svg“): give fixed values where the
   check cannot judge quality, and judge quality in the explainer.
 - English pages: values learners judge (alt texts) in English; the school fair page itself stays German.
+- Check every broken example against a real browser before writing what it shows: `</h2>` after `<h1>` closes the h1
+  (subject review); `</hl>` leaves it open. `<li>…<li>` is no HTML syntax error, only a break of the workshop rule.
+- An image right next to a text that says the same gets alt=""; so the waffle picture stands in a paragraph of its own.
+- „The later rule wins“ only for equal selectors; a class beats a type (CSS Cascade 4), said on `webseite/css`.
+- Workshop tasks: check exact texts where the task names them; add an element without the class to catch a type
+  selector (`span` in schulfest-gestalten). Known gap: schulfest-ein-stil accepts `p.hinweis, li.hinweis, h2.hinweis`.

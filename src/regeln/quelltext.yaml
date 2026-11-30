@@ -80,8 +80,10 @@ blocks:
       - type: text
         text:
           de: >-
-            Auch eine Webseite ist ein Quelltext. Sie ist in **HTML** geschrieben, das Aussehen später in **CSS**. Ein
-            Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.
+            Auch eine Webseite hat einen Quelltext. Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie
+            beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Das Aussehen kommt später mit **CSS**
+            dazu. Ein Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.
           en: >-
-            A web page is source code too. It is written in **HTML**, and later its look in **CSS**. A browser, the
-            program you use to look at web pages, reads the source code and shows the page.
+            A web page has source code too. It is written in **HTML**, a **markup language**: it describes what is on the
+            page and is not a programming language. The look comes later with **CSS**. A browser, the program you use to
+            look at web pages, reads the source code and shows the page.
