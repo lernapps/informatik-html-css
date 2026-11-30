@@ -16,19 +16,19 @@ blocks:
       - type: text
         text:
           de: |
-            **Jona:** Die Werkstatt meldet zu Bens Entwurf das hier.
+            **Jona:** Die Werkstatt meldet zum letzten Absatz von Bens Entwurf das hier.
 
-            **Ben:** Aber Zeile 5 ist doch ein ganz normaler Listenpunkt!
+            **Ben:** Aber Zeile 10 ist doch nur das End-Tag vom Absatz!
           en: |
-            **Jona:** The workshop reports this about Ben's draft.
+            **Jona:** The workshop reports this about the last paragraph of Ben's draft.
 
-            **Ben:** But line 5 is a perfectly normal list item!
+            **Ben:** But line 10 is just the closing tag of the paragraph!
       - type: code
         language: plaintext
-        code: "HTML, Zeile 5: Ein Listenpunkt <li> steht nur\ndirekt in einer Liste <ul> oder <ol>."
+        code: "HTML, Zeile 10: </p> kommt zu früh. Erst muss\n<strong> aus Zeile 9 mit </strong> geschlossen\nwerden."
         caption:
           de: Die Meldung der Programmierwerkstatt
-          en: "The message of the programming workshop (in English: a list item li only stands directly inside a list ul or ol)"
+          en: "The message of the programming workshop (in English: line 10: the closing tag of p comes too early; first strong from line 9 must be closed.)"
       - type: text
         text:
           de: >-
@@ -40,35 +40,34 @@ blocks:
       - type: single-choice
         id: wo-steckt-der-fehler
         text:
-          de: Die Meldung nennt Zeile 5. In welcher Zeile muss Ben etwas ändern?
-          en: The message names line 5. In which line must Ben change something?
+          de: Die Meldung nennt Zeile 10. In welcher Zeile muss Ben etwas ändern?
+          en: The message names line 10. In which line must Ben change something?
         material:
           - type: code
             language: plaintext
             code: |
-              3  <ul>
-              4    <li>Waffel 2,50 €<li>
-              5    <li>Saft 1,50 €</li>
-              6  </ul>
+              8  <p>Um 16 Uhr beginnt der
+              9    <strong>Bücherflohmarkt.
+              10 </p>
             caption:
-              de: Ein Ausschnitt aus Bens Entwurf mit Zeilennummern
-              en: Part of Ben's draft with line numbers
+              de: Der letzte Absatz von Bens Entwurf mit Zeilennummern
+              en: The last paragraph of Ben's draft with line numbers
         options:
-          - text: { de: Zeile 4, en: Line 4 }
+          - text: { de: Zeile 8, en: Line 8 }
+            correct: false
+            info:
+              de: Hier beginnt der Absatz. Das ist richtig.
+              en: This is where the paragraph starts. That is right.
+          - text: { de: Zeile 9, en: Line 9 }
             correct: true
             info:
-              de: "Am Ende von Zeile 4 steht `<li>` statt `</li>`. So beginnt dort ein neuer, leerer Listenpunkt. HTML erlaubt das, die Hausregel der Werkstatt nicht."
-              en: "At the end of line 4 there is `<li>` instead of `</li>`. So a new, empty list item starts there. HTML allows that, the workshop rule does not."
-          - text: { de: Zeile 5, en: Line 5 }
+              de: "Hier öffnet Ben `<strong>`, schließt es aber nie. Hinter „Bücherflohmarkt“ fehlt `</strong>`."
+              en: "Here Ben opens `<strong>` but never closes it. `</strong>` is missing after “Bücherflohmarkt”."
+          - text: { de: Zeile 10, en: Line 10 }
             correct: false
             info:
-              de: Zeile 5 ist richtig geschrieben. Hier merkt das Programm nur, dass etwas nicht passt.
-              en: Line 5 is written correctly. This is just where the program notices that something does not fit.
-          - text: { de: Zeile 6, en: Line 6 }
-            correct: false
-            info:
-              de: Das End-Tag schließt die Liste aus Zeile 3. Das ist richtig.
-              en: The closing tag closes the list from line 3. That is right.
+              de: Das End-Tag des Absatzes ist richtig. Hier merkt das Programm nur, dass strong noch offen ist.
+              en: The closing tag of the paragraph is right. This is just where the program notices that strong is still open.
         explanation:
           de: >-
             Ein Programm bemerkt einen Fehler oft erst später, wenn etwas nicht mehr passt. Darum steckt er oft in der
@@ -138,7 +137,8 @@ blocks:
               <li>Kuchen 2,00 €</li>
             </ul>
             <p>Um 16 Uhr beginnt der
-              <strong>Bücherflohmarkt.</p>
+              <strong>Bücherflohmarkt.
+            </p>
           markiert: 1
           words:
             html: { de: Quelltext (HTML), en: Source code (HTML) }
@@ -149,12 +149,12 @@ blocks:
             markiert: { de: markierte Zeile, en: marked line }
         nojs:
           de: >-
-            Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt
-            aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong. Rechts die
+            Links Bens Quelltext in zehn Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt
+            aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong (gemeldet in Zeile 10). Rechts die
             Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
           en: >-
-            On the left Ben's source code in nine lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1.
-            In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing. On the
+            On the left Ben's source code in ten lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1.
+            In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing (reported in line 10). On the
             right the page: because h1 is never closed, almost everything is big and bold, including the list and the
             paragraphs.
   - type: section
@@ -176,8 +176,8 @@ blocks:
               de: "`</hl>` durch `</h1>` ersetzen"
               en: "replace `</hl>` with `</h1>`"
           - left:
-              de: "Zeile 9: `</p>` kommt zu früh. Erst muss `<strong>` mit `</strong>` geschlossen werden."
-              en: "Line 9: `</p>` comes too early. First `<strong>` must be closed with `</strong>`."
+              de: "Zeile 10: `</p>` kommt zu früh. Erst muss `<strong>` aus Zeile 9 mit `</strong>` geschlossen werden."
+              en: "Line 10: `</p>` comes too early. First `<strong>` from line 9 must be closed with `</strong>`."
             right:
               de: "`</strong>` vor `</p>` setzen"
               en: "put `</strong>` before `</p>`"
@@ -265,12 +265,12 @@ blocks:
           de: |
             In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens Entwurf selbst. Ein Zielbild zeigt, wie die Seite aussehen soll.
 
-            - [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A)
+            - [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
             - Zum Üben: [Webseite 1: Repariere das Rezept](https://lernapps.net/coding/app/#html-1)
           en: |
             In the programming workshop (a web page of lernapps.net) you repair Ben's draft yourself. A target picture shows what the page should look like.
 
-            - [Open the task “Repair Ben's draft”](https://lernapps.net/coding/en/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A)
+            - [Open the task “Repair Ben's draft”](https://lernapps.net/coding/en/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
             - For practice: [Web page 1: Repair the recipe](https://lernapps.net/coding/en/app/#html-1)
       - type: text
         text:

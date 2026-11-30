@@ -39,7 +39,7 @@ blocks:
           de: |
             Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt. Frau Berg ist ihre Klassenlehrerin und unterrichtet Informatik. Am Samstag ist Schulfest. Die 9b macht die Kasse, und vorher baut sie die Webseite für das Fest.
 
-            **Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek.
+            **Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek. Mia, du kümmerst dich um den Flohmarkt.
 
             **Selin:** Ich kümmere mich darum, dass alles fertig wird.
 
@@ -47,7 +47,7 @@ blocks:
           en: |
             This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea are 14 years old. Frau Berg is their class teacher and teaches computing. The school fair is on Saturday. Class 9b runs the till, and before that they build the web page for the fair.
 
-            **Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale.
+            **Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale. Mia, you look after the book sale.
 
             **Selin:** I'll make sure everything gets finished.
 
@@ -61,12 +61,12 @@ blocks:
       - type: text
         text:
           de: >-
-            Kannst du das schon? Ich kann einen Algorithmus in einer textbasierten Programmiersprache als Programm
-            schreiben und ausführen. Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm
+            Textbasierte Programmierung: Kannst du schon einen Algorithmus in einer textbasierten Programmiersprache als Programm schreiben und
+            ausführen? Das brauchst du hier. Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm
             liest ihn Zeichen für Zeichen und führt genau aus, was dasteht. Es rät nicht, was du gemeint hast.
           en: >-
-            Can you do this already? I can write an algorithm as a program in a text-based programming language and run
-            it. A program that you write as text is called **source code**. Another program reads it character by
+            Text-based programming: can you already write an algorithm as a program in a text-based programming language and run it? You need
+            that here. A program that you write as text is called **source code**. Another program reads it character by
             character and does exactly what it says. It does not guess what you meant.
       - type: code
         language: python

@@ -16,11 +16,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Ali:** Die Preise gehen in dem ganzen Text unter. Ben hatte sie zu Überschriften gemacht, das war auch nichts.
+            **Ali:** Ich will die Preise hervorheben, aber nicht wie Ben mit Überschriften.
 
             **Selin:** Für das Aussehen gibt es eine eigene Sprache: CSS. Das HTML bleibt, wie es ist.
           en: |
-            **Ali:** The prices get lost in all the text. Ben made them into headings, and that was no good either.
+            **Ali:** I want to make the prices stand out, but not with headings like Ben.
 
             **Selin:** There is a language of its own for the look: CSS. The HTML stays as it is.
       - type: text
@@ -120,14 +120,14 @@ blocks:
             Ein **Elementselektor** wie p wählt alle Elemente dieser Art. Das Attribut **class** gibt Elementen einen
             selbst gewählten Namen, die **Klasse**. Ein **Klassenselektor** beginnt mit einem Punkt: .preis wählt alle
             Elemente mit class="preis", egal welche es sind. span ist ein Element ohne eigene Bedeutung, gut für so eine
-            Markierung. li strong wählt strong in einem li. Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor
+            Markierung. li strong wählt strong, das in einem li steckt (ein Nachfahre). Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor
             dem Element, bei gleichem Selektor die spätere Regel. CSS ist eine **Stylesheet-Sprache**: Sie legt nur das
             Aussehen fest.
           en: >-
             A **type selector** like p chooses all elements of that kind. The attribute **class** gives elements a name
             you choose, the **class**. A **class selector** starts with a dot: .preis chooses all elements with
             class="preis", whatever they are. span is an element with no meaning of its own, good for marking like this.
-            li strong chooses strong inside an li. If two rules want to change the same thing, the class beats the
+            li strong chooses strong that sits inside an li (a descendant). If two rules want to change the same thing, the class beats the
             element, and with the same selector the later rule wins. CSS is a **style sheet language**: it only sets the
             look.
   - type: section

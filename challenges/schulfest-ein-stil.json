@@ -6,8 +6,8 @@
     "en": "One style for all school fair pages"
   },
   "task": {
-    "de": "Die Schulfest-Seiten sollen alle gleich aussehen. Schreib ein CSS für alle: Jede Überschrift h1 ist dunkelblau (navy). Alles mit der Klasse „hinweis“ ist fett und gelb hinterlegt (font-weight, background-color). Alles andere bleibt, wie es ist. Dein CSS wird auch auf anderen Seiten des Schulfests ausprobiert, die du nicht siehst: Es muss dort genauso passen.",
-    "en": "All school fair pages should look the same. Write one CSS for all of them: every heading h1 is dark blue (navy). Everything with the class “hinweis” is bold with a yellow background (font-weight, background-color). Everything else stays as it is. Your CSS is also tried on other pages of the school fair that you do not see: it must fit there too."
+    "de": "Die Schulfest-Seiten sollen alle gleich aussehen. Schreib ein CSS für alle: Jede Überschrift h1 ist grün (green). Alles mit der Klasse „hinweis“ ist fett und gelb hinterlegt (font-weight, background-color). Alles andere bleibt, wie es ist. Dein CSS wird auch auf anderen Seiten des Schulfests ausprobiert, die du nicht siehst: Es muss dort genauso passen.",
+    "en": "All school fair pages should look the same. Write one CSS for all of them: every heading h1 is green. Everything with the class “hinweis” is bold with a yellow background (font-weight, background-color). Everything else stays as it is. Your CSS is also tried on other pages of the school fair that you do not see: it must fit there too."
   },
   "world": {
     "type": "html",
@@ -20,11 +20,11 @@
         {
           "selektor": "h1",
           "stil": {
-            "color": "navy"
+            "color": "green"
           },
           "meldung": {
-            "de": "Jede Überschrift h1 soll dunkelblau (navy) sein, auf allen Seiten.",
-            "en": "Every heading h1 should be dark blue (navy), on all pages."
+            "de": "Jede Überschrift h1 soll grün (green) sein, auf allen Seiten.",
+            "en": "Every heading h1 should be green, on all pages."
           }
         },
         {
@@ -55,8 +55,8 @@
             "color": "black"
           },
           "meldung": {
-            "de": "Die Überschrift h2 bleibt schwarz. Nur h1 wird dunkelblau.",
-            "en": "The heading h2 stays black. Only h1 becomes dark blue."
+            "de": "Die Überschrift h2 bleibt schwarz. Nur h1 wird grün.",
+            "en": "The heading h2 stays black. Only h1 becomes green."
           }
         }
       ]

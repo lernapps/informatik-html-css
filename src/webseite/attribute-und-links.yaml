@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Mia:** Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?
+            **Mia:** Auf die Schulfest-Seite kommt noch: „Um 16 Uhr beginnt der Bücherflohmarkt.“ Kann man auf das Wort klicken und landet auf der Seite vom Flohmarkt?
 
             **Lea:** Und unter „Unsere Stände“ soll unser Waffel-Bild.
 
             **Selin:** Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.
           en: |
-            **Mia:** Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?
+            **Mia:** The school fair page still needs: “Um 16 Uhr beginnt der Bücherflohmarkt.” (The book sale starts at 4 pm.) Can you click on the word and get to the page of the book sale?
 
             **Lea:** And our waffle picture should go below “Unsere Stände”.
 
@@ -235,44 +235,34 @@ blocks:
           - type: code
             language: plaintext
             code: |
-              1  <ul>
-              2  <li><img src="kuchen.svg"
-              3    alt="Kuchen"></li>
-              4  </ul>
-              5  <a href="flohmarkt.html>
-              6    Flohmarkt</a>
+              1  <p><img src="kuchen.svg"
+              2    alt="Kuchen"></p>
+              3  <p><a href="flohmarkt.html>
+              4    Flohmarkt</a></p>
             caption:
               de: Bens Quelltext mit Zeilennummern
               en: Ben's source code with line numbers
         options:
-          - text:
-              de: Zeile 1
-              en: Line 1
+          - text: { de: Zeile 1, en: Line 1 }
             correct: false
             info:
-              de: Das Start-Tag der Liste ist richtig.
-              en: The opening tag of the list is right.
-          - text:
-              de: Zeile 2
-              en: Line 2
+              de: Das Start-Tag von img darf in Zeile 2 weitergehen.
+              en: The opening tag of img may continue in line 2.
+          - text: { de: Zeile 2, en: Line 2 }
             correct: false
             info:
-              de: Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag.
-              en: The opening tag of img may continue in line 3. img needs no closing tag.
-          - text:
-              de: Zeile 4
-              en: Line 4
-            correct: false
-            info:
-              de: Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.
-              en: The closing tag closes the list from line 1. That is right.
-          - text:
-              de: Zeile 5
-              en: Line 5
+              de: alt hat seinen Wert in Anführungszeichen, und img braucht kein End-Tag.
+              en: alt has its value in quotation marks, and img needs no closing tag.
+          - text: { de: Zeile 3, en: Line 3 }
             correct: true
             info:
               de: Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
               en: The closing quotation mark is missing after flohmarkt.html.
+          - text: { de: Zeile 4, en: Line 4 }
+            correct: false
+            info:
+              de: Linktext und End-Tags stimmen.
+              en: The link text and the closing tags are right.
         explanation:
           de: Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.
           en: A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.

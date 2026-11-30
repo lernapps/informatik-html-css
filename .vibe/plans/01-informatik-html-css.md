@@ -4,11 +4,11 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 9, explainer-readable-without-js: 1, usable-at-360px: 1 }
+failedChecks: { accessible: 1, checks-pass: 10, explainer-readable-without-js: 1, usable-at-360px: 1 }
 ---
 
 # Plan: informatik-html-css, first version
@@ -154,6 +154,18 @@ margin, padding, width); Selektoren Element, Klasse, Nachfahre (id nur erwähnt)
 Tabellen, Layout (flex/grid), Kaskade und Spezifität im Detail (ein Satz „die spätere Regel gewinnt“), Urheberrecht von
 Bildern (#505), Hypertext als Struktur (#496), Weg durchs Netz (#502). Sprachen: de und en vollständig.
 
+
+**Prüfung über die ganze App (fachlich und Lernende, eingearbeitet)**
+- Fachlich: `</h2>` schließt nach WHATWG ein offenes `h1` → Bens Tippfehler ist jetzt `</hl>`; fehlendes `</li>` ist
+  kein Syntaxfehler → „zwei Syntaxfehler und ein Verstoß gegen die Hausregel“; Spezifität (Klasse vor Element, dann
+  Reihenfolge) in Text, Komponente und Tests; `alt=""`, wenn das Bild nur den Text daneben wiederholt; `;` trennt
+  Deklarationen; Stil-Link „üblicherweise“ im head; class/span/Nachfahre eingeführt, bevor sie geprüft werden.
+- Lernende: Einstieg von syntaxfehler nutzt das offene `strong` (Meldung Zeile 10, Fehler Zeile 9), Zeilennummern auf
+  Seite und in der Werkstatt gleich; wiederholte Chat-Zeilen an Seitenwechseln umgeschrieben; Mia kümmert sich um den
+  Flohmarkt (Auftrag von Frau Berg); die 9b wird auf syntax-und-semantik kurz vorgestellt; `rel` und „Kopfbereich“
+  erklärt; Wiederholungssatz nennt die Kompetenz; in schulfest-ein-stil ist die Farbe der Geschichte grün; Text auf
+  grundgeruest gekürzt; Challenges an die neuen Entwürfe angepasst und live geprüft (alle Lösungen grün, alle falschen
+  Fassungen rot mit erwarteter Meldung).
 
 ## Explore
 
@@ -433,7 +445,7 @@ coding, Herkunft im Kopf, CC BY 4.0).
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

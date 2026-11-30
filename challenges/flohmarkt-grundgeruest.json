@@ -6,8 +6,8 @@
     "en": "The page for the book sale"
   },
   "task": {
-    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der 9b“. Im body stehen die Überschrift „Bücherflohmarkt“, der Absatz „Am Samstag ab 16 Uhr in der Schulbibliothek.“ und eine Liste mit drei Punkten: Krimis, Comics, Sachbücher.",
-    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der 9b”. The body holds the heading “Bücherflohmarkt”, the paragraph “Am Samstag ab 16 Uhr in der Schulbibliothek.” and a list with three items: Krimis, Comics, Sachbücher."
+    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der Bibliothek“. Im body stehen die Überschrift „Bücherflohmarkt“, der Absatz „Am Samstag ab 16 Uhr in der Schulbibliothek.“ und eine Liste mit drei Punkten: Krimis, Comics, Sachbücher.",
+    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der Bibliothek”. The body holds the heading “Bücherflohmarkt”, the paragraph “Am Samstag ab 16 Uhr in der Schulbibliothek.” and a list with three items: Krimis, Comics, Sachbücher."
   },
   "world": {
     "type": "html",
@@ -20,10 +20,10 @@
       "erwartet": [
         {
           "selektor": "head title",
-          "text": "Bücherflohmarkt der 9b",
+          "text": "Bücherflohmarkt der Bibliothek",
           "meldung": {
-            "de": "In <head> fehlt <title>Bücherflohmarkt der 9b</title>.",
-            "en": "<title>Bücherflohmarkt der 9b</title> is missing in <head>."
+            "de": "In <head> fehlt <title>Bücherflohmarkt der Bibliothek</title>.",
+            "en": "<title>Bücherflohmarkt der Bibliothek</title> is missing in <head>."
           }
         },
         {
