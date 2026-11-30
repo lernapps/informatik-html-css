@@ -179,9 +179,13 @@ lets learners read and interpret code, and links workshop challenges. It never r
 1. Take the competency from the map (strand `sprachen-automaten`), id and "Ich kann …" unchanged; order by `requires`.
 2. Add `src/<chapter>/chapter.yaml` and pages with the sections above; continue the story table (no new prices).
 3. Exercises from the patterns; GeteilteAnsicht for code and page; a challenge in `challenges/<id>.json` with
-   solution and wrong solutions, run `node scripts/challenges.mjs`, paste the links.
+   solution and wrong solutions, run `node scripts/challenges.ts` and `node scripts/challenges-live.ts <id>` (HTML solutions are only checked
+   live), paste the links from `node scripts/challenges.ts --links`.
 4. Glossary entries for new terms (de, en); English tree complete.
-5. `npx --no -- lernapps check`; screenshots at 360 and 1280 px; commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (heute:
+   je Kapitel zwei Schritte; regeln 3 Übungen je Seite, webseite 2 je Seite; nur Übungen, die ohne ihre Seite
+   verständlich sind, Code im `material`).
+6. `npx --no -- lernapps check`; screenshots at 360 and 1280 px; commit.
 
 ## Rules learned from mistakes
 

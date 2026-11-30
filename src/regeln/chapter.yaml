@@ -6,3 +6,13 @@ summary:
   de: Computersprachen haben feste Schreibregeln und eine Bedeutung. Du findest Fehler in Bens Entwurf und behebst sie.
   en: Computer languages have fixed rules for writing and a meaning. You find the mistakes in Ben's draft and fix them.
 pages: [quelltext, syntax-und-semantik, syntaxfehler]
+selfAssessment:
+  pages:
+    - exercises:
+        - /regeln/syntax-und-semantik/#saetze-sortieren
+        - /regeln/syntax-und-semantik/#fehler-einordnen
+        - /regeln/syntax-und-semantik/#syntax-regeln
+    - exercises:
+        - /regeln/syntaxfehler/#wo-steckt-der-fehler
+        - /regeln/syntaxfehler/#meldung-reparatur
+        - /regeln/syntaxfehler/#reparieren-reihenfolge

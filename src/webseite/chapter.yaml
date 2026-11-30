@@ -6,3 +6,15 @@ summary:
   de: Die Schulfest-Seite der 9b wächst vom Grundgerüst über Bilder und Links zu einer gestalteten Seite.
   en: The school fair page of class 9b grows from the basic structure to pictures and links and a styled page.
 pages: [grundgeruest, attribute-und-links, css, trennen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /webseite/grundgeruest/#geruest-ordnen
+        - /webseite/grundgeruest/#richtig-verschachtelt
+        - /webseite/attribute-und-links/#richtiger-link
+        - /webseite/attribute-und-links/#guter-alternativtext
+    - exercises:
+        - /webseite/css/#was-wird-blau
+        - /webseite/css/#semikolon-vorhersage
+        - /webseite/trennen/#was-macht-welcher-teil
+        - /webseite/trennen/#wohin-link
