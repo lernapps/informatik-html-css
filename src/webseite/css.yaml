@@ -148,9 +148,11 @@ blocks:
             <h1>Schulfest der 9b</h1>
             <ul>
               <li>Waffel
-                <span class="preis">2,50 €</span></li>
+                <span class="preis">
+                2,50 €</span></li>
               <li>Saft
-                <span class="preis">1,50 €</span></li>
+                <span class="preis">
+                1,50 €</span></li>
             </ul>
           css: |
             h1 {
