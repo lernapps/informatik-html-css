@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-BLEX6os5.js"></script>
+    <link rel="stylesheet" crossorigin href="../../../assets/index-DUdSgVfk.css">
+    <title>Attributes and links – Languages for computers: HTML and CSS</title>
+    <meta name="description" content="With attributes you give an HTML element more details: where a link leads and which picture appears." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../webseite/attribute-und-links/" />
+    <link rel="alternate" hreflang="en" href="../../../en/webseite/attribute-und-links/" />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../webseite/attribute-und-links/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/webseite/attribute-und-links/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li aria-current="page">Attributes and links</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-html-css" data-page-key="webseite/attribute-und-links">
+<div class="explainer-title-row">
+<h1>Attributes and links</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/webseite/attribute-und-links/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧webseite/attribute-und-links/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-html-css","page":{"id":"attribute-und-links","title":"Attributes and links","exercises":[{"id":"wohin-fuehrt-der-link","section":"einstieg","numbered":false},{"id":"attribut-bedeutung","section":"uebung","numbered":false},{"id":"fehler-im-attribut","section":"uebung","numbered":false},{"id":"richtiger-link","section":"uebung","numbered":false},{"id":"link-bauen","section":"uebung","numbered":false},{"id":"guter-alternativtext","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung","werkstatt"]},"tutor":"webseite/attribute-und-links/tutor/","markdown":"webseite/attribute-und-links/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">A link to the book sale</a></li><li><a href="#erklaerung">How an attribute is built</a></li><li><a href="#beispiel">The school fair page with a link and a picture</a></li><li><a href="#uebung">Practice</a></li><li><a href="#werkstatt">Build it yourself in the workshop</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">A link to the book sale</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="3553a36b" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Mia:</strong> Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?</p>
+<p><strong>Lea:</strong> And our waffle picture should go in front of the waffle in the list.</p>
+<p><strong>Selin:</strong> The basic structure is done. Now we need attributes.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="a99e3f6b" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Here you learn how to give an HTML element more details with an <strong>attribute</strong>: where a link leads and which picture appears. You already know elements with an opening tag and a closing tag from the basic structure. Guess first:</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/3" data-block-id="036e2719" data-block-type="single-choice" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="wohin-fuehrt-der-link">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wohin-fuehrt-der-link" data-id="wohin-fuehrt-der-link" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Where does a click on this link take you?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Zum Flohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre><figcaption>A link with the link text “Zum Flohmarkt” (to the book sale)</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="0"> <span>To the page flohmarkt.html</span></label>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="1"> <span>To a page called “Zum Flohmarkt”</span></label>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="2"> <span>Nowhere, because the address does not start with https</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>To the page flohmarkt.html</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The target is in the opening tag after href.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>To a page called “Zum Flohmarkt”</strong></p><p>“Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nowhere, because the address does not start with https</strong></p><p>flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that.</p></li>
+</ul>
+<p class="question-explanation">href in the opening tag says where the link leads. The link text between the tags is what you click.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>To the page flohmarkt.html</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The target is in the opening tag after href.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>To a page called “Zum Flohmarkt”</strong></p><p>“Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nowhere, because the address does not start with https</strong></p><p>flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that.</p></li>
+</ul>
+<p class="question-explanation">href in the opening tag says where the link leads. The link text between the tags is what you click.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wohin-fuehrt-der-link","text":"Where does a click on this link take you?","explanation":"href in the opening tag says where the link leads. The link text between the tags is what you click.","links":[],"material":[{"type":"code","language":"html","code":"\u003ca href=\"flohmarkt.html\">Zum Flohmarkt\u003c/a>","caption":"A link with the link text “Zum Flohmarkt” (to the book sale)"}],"type":"single-choice","options":[{"text":"To the page flohmarkt.html","correct":true,"info":"The target is in the opening tag after href."},{"text":"To a page called “Zum Flohmarkt”","correct":false,"info":"“Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else."},{"text":"Nowhere, because the address does not start with https","correct":false,"info":"flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">How an attribute is built</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="8e56d939" data-block-type="code" data-block-order="4">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre><figcaption>Element a, in the opening tag the attribute href with the value flohmarkt.html, the link text in between</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="ba0394e8" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-attribut"><a href="../../../en/glossar/#attribut">attribute</a></dfn></dt><dd><p>An extra detail for an HTML element. It goes in the opening tag, never in the closing tag: name, =, value in quotation marks. A space separates several attributes.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="0adf879b" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>The element <strong>a</strong> makes a <strong>link</strong>. <strong>href</strong> names the <strong>link target</strong>: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/" rel="noopener">structure of a URL</a>). The <strong>link text</strong> is what you click. It should say where you go.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="94f6bafc" data-block-type="code" data-block-order="7">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span></code></pre><figcaption>Element img with the attributes src and alt, without a closing tag</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="9208c2a0" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>img</strong> shows a picture. It is a <strong>void element</strong>: only an opening tag, no closing tag. <strong>src</strong> names the picture file. <strong>alt</strong> is the <strong>alt text</strong>: it replaces the picture for everyone who cannot see it, for example when a screen reader reads aloud. It describes what can be seen and is not a title.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">The school fair page with a link and a picture</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="8f1fe6e1" data-block-type="code" data-block-order="9">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Schulfest der 9b<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Samstag, 14 bis 18 Uhr<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Unsere Stände<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span>
+    Waffel 2,50 €
+  <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Saft 1,50 €<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
+  Um 16 Uhr beginnt der
+  <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>.
+<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+</code></pre><figcaption>Selin's version: the browser shows the picture in front of “Waffel 2,50 €” and underlines “Bücherflohmarkt” as a link.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="f5003348" data-block-type="note" data-block-order="10">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">The workshop rule</h3>
+<div class="explainer-block" data-block="beispiel/2/1" data-block-id="47a303c2" data-block-type="text" data-block-order="11">
+<div class="block-text"><p>HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them. That way it finds mistakes safely.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="82af43f5" data-block-type="matching" data-block-order="12">
+<div class="explainer-exercise explainer-question" id="attribut-bedeutung">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-attribut-bedeutung" data-id="attribut-bedeutung" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which detail does each attribute give?</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>href</span> <select name="frage-attribut-bedeutung-0" data-left="0"><option value="">please choose</option><option value="2">what the picture shows, as text</option><option value="1">which picture file appears</option><option value="0">where a link leads</option><option value="3">what you click on a link</option></select></label></li>
+<li><label><span>src</span> <select name="frage-attribut-bedeutung-1" data-left="1"><option value="">please choose</option><option value="2">what the picture shows, as text</option><option value="1">which picture file appears</option><option value="0">where a link leads</option><option value="3">what you click on a link</option></select></label></li>
+<li><label><span>alt</span> <select name="frage-attribut-bedeutung-2" data-left="2"><option value="">please choose</option><option value="2">what the picture shows, as text</option><option value="1">which picture file appears</option><option value="0">where a link leads</option><option value="3">what you click on a link</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> href – where a link leads; src – which picture file appears; alt – what the picture shows, as text</p>
+<p class="question-explanation">href, src and alt go in the opening tag. The link text stands between the tags.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> href – where a link leads; src – which picture file appears; alt – what the picture shows, as text</p>
+<p class="question-explanation">href, src and alt go in the opening tag. The link text stands between the tags.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"attribut-bedeutung","text":"Which detail does each attribute give?","explanation":"href, src and alt go in the opening tag. The link text stands between the tags.","links":[],"hint":"The link text is not an attribute. It stands between the opening tag and the closing tag.","type":"matching","pairs":[{"left":"href","right":"where a link leads"},{"left":"src","right":"which picture file appears"},{"left":"alt","right":"what the picture shows, as text"}],"distractors":["what you click on a link"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="ff02b349" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="fehler-im-attribut">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-fehler-im-attribut" data-id="fehler-im-attribut" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">The workshop reports a syntax error in Ben's source code. Which line is it in?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Waffel&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&gt;Flohmarkt&lt;/a&gt;
+</span></span></code></pre><figcaption>Ben's source code, four lines</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="0"> <span>Line 2</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="1"> <span>Line 3</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Line 4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 2</strong></p><p>This line is right. img is a void element and needs no closing tag.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 3</strong></p><p>The closing tag closes the list from line 1. That is right.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Line 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+</ul>
+<p class="question-explanation">A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 2</strong></p><p>This line is right. img is a void element and needs no closing tag.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 3</strong></p><p>The closing tag closes the list from line 1. That is right.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Line 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+</ul>
+<p class="question-explanation">A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"fehler-im-attribut","text":"The workshop reports a syntax error in Ben's source code. Which line is it in?","explanation":"A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.","links":[],"material":[{"type":"code","language":"html","code":"\u003cul>\n  \u003cli>\u003cimg src=\"waffel.svg\" alt=\"Waffel\">\u003c/li>\n\u003c/ul>\n\u003ca href=\"flohmarkt.html>Flohmarkt\u003c/a>\n","caption":"Ben's source code, four lines"}],"type":"single-choice","options":[{"text":"Line 2","correct":false,"info":"This line is right. img is a void element and needs no closing tag."},{"text":"Line 3","correct":false,"info":"The closing tag closes the list from line 1. That is right."},{"text":"Line 4","correct":true,"info":"The closing quotation mark is missing after flohmarkt.html."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="67db4ff8" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="richtiger-link">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-richtiger-link" data-id="richtiger-link" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which line does that?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span>&gt;</span>Bücherflohmarkt&lt;/a href=&quot;flohmarkt.html&quot;&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;Bücherflohmarkt&quot;</span>&gt;</span>flohmarkt.html<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+</code></pre><figcaption>Four attempts, lines 1 to 4</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="0"> <span>Line 1</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="1"> <span>Line 2</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="2"> <span>Line 3</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="3"> <span>Line 4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Line 1</strong> <span class="question-badge question-badge-right">right answer</span></p><p>href goes in the opening tag, the link text in between.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>An attribute never goes in the closing tag. This way the link has no target.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Line 3</strong></p><p>Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Line 4</strong></p><p>src names the picture file for img. The target of a link is named by href.</p></li>
+</ul>
+<p class="question-explanation">The link target is in href in the opening tag, the link text between the tags.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Line 1</strong> <span class="question-badge question-badge-right">right answer</span></p><p>href goes in the opening tag, the link text in between.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>An attribute never goes in the closing tag. This way the link has no target.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Line 3</strong></p><p>Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Line 4</strong></p><p>src names the picture file for img. The target of a link is named by href.</p></li>
+</ul>
+<p class="question-explanation">The link target is in href in the opening tag, the link text between the tags.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"richtiger-link","text":"Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which line does that?","explanation":"The link target is in href in the opening tag, the link text between the tags.","links":[],"material":[{"type":"code","language":"html","code":"\u003ca href=\"flohmarkt.html\">Bücherflohmarkt\u003c/a>\n\u003ca>Bücherflohmarkt\u003c/a href=\"flohmarkt.html\">\n\u003ca href=\"Bücherflohmarkt\">flohmarkt.html\u003c/a>\n\u003ca src=\"flohmarkt.html\">Bücherflohmarkt\u003c/a>\n","caption":"Four attempts, lines 1 to 4"}],"type":"single-choice","options":[{"text":"Line 1","correct":true,"info":"href goes in the opening tag, the link text in between."},{"text":"Line 2","correct":false,"info":"An attribute never goes in the closing tag. This way the link has no target."},{"text":"Line 3","correct":false,"info":"Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist."},{"text":"Line 4","correct":false,"info":"src names the picture file for img. The target of a link is named by href."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="1665f11e" data-block-type="ordering" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="link-bauen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-link-bauen" data-id="link-bauen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Put the parts in the right order so that they make a link to the book sale.</legend>
+<p class="question-hint">Give each entry its place: 1 for the first.</p>
+<ul class="question-pairs">
+<li><label><span>Bücherflohmarkt</span> <select name="frage-link-bauen-3" data-item="3"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>href=&quot;flohmarkt.html&quot;</span> <select name="frage-link-bauen-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>&lt;/a&gt;</span> <select name="frage-link-bauen-4" data-item="4"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>&gt;</span> <select name="frage-link-bauen-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>&lt;a</span> <select name="frage-link-bauen-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 1. &lt;a, 2. href=&quot;flohmarkt.html&quot;, 3. &gt;, 4. Bücherflohmarkt, 5. &lt;/a&gt;</p>
+<p class="question-explanation">The opening tag with the attribute, then the link text, then the closing tag.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 1. &lt;a, 2. href=&quot;flohmarkt.html&quot;, 3. &gt;, 4. Bücherflohmarkt, 5. &lt;/a&gt;</p>
+<p class="question-explanation">The opening tag with the attribute, then the link text, then the closing tag.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"link-bauen","text":"Put the parts in the right order so that they make a link to the book sale.","explanation":"The opening tag with the attribute, then the link text, then the closing tag.","links":[],"hint":"The attribute belongs in the opening tag, before its >.","type":"ordering","items":["\u003ca","href=\"flohmarkt.html\"",">","Bücherflohmarkt","\u003c/a>"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="37dbf530" data-block-type="multiple-choice" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="guter-alternativtext">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-guter-alternativtext" data-id="guter-alternativtext" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Lea puts this picture in front of “Waffel 2,50 €”. Which alt texts are good?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/waffel.svg" alt="A golden waffle in the shape of a heart with a waffle pattern." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: Programming workshop lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: Programming workshop lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The picture waffel.svg</p></figcaption></figure></div>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="0"> <span><code>alt=&quot;Eine Waffel&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="1"> <span><code>alt=&quot;Waffel in Herzform&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="2"> <span><code>alt=&quot;waffel.svg&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="3"> <span><code>alt=&quot;Bild&quot;</code></span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong><code>alt=&quot;Eine Waffel&quot;</code></strong> <span class="question-badge question-badge-right">right answer</span></p><p>Short, and says what can be seen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong><code>alt=&quot;Waffel in Herzform&quot;</code></strong> <span class="question-badge question-badge-right">right answer</span></p><p>Says what can be seen, even the shape.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong><code>alt=&quot;waffel.svg&quot;</code></strong></p><p>The file name is already in src. Nobody learns what the picture shows.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong><code>alt=&quot;Bild&quot;</code></strong></p><p>The screen reader already says that it is a picture. What it shows is missing.</p></li>
+</ul>
+<p class="question-explanation">A good alt text replaces the picture. It briefly describes what can be seen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong><code>alt=&quot;Eine Waffel&quot;</code></strong> <span class="question-badge question-badge-right">right answer</span></p><p>Short, and says what can be seen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong><code>alt=&quot;Waffel in Herzform&quot;</code></strong> <span class="question-badge question-badge-right">right answer</span></p><p>Says what can be seen, even the shape.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong><code>alt=&quot;waffel.svg&quot;</code></strong></p><p>The file name is already in src. Nobody learns what the picture shows.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong><code>alt=&quot;Bild&quot;</code></strong></p><p>The screen reader already says that it is a picture. What it shows is missing.</p></li>
+</ul>
+<p class="question-explanation">A good alt text replaces the picture. It briefly describes what can be seen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"guter-alternativtext","text":"Lea puts this picture in front of “Waffel 2,50 €”. Which alt texts are good?","explanation":"A good alt text replaces the picture. It briefly describes what can be seen.","links":[],"material":[{"type":"figure","image":"images/waffel.svg","alt":"A golden waffle in the shape of a heart with a waffle pattern.","caption":"The picture waffel.svg","source":"Programming workshop lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"multiple-choice","options":[{"text":"`alt=\"Eine Waffel\"`","correct":true,"info":"Short, and says what can be seen."},{"text":"`alt=\"Waffel in Herzform\"`","correct":true,"info":"Says what can be seen, even the shape."},{"text":"`alt=\"waffel.svg\"`","correct":false,"info":"The file name is already in src. Nobody learns what the picture shows."},{"text":"`alt=\"Bild\"`","correct":false,"info":"The screen reader already says that it is a picture. What it shows is missing."}]},"rendered":{"`alt=\"Eine Waffel\"`":"\u003ccode>alt=&quot;Eine Waffel&quot;\u003c/code>","`alt=\"Waffel in Herzform\"`":"\u003ccode>alt=&quot;Waffel in Herzform&quot;\u003c/code>","`alt=\"waffel.svg\"`":"\u003ccode>alt=&quot;waffel.svg&quot;\u003c/code>","`alt=\"Bild\"`":"\u003ccode>alt=&quot;Bild&quot;\u003c/code>"}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="werkstatt">Build it yourself in the workshop</h2>
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="6ccd4153" data-block-type="text" data-block-order="17">
+<div class="block-text"><p>In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once.</p>
+<ul>
+<li><a href="https://lernapps.net/coding/en/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv" rel="noopener">Open the task “A link and a picture for the school fair”</a></li>
+<li>For practice: <a href="https://lernapps.net/coding/en/app/#html-5" rel="noopener">Web page 5: A link</a> and <a href="https://lernapps.net/coding/en/app/#html-6" rel="noopener">Web page 6: A picture</a></li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="werkstatt/2" data-block-id="5ac719c6" data-block-type="text" data-block-order="18">
+<div class="block-text"><p><strong>Ali:</strong> The link and the waffle are in place. But the prices get lost in all the text.</p>
+<p><strong>Selin:</strong> Then let&#39;s style the page. There is a second language for that: CSS.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Languages for computers: HTML and CSS”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"></nav>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"991ad80","page":{"title":"Attributes and links","order":0}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

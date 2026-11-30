@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "strand": "informatik/sprachen-automaten",
+  "pages": [
+    {
+      "path": "webseite/attribute-und-links/",
+      "title": {
+        "de": "Attribute und Links",
+        "en": "Attributes and links"
+      },
+      "competencies": [
+        "html-attribute-und-links"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-BLEX6os5.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-DUdSgVfk.css">
+    <title>Attribute und Links – Sprachen für den Computer: HTML und CSS</title>
+    <meta name="description" content="Mit Attributen gibst du einem HTML-Element mehr Angaben: wohin ein Link führt und welches Bild erscheint." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../webseite/attribute-und-links/" />
+    <link rel="alternate" hreflang="en" href="../../en/webseite/attribute-und-links/" />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../webseite/attribute-und-links/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/webseite/attribute-und-links/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li aria-current="page">Attribute und Links</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-html-css" data-page-key="webseite/attribute-und-links">
+<div class="explainer-title-row">
+<h1>Attribute und Links</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../webseite/attribute-und-links/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧webseite/attribute-und-links/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-html-css","page":{"id":"attribute-und-links","title":"Attribute und Links","exercises":[{"id":"wohin-fuehrt-der-link","section":"einstieg","numbered":false},{"id":"attribut-bedeutung","section":"uebung","numbered":false},{"id":"fehler-im-attribut","section":"uebung","numbered":false},{"id":"richtiger-link","section":"uebung","numbered":false},{"id":"link-bauen","section":"uebung","numbered":false},{"id":"guter-alternativtext","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung","werkstatt"]},"tutor":"webseite/attribute-und-links/tutor/","markdown":"webseite/attribute-und-links/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Ein Link zum Flohmarkt</a></li><li><a href="#erklaerung">So ist ein Attribut gebaut</a></li><li><a href="#beispiel">Die Schulfest-Seite mit Link und Bild</a></li><li><a href="#uebung">Übung</a></li><li><a href="#werkstatt">Selbst bauen in der Werkstatt</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Ein Link zum Flohmarkt</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="3553a36b" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Mia:</strong> Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?</p>
+<p><strong>Lea:</strong> Und vor die Waffel in der Liste soll unser Waffel-Bild.</p>
+<p><strong>Selin:</strong> Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="a99e3f6b" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Hier lernst du, wie du einem HTML-Element mit einem <strong>Attribut</strong> mehr Angaben gibst: wohin ein Link führt und welches Bild erscheint. Du kennst schon Elemente mit Start-Tag und End-Tag aus dem Grundgerüst. Rate zuerst:</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/3" data-block-id="036e2719" data-block-type="single-choice" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="wohin-fuehrt-der-link">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-wohin-fuehrt-der-link" data-id="wohin-fuehrt-der-link" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Wohin kommt man mit einem Klick auf diesen Link?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Zum Flohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre><figcaption>Ein Link mit dem Linktext „Zum Flohmarkt“</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="0"> <span>Zur Seite flohmarkt.html</span></label>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="1"> <span>Zu einer Seite mit dem Namen „Zum Flohmarkt“</span></label>
+<label class="question-option"><input type="radio" name="frage-wohin-fuehrt-der-link" value="2"> <span>Nirgendwohin, weil die Adresse nicht mit https beginnt</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zur Seite flohmarkt.html</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Das Ziel steht im Start-Tag hinter href.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zu einer Seite mit dem Namen „Zum Flohmarkt“</strong></p><p>„Zum Flohmarkt“ ist der Linktext, also das, worauf man klickt. Wohin es geht, steht woanders.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nirgendwohin, weil die Adresse nicht mit https beginnt</strong></p><p>flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse.</p></li>
+</ul>
+<p class="question-explanation">href im Start-Tag sagt, wohin der Link führt. Der Linktext zwischen den Tags ist das, worauf man klickt.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zur Seite flohmarkt.html</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Das Ziel steht im Start-Tag hinter href.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zu einer Seite mit dem Namen „Zum Flohmarkt“</strong></p><p>„Zum Flohmarkt“ ist der Linktext, also das, worauf man klickt. Wohin es geht, steht woanders.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nirgendwohin, weil die Adresse nicht mit https beginnt</strong></p><p>flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse.</p></li>
+</ul>
+<p class="question-explanation">href im Start-Tag sagt, wohin der Link führt. Der Linktext zwischen den Tags ist das, worauf man klickt.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"wohin-fuehrt-der-link","text":"Wohin kommt man mit einem Klick auf diesen Link?","explanation":"href im Start-Tag sagt, wohin der Link führt. Der Linktext zwischen den Tags ist das, worauf man klickt.","links":[],"material":[{"type":"code","language":"html","code":"\u003ca href=\"flohmarkt.html\">Zum Flohmarkt\u003c/a>","caption":"Ein Link mit dem Linktext „Zum Flohmarkt“"}],"type":"single-choice","options":[{"text":"Zur Seite flohmarkt.html","correct":true,"info":"Das Ziel steht im Start-Tag hinter href."},{"text":"Zu einer Seite mit dem Namen „Zum Flohmarkt“","correct":false,"info":"„Zum Flohmarkt“ ist der Linktext, also das, worauf man klickt. Wohin es geht, steht woanders."},{"text":"Nirgendwohin, weil die Adresse nicht mit https beginnt","correct":false,"info":"flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">So ist ein Attribut gebaut</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="8e56d939" data-block-type="code" data-block-order="4">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre><figcaption>Element a, im Start-Tag das Attribut href mit dem Wert flohmarkt.html, dazwischen der Linktext</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="ba0394e8" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-attribut"><a href="../../glossar/#attribut">Attribut</a></dfn></dt><dd><p>Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen. Mehrere Attribute trennt ein Leerzeichen.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="0adf879b" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>Das Element <strong>a</strong> macht einen <strong>Link</strong>. <strong>href</strong> nennt das <strong>Linkziel</strong>: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr im Baustein <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/" rel="noopener">Aufbau einer URL</a>). Der <strong>Linktext</strong> ist das, worauf man klickt. Er soll sagen, wohin es geht.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="94f6bafc" data-block-type="code" data-block-order="7">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span></code></pre><figcaption>Element img mit den Attributen src und alt, ohne End-Tag</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="9208c2a0" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>img</strong> zeigt ein Bild. Es ist ein <strong>leeres Element</strong>: nur ein Start-Tag, kein End-Tag. <strong>src</strong> nennt die Bilddatei. <strong>alt</strong> ist der <strong>Alternativtext</strong>: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader vorliest. Er beschreibt, was zu sehen ist, und ist kein Titel.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Die Schulfest-Seite mit Link und Bild</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="8f1fe6e1" data-block-type="code" data-block-order="9">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Schulfest der 9b<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Samstag, 14 bis 18 Uhr<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Unsere Stände<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span>
+    Waffel 2,50 €
+  <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Saft 1,50 €<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
+  Um 16 Uhr beginnt der
+  <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>.
+<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+</code></pre><figcaption>Selins Fassung: der Browser zeigt vor „Waffel 2,50 €“ das Bild und unterstreicht „Bücherflohmarkt“ als Link.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="f5003348" data-block-type="note" data-block-order="10">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Hausregel der Werkstatt</h3>
+<div class="explainer-block" data-block="beispiel/2/1" data-block-id="47a303c2" data-block-type="text" data-block-order="11">
+<div class="block-text"><p>HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer. So findet sie Fehler sicher.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="82af43f5" data-block-type="matching" data-block-order="12">
+<div class="explainer-exercise explainer-question" id="attribut-bedeutung">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-attribut-bedeutung" data-id="attribut-bedeutung" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche Angabe macht welches Attribut?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>href</span> <select name="frage-attribut-bedeutung-0" data-left="0"><option value="">bitte wählen</option><option value="2">was das Bild zeigt, als Text</option><option value="1">welche Bilddatei erscheint</option><option value="0">wohin ein Link führt</option><option value="3">worauf man beim Link klickt</option></select></label></li>
+<li><label><span>src</span> <select name="frage-attribut-bedeutung-1" data-left="1"><option value="">bitte wählen</option><option value="2">was das Bild zeigt, als Text</option><option value="1">welche Bilddatei erscheint</option><option value="0">wohin ein Link führt</option><option value="3">worauf man beim Link klickt</option></select></label></li>
+<li><label><span>alt</span> <select name="frage-attribut-bedeutung-2" data-left="2"><option value="">bitte wählen</option><option value="2">was das Bild zeigt, als Text</option><option value="1">welche Bilddatei erscheint</option><option value="0">wohin ein Link führt</option><option value="3">worauf man beim Link klickt</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> href – wohin ein Link führt; src – welche Bilddatei erscheint; alt – was das Bild zeigt, als Text</p>
+<p class="question-explanation">href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> href – wohin ein Link führt; src – welche Bilddatei erscheint; alt – was das Bild zeigt, als Text</p>
+<p class="question-explanation">href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"attribut-bedeutung","text":"Welche Angabe macht welches Attribut?","explanation":"href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags.","links":[],"hint":"Der Linktext ist kein Attribut. Er steht zwischen Start-Tag und End-Tag.","type":"matching","pairs":[{"left":"href","right":"wohin ein Link führt"},{"left":"src","right":"welche Bilddatei erscheint"},{"left":"alt","right":"was das Bild zeigt, als Text"}],"distractors":["worauf man beim Link klickt"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="ff02b349" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="fehler-im-attribut">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-fehler-im-attribut" data-id="fehler-im-attribut" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Die Werkstatt meldet bei Bens Quelltext einen Syntaxfehler. In welcher Zeile steckt er?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Waffel&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&gt;Flohmarkt&lt;/a&gt;
+</span></span></code></pre><figcaption>Bens Quelltext, vier Zeilen</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="0"> <span>Zeile 2</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="1"> <span>Zeile 3</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Zeile 4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Diese Zeile ist richtig. img ist ein leeres Element und braucht kein End-Tag.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 3</strong></p><p>Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Zeile 4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+</ul>
+<p class="question-explanation">Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Diese Zeile ist richtig. img ist ein leeres Element und braucht kein End-Tag.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 3</strong></p><p>Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Zeile 4</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+</ul>
+<p class="question-explanation">Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"fehler-im-attribut","text":"Die Werkstatt meldet bei Bens Quelltext einen Syntaxfehler. In welcher Zeile steckt er?","explanation":"Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.","links":[],"material":[{"type":"code","language":"html","code":"\u003cul>\n  \u003cli>\u003cimg src=\"waffel.svg\" alt=\"Waffel\">\u003c/li>\n\u003c/ul>\n\u003ca href=\"flohmarkt.html>Flohmarkt\u003c/a>\n","caption":"Bens Quelltext, vier Zeilen"}],"type":"single-choice","options":[{"text":"Zeile 2","correct":false,"info":"Diese Zeile ist richtig. img ist ein leeres Element und braucht kein End-Tag."},{"text":"Zeile 3","correct":false,"info":"Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig."},{"text":"Zeile 4","correct":true,"info":"Hinter flohmarkt.html fehlt das schließende Anführungszeichen."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="67db4ff8" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="richtiger-link">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-richtiger-link" data-id="richtiger-link" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welche Zeile macht das?</legend>
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span>&gt;</span>Bücherflohmarkt&lt;/a href=&quot;flohmarkt.html&quot;&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;Bücherflohmarkt&quot;</span>&gt;</span>flohmarkt.html<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+</code></pre><figcaption>Vier Versuche, Zeile 1 bis 4</figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="0"> <span>Zeile 1</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="1"> <span>Zeile 2</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="2"> <span>Zeile 3</span></label>
+<label class="question-option"><input type="radio" name="frage-richtiger-link" value="3"> <span>Zeile 4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>href steht im Start-Tag, der Linktext dazwischen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Zeile 3</strong></p><p>Ziel und Linktext sind vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Zeile 4</strong></p><p>src nennt bei img die Bilddatei. Das Ziel eines Links nennt href.</p></li>
+</ul>
+<p class="question-explanation">Das Linkziel steht in href im Start-Tag, der Linktext zwischen den Tags.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>href steht im Start-Tag, der Linktext dazwischen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Zeile 3</strong></p><p>Ziel und Linktext sind vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Zeile 4</strong></p><p>src nennt bei img die Bilddatei. Das Ziel eines Links nennt href.</p></li>
+</ul>
+<p class="question-explanation">Das Linkziel steht in href im Start-Tag, der Linktext zwischen den Tags.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"richtiger-link","text":"Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welche Zeile macht das?","explanation":"Das Linkziel steht in href im Start-Tag, der Linktext zwischen den Tags.","links":[],"material":[{"type":"code","language":"html","code":"\u003ca href=\"flohmarkt.html\">Bücherflohmarkt\u003c/a>\n\u003ca>Bücherflohmarkt\u003c/a href=\"flohmarkt.html\">\n\u003ca href=\"Bücherflohmarkt\">flohmarkt.html\u003c/a>\n\u003ca src=\"flohmarkt.html\">Bücherflohmarkt\u003c/a>\n","caption":"Vier Versuche, Zeile 1 bis 4"}],"type":"single-choice","options":[{"text":"Zeile 1","correct":true,"info":"href steht im Start-Tag, der Linktext dazwischen."},{"text":"Zeile 2","correct":false,"info":"Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel."},{"text":"Zeile 3","correct":false,"info":"Ziel und Linktext sind vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt."},{"text":"Zeile 4","correct":false,"info":"src nennt bei img die Bilddatei. Das Ziel eines Links nennt href."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="1665f11e" data-block-type="ordering" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="link-bauen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-link-bauen" data-id="link-bauen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Bring die Teile in die richtige Reihenfolge, sodass ein Link zum Flohmarkt entsteht.</legend>
+<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
+<ul class="question-pairs">
+<li><label><span>Bücherflohmarkt</span> <select name="frage-link-bauen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>href=&quot;flohmarkt.html&quot;</span> <select name="frage-link-bauen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>&lt;/a&gt;</span> <select name="frage-link-bauen-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>&gt;</span> <select name="frage-link-bauen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>&lt;a</span> <select name="frage-link-bauen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 1. &lt;a, 2. href=&quot;flohmarkt.html&quot;, 3. &gt;, 4. Bücherflohmarkt, 5. &lt;/a&gt;</p>
+<p class="question-explanation">Start-Tag mit Attribut, dann der Linktext, dann das End-Tag.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 1. &lt;a, 2. href=&quot;flohmarkt.html&quot;, 3. &gt;, 4. Bücherflohmarkt, 5. &lt;/a&gt;</p>
+<p class="question-explanation">Start-Tag mit Attribut, dann der Linktext, dann das End-Tag.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"link-bauen","text":"Bring die Teile in die richtige Reihenfolge, sodass ein Link zum Flohmarkt entsteht.","explanation":"Start-Tag mit Attribut, dann der Linktext, dann das End-Tag.","links":[],"hint":"Das Attribut gehört ins Start-Tag, vor sein >.","type":"ordering","items":["\u003ca","href=\"flohmarkt.html\"",">","Bücherflohmarkt","\u003c/a>"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="37dbf530" data-block-type="multiple-choice" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="guter-alternativtext">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-guter-alternativtext" data-id="guter-alternativtext" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Lea baut dieses Bild vor „Waffel 2,50 €“ ein. Welche Alternativtexte sind gut?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/waffel.svg" alt="Eine goldgelbe Waffel in Herzform mit Waffelmuster." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: Programmierwerkstatt lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: Programmierwerkstatt lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Bild waffel.svg</p></figcaption></figure></div>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="0"> <span><code>alt=&quot;Eine Waffel&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="1"> <span><code>alt=&quot;Waffel in Herzform&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="2"> <span><code>alt=&quot;waffel.svg&quot;</code></span></label>
+<label class="question-option"><input type="checkbox" name="frage-guter-alternativtext" value="3"> <span><code>alt=&quot;Bild&quot;</code></span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong><code>alt=&quot;Eine Waffel&quot;</code></strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Kurz, und sagt, was zu sehen ist.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong><code>alt=&quot;Waffel in Herzform&quot;</code></strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Sagt, was zu sehen ist, sogar die Form.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong><code>alt=&quot;waffel.svg&quot;</code></strong></p><p>Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong><code>alt=&quot;Bild&quot;</code></strong></p><p>Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt.</p></li>
+</ul>
+<p class="question-explanation">Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong><code>alt=&quot;Eine Waffel&quot;</code></strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Kurz, und sagt, was zu sehen ist.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong><code>alt=&quot;Waffel in Herzform&quot;</code></strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Sagt, was zu sehen ist, sogar die Form.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong><code>alt=&quot;waffel.svg&quot;</code></strong></p><p>Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong><code>alt=&quot;Bild&quot;</code></strong></p><p>Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt.</p></li>
+</ul>
+<p class="question-explanation">Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"guter-alternativtext","text":"Lea baut dieses Bild vor „Waffel 2,50 €“ ein. Welche Alternativtexte sind gut?","explanation":"Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.","links":[],"material":[{"type":"figure","image":"images/waffel.svg","alt":"Eine goldgelbe Waffel in Herzform mit Waffelmuster.","caption":"Das Bild waffel.svg","source":"Programmierwerkstatt lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"multiple-choice","options":[{"text":"`alt=\"Eine Waffel\"`","correct":true,"info":"Kurz, und sagt, was zu sehen ist."},{"text":"`alt=\"Waffel in Herzform\"`","correct":true,"info":"Sagt, was zu sehen ist, sogar die Form."},{"text":"`alt=\"waffel.svg\"`","correct":false,"info":"Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand."},{"text":"`alt=\"Bild\"`","correct":false,"info":"Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt."}]},"rendered":{"`alt=\"Eine Waffel\"`":"\u003ccode>alt=&quot;Eine Waffel&quot;\u003c/code>","`alt=\"Waffel in Herzform\"`":"\u003ccode>alt=&quot;Waffel in Herzform&quot;\u003c/code>","`alt=\"waffel.svg\"`":"\u003ccode>alt=&quot;waffel.svg&quot;\u003c/code>","`alt=\"Bild\"`":"\u003ccode>alt=&quot;Bild&quot;\u003c/code>"}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="werkstatt">Selbst bauen in der Werkstatt</h2>
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="6ccd4153" data-block-type="text" data-block-order="17">
+<div class="block-text"><p>In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.</p>
+<ul>
+<li><a href="https://lernapps.net/coding/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv" rel="noopener">Aufgabe „Link und Bild für das Schulfest“ öffnen</a></li>
+<li>Zum Üben: <a href="https://lernapps.net/coding/app/#html-5" rel="noopener">Webseite 5: Ein Link</a> und <a href="https://lernapps.net/coding/app/#html-6" rel="noopener">Webseite 6: Ein Bild</a></li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="werkstatt/2" data-block-id="5ac719c6" data-block-type="text" data-block-order="18">
+<div class="block-text"><p><strong>Ali:</strong> Link und Waffel sitzen. Aber die Preise gehen in dem ganzen Text unter.</p>
+<p><strong>Selin:</strong> Dann gestalten wir die Seite. Dafür gibt es eine zweite Sprache: CSS.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Sprachen für den Computer: HTML und CSS“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"></nav>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Sprachen für den Computer: HTML und CSS","root":"../../","repository":"lernapps/informatik-html-css","revision":"991ad80","page":{"title":"Attribute und Links","order":0}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>
