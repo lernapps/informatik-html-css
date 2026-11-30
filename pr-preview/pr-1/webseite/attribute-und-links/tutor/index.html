@@ -62,30 +62,16 @@
 <ul>
 <li><strong>Attribut</strong>: Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen.</li>
 </ul>
-<p>Das Element <strong>a</strong> macht einen <strong>Link</strong>. <strong>href</strong> nennt das <strong>Linkziel</strong>: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">Aufbau einer URL</a> auf lernapps.net). Der <strong>Linktext</strong> ist das, worauf man klickt.</p>
+<p>Das Element <strong>a</strong> macht einen <strong>Link</strong>. <strong>href</strong> nennt das <strong>Linkziel</strong>: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">Aufbau einer URL</a>). Der <strong>Linktext</strong> ist das, worauf man klickt.</p>
 <p>Element img mit den Attributen src und alt, ohne End-Tag:</p>
 <pre><code class="language-html">&lt;img src=&quot;waffel.svg&quot; alt=&quot;Eine Waffel&quot;&gt;
 </code></pre>
-<p><strong>img</strong> zeigt ein Bild. Es ist ein <strong>leeres Element</strong>: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. Das Bild selbst kommt aus der Datei, die <strong>src</strong> nennt, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. <strong>alt</strong> ist der <strong>Alternativtext</strong>: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader (ein Programm, das die Seite vorliest) sie vorliest. Er beschreibt, was zu sehen ist.</p>
+<p><strong>img</strong> zeigt ein Bild. Es ist ein <strong>leeres Element</strong>: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. <strong>src</strong> nennt die Bilddatei, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. <strong>alt</strong> ist der <strong>Alternativtext</strong>: Er ersetzt das Bild für alle, die es nicht sehen, etwa beim Vorlesen durch einen Screenreader (ein Programm, das Seiten vorliest). Er beschreibt, was zu sehen ist.</p>
 <h3>Die Schulfest-Seite mit Link und Bild</h3>
-<p>Selins Fassung mit Bild (Zeile 6) und Link (Zeile 13):</p>
-<pre><code class="language-html">&lt;h1&gt;Schulfest der 9b&lt;/h1&gt;
-&lt;p&gt;Samstag, 14 bis 18 Uhr&lt;/p&gt;
-&lt;h2&gt;Unsere Stände&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;
-    &lt;img src=&quot;waffel.svg&quot; alt=&quot;Eine Waffel&quot;&gt;
-    Waffel 2,50 €
-  &lt;/li&gt;
-  &lt;li&gt;Saft 1,50 €&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;
-  Um 16 Uhr beginnt der
-  &lt;a href=&quot;flohmarkt.html&quot;&gt;Bücherflohmarkt&lt;/a&gt;.
-&lt;/p&gt;
-</code></pre>
+<p>Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild erscheint als Rahmen mit seinem Alternativtext.</p>
+<p>Interaktiv: Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.</p>
 <p><strong>Merke: Hausregel der Werkstatt</strong></p>
-<p>HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer: Mit Anführungszeichen sieht man genau, wo ein Wert anfängt und aufhört, auch wenn er ein Leerzeichen enthält wie alt=&quot;Eine Waffel&quot;.</p>
+<p>HTML erlaubt einfache Werte ohne Anführungszeichen. Die Programmierwerkstatt verlangt sie immer: So sieht man genau, wo ein Wert aufhört, auch bei alt=&quot;Eine Waffel&quot; mit Leerzeichen.</p>
 <h3>Übung</h3>
 <ul>
 <li><p>Aufgabe <code>attribut-bedeutung</code> (unten)</p>

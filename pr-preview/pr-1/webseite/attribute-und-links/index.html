@@ -3,13 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-BLEX6os5.js"></script>
+    <script type="module" crossorigin src="../../assets/index-BRNVYBYR.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-DUdSgVfk.css">
     <title>Attribute und Links – Sprachen für den Computer: HTML und CSS</title>
     <meta name="description" content="Mit Attributen gibst du einem HTML-Element mehr Angaben: wohin ein Link führt und welches Bild erscheint." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../webseite/attribute-und-links/" />
     <link rel="alternate" hreflang="en" href="../../en/webseite/attribute-und-links/" />
+    <script type="module" crossorigin src="../../assets/islands-BkcS1Nsg.js"></script>
     <meta name="robots" content="noindex" />
   </head>
   <body>
@@ -88,47 +90,40 @@
 <div class="explainer-block" data-block="erklaerung/2" data-block-id="f686f5eb" data-block-type="definition" data-block-order="5">
 <dl class="explainer-definition"><dt><dfn id="begriff-attribut"><a href="../../glossar/#attribut">Attribut</a></dfn></dt><dd><p>Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen.</p></dd></dl>
 </div>
-<div class="explainer-block" data-block="erklaerung/3" data-block-id="9ca9b9a4" data-block-type="text" data-block-order="6">
-<div class="block-text"><p>Das Element <strong>a</strong> macht einen <strong>Link</strong>. <strong>href</strong> nennt das <strong>Linkziel</strong>: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/" rel="noopener">Aufbau einer URL</a> auf lernapps.net). Der <strong>Linktext</strong> ist das, worauf man klickt.</p></div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="77b8c13c" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>Das Element <strong>a</strong> macht einen <strong>Link</strong>. <strong>href</strong> nennt das <strong>Linkziel</strong>: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/" rel="noopener">Aufbau einer URL</a>). Der <strong>Linktext</strong> ist das, worauf man klickt.</p></div>
 </div>
 <div class="explainer-block" data-block="erklaerung/4" data-block-id="94f6bafc" data-block-type="code" data-block-order="7">
 <figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span></code></pre><figcaption>Element img mit den Attributen src und alt, ohne End-Tag</figcaption></figure>
 </div>
-<div class="explainer-block" data-block="erklaerung/5" data-block-id="b50f9a55" data-block-type="text" data-block-order="8">
-<div class="block-text"><p><strong>img</strong> zeigt ein Bild. Es ist ein <strong>leeres Element</strong>: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. Das Bild selbst kommt aus der Datei, die <strong>src</strong> nennt, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. <strong>alt</strong> ist der <strong>Alternativtext</strong>: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader (ein Programm, das die Seite vorliest) sie vorliest. Er beschreibt, was zu sehen ist.</p></div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="3b898b53" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>img</strong> zeigt ein Bild. Es ist ein <strong>leeres Element</strong>: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. <strong>src</strong> nennt die Bilddatei, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. <strong>alt</strong> ist der <strong>Alternativtext</strong>: Er ersetzt das Bild für alle, die es nicht sehen, etwa beim Vorlesen durch einen Screenreader (ein Programm, das Seiten vorliest). Er beschreibt, was zu sehen ist.</p></div>
 </div>
 </section>
 <section class="explainer-section">
 <h2 id="beispiel">Die Schulfest-Seite mit Link und Bild</h2>
-<div class="explainer-block" data-block="beispiel/1" data-block-id="5a19cf15" data-block-type="code" data-block-order="9">
-<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Schulfest der 9b<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
-<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Samstag, 14 bis 18 Uhr<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
-<span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Unsere Stände<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
-<span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
-    <span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;waffel.svg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Eine Waffel&quot;</span>&gt;</span>
-    Waffel 2,50 €
-  <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Saft 1,50 €<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
-<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
-<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
-  Um 16 Uhr beginnt der
-  <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;flohmarkt.html&quot;</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>.
-<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
-</code></pre><figcaption>Selins Fassung mit Bild (Zeile 6) und Link (Zeile 13)</figcaption></figure>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="06c654cf" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild erscheint als Rahmen mit seinem Alternativtext.</p></div>
 </div>
-<div class="explainer-block" data-block="beispiel/2" data-block-id="4a0b6ee5" data-block-type="note" data-block-order="10">
+<div class="explainer-block" data-block="beispiel/2" data-block-id="8fac2c3b" data-block-type="vue-component" data-block-order="10">
+<div class="explainer-component" data-component="GeteilteAnsicht" data-island="geteilteansicht-1-">
+<div class="explainer-island" hidden><div class="ga" data-v-9094f6b3><div class="ga-quellen" data-v-9094f6b3><figure class="ga-kasten" data-v-9094f6b3><figcaption data-v-9094f6b3>Quelltext (HTML)</figcaption><pre class="ga-code" tabindex="0" role="region" aria-label="Quelltext (HTML)" data-v-9094f6b3><code><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">1</span><!----><span class="ga-tag">&lt;h1</span><span class="ga-tag">&gt;</span><span class="ga-text">Schulfest der 9b</span><span class="ga-tag">&lt;/h1</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">2</span><!----><span class="ga-tag">&lt;p</span><span class="ga-tag">&gt;</span><span class="ga-text">Samstag, 14 bis 18 Uhr</span><span class="ga-tag">&lt;/p</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">3</span><!----><span class="ga-tag">&lt;h2</span><span class="ga-tag">&gt;</span><span class="ga-text">Unsere Stände</span><span class="ga-tag">&lt;/h2</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">4</span><!----><span class="ga-tag">&lt;ul</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">5</span><!----><span class="ga-text">  </span><span class="ga-tag">&lt;li</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">6</span><!----><span class="ga-text">    </span><span class="ga-tag">&lt;img</span><span class="ga-attr"> src</span><span class="ga-text">=</span><span class="ga-wert">&quot;waffel.svg&quot;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">7</span><!----><span class="ga-attr">      alt</span><span class="ga-text">=</span><span class="ga-wert">&quot;Eine Waffel&quot;</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">8</span><!----><span class="ga-text">    Waffel 2,50 €</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">9</span><!----><span class="ga-text">  </span><span class="ga-tag">&lt;/li</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">10</span><!----><span class="ga-text">  </span><span class="ga-tag">&lt;li</span><span class="ga-tag">&gt;</span><span class="ga-text">Saft 1,50 €</span><span class="ga-tag">&lt;/li</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">11</span><!----><span class="ga-tag">&lt;/ul</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">12</span><!----><span class="ga-tag">&lt;p</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">13</span><!----><span class="ga-text">  Um 16 Uhr beginnt der</span><!----></span><span class="ga-zeile ga-markiert"><span class="ga-nr" aria-hidden="true">14</span><span class="ga-sr">markierte Zeile: </span><span class="ga-text">  </span><span class="ga-tag">&lt;a</span><span class="ga-attr"> href</span><span class="ga-text">=</span><span class="ga-wert">&quot;flohmarkt.html&quot;</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">15</span><!----><span class="ga-text">    Bücherflohmarkt</span><span class="ga-tag">&lt;/a</span><span class="ga-tag">&gt;</span><span class="ga-text">.</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">16</span><!----><span class="ga-tag">&lt;/p</span><span class="ga-tag">&gt;</span><!----></span></code></pre></figure><!----></div><div class="ga-fenster" role="group" aria-label="So zeigt der Browser die Seite" data-v-9094f6b3><div class="ga-leiste" aria-hidden="true" data-v-9094f6b3><span class="ga-reiter" data-v-9094f6b3>(ohne Titel)</span></div><div class="ga-seite" data-v-9094f6b3><!--[--><div class="ga-h1" style="">Schulfest der 9b</div><p class="" style="">Samstag, 14 bis 18 Uhr</p><div class="ga-h2" style="">Unsere Stände</div><ul class="" style=""><li class="" style=""><span class="ga-img" style="">Bild: Eine Waffel</span> Waffel 2,50 € </li><li class="" style="">Saft 1,50 €</li></ul><p class="" style=""> Um 16 Uhr beginnt der <span class="ga-a" style=""> Bücherflohmarkt</span>. </p><!--]--></div></div></div></div>
+<div class="explainer-nojs"><p>Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.</p></div>
+<script type="application/json" class="explainer-component-props">{"html":"\u003ch1>Schulfest der 9b\u003c/h1>\n\u003cp>Samstag, 14 bis 18 Uhr\u003c/p>\n\u003ch2>Unsere Stände\u003c/h2>\n\u003cul>\n  \u003cli>\n    \u003cimg src=\"waffel.svg\"\n      alt=\"Eine Waffel\">\n    Waffel 2,50 €\n  \u003c/li>\n  \u003cli>Saft 1,50 €\u003c/li>\n\u003c/ul>\n\u003cp>\n  Um 16 Uhr beginnt der\n  \u003ca href=\"flohmarkt.html\">\n    Bücherflohmarkt\u003c/a>.\n\u003c/p>\n","markiert":14,"words":{"html":"Quelltext (HTML)","css":"Quelltext (CSS)","seite":"So zeigt der Browser die Seite","ohneTitel":"(ohne Titel)","bild":"Bild","markiert":"markierte Zeile"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="beispiel/3" data-block-id="21f6646c" data-block-type="note" data-block-order="11">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Hausregel der Werkstatt</h3>
-<div class="explainer-block" data-block="beispiel/2/1" data-block-id="c58fc20f" data-block-type="text" data-block-order="11">
-<div class="block-text"><p>HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer: Mit Anführungszeichen sieht man genau, wo ein Wert anfängt und aufhört, auch wenn er ein Leerzeichen enthält wie alt=&quot;Eine Waffel&quot;.</p></div>
+<div class="explainer-block" data-block="beispiel/3/1" data-block-id="0c908d8c" data-block-type="text" data-block-order="12">
+<div class="block-text"><p>HTML erlaubt einfache Werte ohne Anführungszeichen. Die Programmierwerkstatt verlangt sie immer: So sieht man genau, wo ein Wert aufhört, auch bei alt=&quot;Eine Waffel&quot; mit Leerzeichen.</p></div>
 </div>
 </div>
 </div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Übung</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="93061be6" data-block-type="matching" data-block-order="12">
+<div class="explainer-block" data-block="uebung/1" data-block-id="93061be6" data-block-type="matching" data-block-order="13">
 <div class="explainer-exercise explainer-question" id="attribut-bedeutung">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-attribut-bedeutung" data-id="attribut-bedeutung" data-type="matching">
@@ -157,7 +152,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"attribut-bedeutung","text":"Welche Angabe macht welches Attribut?","explanation":"href, src und alt sind Attribute und stehen darum im Start-Tag. Der Linktext ist Inhalt, kein Attribut.","links":[],"hint":"Der Linktext ist kein Attribut. Er steht zwischen Start-Tag und End-Tag.","type":"matching","pairs":[{"left":"href","right":"wohin ein Link führt"},{"left":"src","right":"welche Bilddatei erscheint"},{"left":"alt","right":"was das Bild zeigt, als Text"}],"distractors":["worauf man beim Link klickt"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="683d60f0" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-block" data-block="uebung/2" data-block-id="683d60f0" data-block-type="single-choice" data-block-order="14">
 <div class="explainer-exercise explainer-question" id="fehler-im-attribut">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-fehler-im-attribut" data-id="fehler-im-attribut" data-type="single-choice">
@@ -201,7 +196,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"fehler-im-attribut","text":"Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?","explanation":"Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003cul>\n2  \u003cli>\u003cimg src=\"kuchen.svg\"\n3    alt=\"Kuchen\">\u003c/li>\n4  \u003c/ul>\n5  \u003ca href=\"flohmarkt.html>\n6    Flohmarkt\u003c/a>\n","caption":"Bens Quelltext mit Zeilennummern"}],"type":"single-choice","options":[{"text":"Zeile 1","correct":false,"info":"Das Start-Tag der Liste ist richtig."},{"text":"Zeile 2","correct":false,"info":"Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag."},{"text":"Zeile 4","correct":false,"info":"Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig."},{"text":"Zeile 5","correct":true,"info":"Hinter flohmarkt.html fehlt das schließende Anführungszeichen."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="35cfb2c3" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-block" data-block="uebung/3" data-block-id="35cfb2c3" data-block-type="single-choice" data-block-order="15">
 <div class="explainer-exercise explainer-question" id="richtiger-link">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-richtiger-link" data-id="richtiger-link" data-type="single-choice">
@@ -247,7 +242,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"richtiger-link","text":"Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welcher Versuch macht das?","explanation":"Nur Versuch 1 hat das Ziel in href im Start-Tag und das Wort „Bücherflohmarkt“ zum Klicken.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003ca href=\"flohmarkt.html\">\n     Bücherflohmarkt\u003c/a>\n2  \u003ca>Bücherflohmarkt\u003c/a\n     href=\"flohmarkt.html\">\n3  \u003ca href=\"Bücherflohmarkt\">\n     flohmarkt.html\u003c/a>\n4  \u003ca src=\"flohmarkt.html\">\n     Bücherflohmarkt\u003c/a>\n","caption":"Vier Versuche mit den Nummern 1 bis 4"}],"type":"single-choice","options":[{"text":"Versuch 1","correct":true,"info":"So ist es richtig gebaut."},{"text":"Versuch 2","correct":false,"info":"Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel."},{"text":"Versuch 3","correct":false,"info":"Ziel und Linktext sind vertauscht."},{"text":"Versuch 4","correct":false,"info":"src nennt bei img die Bilddatei. Das Ziel eines Links nennt href."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="219c529b" data-block-type="ordering" data-block-order="15">
+<div class="explainer-block" data-block="uebung/4" data-block-id="219c529b" data-block-type="ordering" data-block-order="16">
 <div class="explainer-exercise explainer-question" id="link-bauen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-link-bauen" data-id="link-bauen" data-type="ordering">
@@ -278,7 +273,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"link-bauen","text":"Bring die Teile in die richtige Reihenfolge, sodass ein Link zum Flohmarkt entsteht.","explanation":"Erst das ganze Start-Tag bis zu seinem > (zwischen \u003ca und href steht ein Leerzeichen), dann das Wort zum Klicken, dann das End-Tag.","links":[],"hint":"Das Attribut gehört ins Start-Tag, vor sein >.","type":"ordering","items":["\u003ca","href=\"flohmarkt.html\"",">","Bücherflohmarkt","\u003c/a>"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="4e669863" data-block-type="multiple-choice" data-block-order="16">
+<div class="explainer-block" data-block="uebung/5" data-block-id="4e669863" data-block-type="multiple-choice" data-block-order="17">
 <div class="explainer-exercise explainer-question" id="guter-alternativtext">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-guter-alternativtext" data-id="guter-alternativtext" data-type="multiple-choice">
@@ -319,14 +314,14 @@
 </section>
 <section class="explainer-section">
 <h2 id="werkstatt">Selbst bauen in der Werkstatt</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="16206114" data-block-type="text" data-block-order="17">
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="16206114" data-block-type="text" data-block-order="18">
 <div class="block-text"><p>In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.</p>
 <ul>
 <li><a href="https://lernapps.net/coding/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU" rel="noopener">Aufgabe „Link und Bild für das Schulfest“ öffnen</a></li>
 <li>Zum Üben: <a href="https://lernapps.net/coding/app/#html-5" rel="noopener">Webseite 5: Ein Link</a> und <a href="https://lernapps.net/coding/app/#html-6" rel="noopener">Webseite 6: Ein Bild</a></li>
 </ul></div>
 </div>
-<div class="explainer-block" data-block="werkstatt/2" data-block-id="5ac719c6" data-block-type="text" data-block-order="18">
+<div class="explainer-block" data-block="werkstatt/2" data-block-id="5ac719c6" data-block-type="text" data-block-order="19">
 <div class="block-text"><p><strong>Ali:</strong> Link und Waffel sitzen. Aber die Preise gehen in dem ganzen Text unter.</p>
 <p><strong>Selin:</strong> Dann gestalten wir die Seite. Dafür gibt es eine zweite Sprache: CSS.</p></div>
 </div>
@@ -370,7 +365,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Sprachen für den Computer: HTML und CSS","root":"../../","repository":"lernapps/informatik-html-css","revision":"833dca9","page":{"title":"Attribute und Links","order":0}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Sprachen für den Computer: HTML und CSS","root":"../../","repository":"lernapps/informatik-html-css","revision":"0ece863","page":{"title":"Attribute und Links","order":0}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

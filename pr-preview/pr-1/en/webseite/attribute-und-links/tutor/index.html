@@ -62,30 +62,16 @@
 <ul>
 <li><strong>attribute</strong>: An extra detail for an HTML element. It goes in the opening tag (also called start tag), never in the closing tag (end tag): name, =, value in quotation marks.</li>
 </ul>
-<p>The element <strong>a</strong> makes a <strong>link</strong>. <strong>href</strong> names the <strong>link target</strong>: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">structure of a URL</a> on lernapps.net). The <strong>link text</strong> is what you click.</p>
+<p>The element <strong>a</strong> makes a <strong>link</strong>. <strong>href</strong> names the <strong>link target</strong>: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">structure of a URL</a>). The <strong>link text</strong> is what you click.</p>
 <p>Element img with the attributes src and alt, without a closing tag:</p>
 <pre><code class="language-html">&lt;img src=&quot;waffel.svg&quot; alt=&quot;Eine Waffel&quot;&gt;
 </code></pre>
-<p><strong>img</strong> shows a picture. It is a <strong>void element</strong>: there is no content between tags, so it has only an opening tag. The picture itself comes from the file that <strong>src</strong> names, here waffel.svg in the same folder. A space separates several attributes. <strong>alt</strong> is the <strong>alt text</strong>: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads the page aloud) reads it. It describes what can be seen.</p>
+<p><strong>img</strong> shows a picture. It is a <strong>void element</strong>: there is no content between tags, so it has only an opening tag. <strong>src</strong> names the picture file, here waffel.svg in the same folder. A space separates several attributes. <strong>alt</strong> is the <strong>alt text</strong>: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads pages aloud) reads it. It describes what can be seen.</p>
 <h3>The school fair page with a link and a picture</h3>
-<p>Selin&#39;s version with the picture (line 6) and the link (line 13):</p>
-<pre><code class="language-html">&lt;h1&gt;Schulfest der 9b&lt;/h1&gt;
-&lt;p&gt;Samstag, 14 bis 18 Uhr&lt;/p&gt;
-&lt;h2&gt;Unsere Stände&lt;/h2&gt;
-&lt;ul&gt;
-  &lt;li&gt;
-    &lt;img src=&quot;waffel.svg&quot; alt=&quot;Eine Waffel&quot;&gt;
-    Waffel 2,50 €
-  &lt;/li&gt;
-  &lt;li&gt;Saft 1,50 €&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;
-  Um 16 Uhr beginnt der
-  &lt;a href=&quot;flohmarkt.html&quot;&gt;Bücherflohmarkt&lt;/a&gt;.
-&lt;/p&gt;
-</code></pre>
+<p>On the left Selin&#39;s source code (tags blue, attribute names purple, values green), on the right the page in the browser. The picture shows as a frame with its alt text.</p>
+<p>Interactive: On the left Selin&#39;s source code of the school fair page. Lines 6 and 7 hold the picture (element img with src “waffel.svg” and alt “Eine Waffel”, a waffle); line 14 is marked, with the link (element a with href “flohmarkt.html” and the link text “Bücherflohmarkt”). On the right the page: the heading “Schulfest der 9b”, the time, the list of stands with the picture “Eine Waffel” in front of “Waffel 2,50 €” and the paragraph in which “Bücherflohmarkt” is underlined as a link.</p>
 <p><strong>Remember: The workshop rule</strong></p>
-<p>HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them: with quotation marks you see exactly where a value starts and ends, even if it holds a space as in alt=&quot;A waffle&quot;.</p>
+<p>HTML allows simple values without quotation marks. The programming workshop always asks for them: that way you see exactly where a value ends, even with a space as in alt=&quot;A waffle&quot;.</p>
 <h3>Practice</h3>
 <ul>
 <li><p>Exercise <code>attribut-bedeutung</code> (below)</p>

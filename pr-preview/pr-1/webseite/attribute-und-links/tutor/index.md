@@ -63,7 +63,7 @@ Element a, im Start-Tag das Attribut href mit dem Wert flohmarkt.html, dazwische
 
 - **Attribut**: Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen.
 
-Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) auf lernapps.net). Der **Linktext** ist das, worauf man klickt.
+Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). Der **Linktext** ist das, worauf man klickt.
 
 Element img mit den Attributen src und alt, ohne End-Tag:
 
@@ -71,32 +71,17 @@ Element img mit den Attributen src und alt, ohne End-Tag:
 <img src="waffel.svg" alt="Eine Waffel">
 ```
 
-**img** zeigt ein Bild. Es ist ein **leeres Element**: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. Das Bild selbst kommt aus der Datei, die **src** nennt, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader (ein Programm, das die Seite vorliest) sie vorliest. Er beschreibt, was zu sehen ist.
+**img** zeigt ein Bild. Es ist ein **leeres Element**: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. **src** nennt die Bilddatei, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, etwa beim Vorlesen durch einen Screenreader (ein Programm, das Seiten vorliest). Er beschreibt, was zu sehen ist.
 
 ### Die Schulfest-Seite mit Link und Bild
 
-Selins Fassung mit Bild (Zeile 6) und Link (Zeile 13):
+Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild erscheint als Rahmen mit seinem Alternativtext.
 
-```html
-<h1>Schulfest der 9b</h1>
-<p>Samstag, 14 bis 18 Uhr</p>
-<h2>Unsere Stände</h2>
-<ul>
-  <li>
-    <img src="waffel.svg" alt="Eine Waffel">
-    Waffel 2,50 €
-  </li>
-  <li>Saft 1,50 €</li>
-</ul>
-<p>
-  Um 16 Uhr beginnt der
-  <a href="flohmarkt.html">Bücherflohmarkt</a>.
-</p>
-```
+Interaktiv: Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.
 
 **Merke: Hausregel der Werkstatt**
 
-HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer: Mit Anführungszeichen sieht man genau, wo ein Wert anfängt und aufhört, auch wenn er ein Leerzeichen enthält wie alt="Eine Waffel".
+HTML erlaubt einfache Werte ohne Anführungszeichen. Die Programmierwerkstatt verlangt sie immer: So sieht man genau, wo ein Wert aufhört, auch bei alt="Eine Waffel" mit Leerzeichen.
 
 ### Übung
 

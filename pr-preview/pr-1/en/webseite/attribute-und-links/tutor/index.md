@@ -63,7 +63,7 @@ Element a, in the opening tag the attribute href with the value flohmarkt.html, 
 
 - **attribute**: An extra detail for an HTML element. It goes in the opening tag (also called start tag), never in the closing tag (end tag): name, =, value in quotation marks.
 
-The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) on lernapps.net). The **link text** is what you click.
+The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). The **link text** is what you click.
 
 Element img with the attributes src and alt, without a closing tag:
 
@@ -71,32 +71,17 @@ Element img with the attributes src and alt, without a closing tag:
 <img src="waffel.svg" alt="Eine Waffel">
 ```
 
-**img** shows a picture. It is a **void element**: there is no content between tags, so it has only an opening tag. The picture itself comes from the file that **src** names, here waffel.svg in the same folder. A space separates several attributes. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads the page aloud) reads it. It describes what can be seen.
+**img** shows a picture. It is a **void element**: there is no content between tags, so it has only an opening tag. **src** names the picture file, here waffel.svg in the same folder. A space separates several attributes. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads pages aloud) reads it. It describes what can be seen.
 
 ### The school fair page with a link and a picture
 
-Selin's version with the picture (line 6) and the link (line 13):
+On the left Selin's source code (tags blue, attribute names purple, values green), on the right the page in the browser. The picture shows as a frame with its alt text.
 
-```html
-<h1>Schulfest der 9b</h1>
-<p>Samstag, 14 bis 18 Uhr</p>
-<h2>Unsere Stände</h2>
-<ul>
-  <li>
-    <img src="waffel.svg" alt="Eine Waffel">
-    Waffel 2,50 €
-  </li>
-  <li>Saft 1,50 €</li>
-</ul>
-<p>
-  Um 16 Uhr beginnt der
-  <a href="flohmarkt.html">Bücherflohmarkt</a>.
-</p>
-```
+Interactive: On the left Selin's source code of the school fair page. Lines 6 and 7 hold the picture (element img with src “waffel.svg” and alt “Eine Waffel”, a waffle); line 14 is marked, with the link (element a with href “flohmarkt.html” and the link text “Bücherflohmarkt”). On the right the page: the heading “Schulfest der 9b”, the time, the list of stands with the picture “Eine Waffel” in front of “Waffel 2,50 €” and the paragraph in which “Bücherflohmarkt” is underlined as a link.
 
 **Remember: The workshop rule**
 
-HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them: with quotation marks you see exactly where a value starts and ends, even if it holds a space as in alt="A waffle".
+HTML allows simple values without quotation marks. The programming workshop always asks for them: that way you see exactly where a value ends, even with a space as in alt="A waffle".
 
 ### Practice
 
