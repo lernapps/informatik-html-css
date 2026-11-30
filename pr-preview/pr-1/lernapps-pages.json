@@ -49,6 +49,16 @@
       "competencies": [
         "html-attribute-und-links"
       ]
+    },
+    {
+      "path": "webseite/css/",
+      "title": {
+        "de": "Gestalten mit CSS",
+        "en": "Styling with CSS"
+      },
+      "competencies": [
+        "css"
+      ]
     }
   ]
 }
