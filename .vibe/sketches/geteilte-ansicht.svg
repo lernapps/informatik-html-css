@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="sans-serif" font-size="13">
+  <rect width="900" height="360" fill="#fff"/>
+  <text x="20" y="24" font-weight="bold">GeteilteAnsicht – breit (ab ~40rem)</text>
+  <rect x="20" y="36" width="420" height="300" rx="6" fill="#f6f8fa" stroke="#333"/>
+  <text x="32" y="56" font-weight="bold">Quelltext (HTML)</text>
+  <g font-family="monospace" font-size="12">
+    <text x="32" y="84" fill="#888">1</text><text x="56" y="84"><tspan fill="#2f5fb3">&lt;h1&gt;</tspan>Schulfest der 9b<tspan fill="#2f5fb3">&lt;/h1&gt;</tspan></text>
+    <text x="32" y="104" fill="#888">2</text><text x="56" y="104"><tspan fill="#2f5fb3">&lt;p&gt;</tspan>Samstag, 14 bis 18 Uhr<tspan fill="#2f5fb3">&lt;/p&gt;</tspan></text>
+    <rect x="28" y="110" width="404" height="20" fill="#fde8e6"/>
+    <text x="32" y="124" fill="#888">3</text><text x="56" y="124"><tspan fill="#2f5fb3">&lt;a </tspan><tspan fill="#6a4c93">href</tspan>=<tspan fill="#23704a">"flohmarkt.html</tspan><tspan fill="#2f5fb3">&gt;</tspan>Flohmarkt<tspan fill="#2f5fb3">&lt;/a&gt;</tspan></text>
+    <text x="410" y="124" fill="#b3261e">!</text>
+    <text x="32" y="144" fill="#888">4</text><text x="56" y="144"><tspan fill="#2f5fb3">&lt;img </tspan><tspan fill="#6a4c93">src</tspan>=<tspan fill="#23704a">"kiko.svg"</tspan> <tspan fill="#6a4c93">alt</tspan>=<tspan fill="#23704a">"Roboter Kiko"</tspan><tspan fill="#2f5fb3">&gt;</tspan></text>
+  </g>
+  <text x="32" y="320" fill="#555" font-size="11">Zeilennummern, Syntaxfarben, markierte Zeile (Prop), Tastatur: scrollbar, kein Fokus nötig</text>
+  <rect x="460" y="36" width="420" height="300" rx="6" fill="#fff" stroke="#333"/>
+  <rect x="460" y="36" width="420" height="28" rx="6" fill="#e8eef5" stroke="#333"/>
+  <rect x="470" y="42" width="170" height="20" rx="4" fill="#fff" stroke="#999"/>
+  <text x="478" y="56" font-size="11">Schulfest der 9b  (title)</text>
+  <text x="472" y="98" font-size="24" font-weight="bold">Schulfest der 9b</text>
+  <text x="472" y="124">Samstag, 14 bis 18 Uhr</text>
+  <text x="472" y="150" fill="#0645ad" text-decoration="underline">Flohmarkt</text>
+  <rect x="472" y="164" width="110" height="80" fill="#fff4ec" stroke="#e8590c" stroke-dasharray="4 3"/>
+  <text x="480" y="208" font-size="11">Bild: Roboter Kiko</text>
+  <text x="472" y="320" fill="#555" font-size="11">Seite: eigene Vue-Elemente aus Whitelist, Links führen nirgends hin</text>
+</svg>
