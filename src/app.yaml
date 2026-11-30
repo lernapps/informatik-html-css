@@ -6,11 +6,11 @@ title:
   en: "Languages for computers: HTML and CSS"
 intro:
   de: >-
-    Die Klasse 9b baut die Webseite für das Schulfest. Du lernst, dass Computersprachen feste Schreibregeln (Syntax)
+    Die Klasse 9b und ihre Lehrerin Frau Berg bauen die Webseite für das Schulfest. Du lernst, dass Computersprachen feste Schreibregeln (Syntax)
     und eine Bedeutung (Semantik) haben, findest Fehler im Quelltext und baust eine Seite mit HTML und CSS. Schreiben
     und ausprobieren kannst du in der Programmierwerkstatt. Für die Klassen 9 und 10.
   en: >-
-    Class 9b builds the web page for the school fair. You learn that computer languages have fixed rules for writing
+    Class 9b and their teacher Frau Berg build the web page for the school fair. You learn that computer languages have fixed rules for writing
     (syntax) and a meaning (semantics), find mistakes in source code and build a page with HTML and CSS. You can write
     and try it out in the programming workshop. For years 9 and 10.
 languages: [de, en]
