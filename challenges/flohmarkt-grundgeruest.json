@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "flohmarkt-grundgeruest",
+  "title": {
+    "de": "Die Seite für den Bücherflohmarkt",
+    "en": "The page for the book sale"
+  },
+  "task": {
+    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der 9b“. Im body stehen die Überschrift „Bücherflohmarkt“, ein Absatz mit Zeit und Ort (Samstag ab 16 Uhr in der Schulbibliothek) und eine Liste mit drei Arten von Büchern: Krimis, Comics, Sachbücher.",
+    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der 9b”. The body holds the heading “Bücherflohmarkt”, a paragraph with the time and place (Samstag ab 16 Uhr in der Schulbibliothek) and a list with three kinds of books: Krimis, Comics, Sachbücher."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<!-- Schreib hier die ganze Seite. -->\n",
+      "css": "",
+      "bearbeiten": "html",
+      "dokument": true,
+      "erwartet": [
+        {
+          "selektor": "head title",
+          "text": "Bücherflohmarkt der 9b",
+          "meldung": {
+            "de": "In <head> fehlt <title>Bücherflohmarkt der 9b</title>.",
+            "en": "<title>Bücherflohmarkt der 9b</title> is missing in <head>."
+          }
+        },
+        {
+          "selektor": "body h1",
+          "text": "Bücherflohmarkt",
+          "meldung": {
+            "de": "In <body> fehlt die Überschrift <h1> mit dem Text „Bücherflohmarkt“.",
+            "en": "The heading <h1> with the text “Bücherflohmarkt” is missing in <body>."
+          }
+        },
+        {
+          "selektor": "body p",
+          "text": "*",
+          "meldung": {
+            "de": "In <body> fehlt ein Absatz <p> mit Zeit und Ort.",
+            "en": "A paragraph <p> with the time and place is missing in <body>."
+          }
+        },
+        {
+          "selektor": "body ul li",
+          "anzahl": 3,
+          "text": "*",
+          "meldung": {
+            "de": "In <body> fehlt eine Liste <ul> mit drei Punkten <li>.",
+            "en": "A list <ul> with three items <li> is missing in <body>."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["h1", "p", "ul", "li"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Die Reihenfolge: <!DOCTYPE html>, <html>, darin erst <head>, dann <body>. Am Ende </html>.",
+      "en": "The order: <!DOCTYPE html>, <html>, inside it first <head>, then <body>. At the end </html>."
+    },
+    {
+      "de": "Was man auf der Seite sieht, steht in <body>. Der Seitentitel steht in <head> und erscheint im Reiter des Browsers.",
+      "en": "What you see on the page goes in <body>. The page title goes in <head> and shows in the browser tab."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/grundgeruest/",
+      "en": "/informatik-html-css/en/webseite/grundgeruest/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Das Grundgerüst“",
+      "en": "Back to the page “The basic structure”"
+    }
+  }
+}

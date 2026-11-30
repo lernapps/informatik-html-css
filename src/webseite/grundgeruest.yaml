@@ -1,0 +1,296 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Grundgerüst
+  en: The basic structure
+description:
+  de: "Jede Webseite hat ein Grundgerüst aus html, head und body. Darin stecken Elemente wie Kästen ineinander."
+  en: "Every web page has a basic structure of html, head and body. Inside it, elements sit inside each other like boxes."
+competencies: [html-grundgeruest]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wir fangen sauber an
+      en: Let's start properly
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Selin:** Bens Seite läuft, aber jetzt bauen wir sie richtig auf: mit einem ganzen Grundgerüst.
+
+            **Tom:** Wozu? Man sieht doch nur Überschrift und Liste.
+
+            **Selin:** Dann steht oben im Reiter des Browsers auch der Name unserer Seite.
+          en: |
+            **Selin:** Ben's page works, but now let's build it properly: with a whole basic structure.
+
+            **Tom:** Why? You only see the heading and the list.
+
+            **Selin:** Then the name of our page also shows in the browser tab at the top.
+      - type: text
+        text:
+          de: >-
+            Hier lernst du, eine ganze Webseite in HTML zu schreiben und Elemente mit Start-Tag und End-Tag richtig zu
+            verschachteln. Du weißt schon, dass HTML feste Bauregeln hat. Rate zuerst die Reihenfolge:
+          en: >-
+            Here you learn to write a whole web page in HTML and to nest elements correctly with an opening tag and a
+            closing tag. You already know that HTML has fixed rules for building. Guess the order first:
+      - type: ordering
+        id: geruest-ordnen
+        text:
+          de: In welcher Reihenfolge stehen die Zeilen einer ganzen Webseite?
+          en: In which order do the lines of a whole web page go?
+        items:
+          - { de: "<!DOCTYPE html>", en: "<!DOCTYPE html>" }
+          - { de: '<html lang="de">', en: '<html lang="de">' }
+          - { de: "<head>", en: "<head>" }
+          - { de: "<title>Schulfest der 9b</title>", en: "<title>Schulfest der 9b</title>" }
+          - { de: "</head>", en: "</head>" }
+          - { de: "<body>", en: "<body>" }
+          - { de: "</body>", en: "</body>" }
+          - { de: "</html>", en: "</html>" }
+        hint:
+          de: Erst kommen die Angaben über die Seite, dann das, was man sieht. Was zuletzt geöffnet wurde, wird zuerst geschlossen.
+          en: First come the details about the page, then what you see. What was opened last is closed first.
+        explanation:
+          de: html umschließt alles. Darin steht erst head mit dem Titel, dann body mit dem Inhalt.
+          en: html wraps everything. Inside it comes first head with the title, then body with the content.
+  - type: section
+    id: erklaerung
+    title:
+      de: Kästen in Kästen
+      en: Boxes inside boxes
+    blocks:
+      - type: definition
+        term:
+          de: Element
+          en: element
+        explanation:
+          de: >-
+            Ein Baustein einer Webseite: Start-Tag, Inhalt, End-Tag, zum Beispiel ein Absatz p. Ein Tag ist nur die
+            Markierung in spitzen Klammern.
+          en: >-
+            A building block of a web page: opening tag, content, closing tag, for example a paragraph p. A tag is only
+            the mark in angle brackets.
+      - type: definition
+        term:
+          de: verschachteln
+          en: nest
+        explanation:
+          de: >-
+            Ein Element ganz in ein anderes setzen, wie einen Kasten in einen Kasten. Das äußere heißt Elternelement, das
+            innere Kindelement. Elemente überkreuzen sich nie.
+          en: >-
+            To put one element completely inside another, like a box inside a box. The outer one is the parent element,
+            the inner one the child element. Elements never cross each other.
+      - type: text
+        text:
+          de: >-
+            Ganz oben steht **DOCTYPE**: Er sagt dem Browser, dass hier HTML von heute kommt. Dann umschließt **html**
+            alles. lang="de" sagt, dass die Seite deutsch ist (mehr zu solchen Angaben auf der nächsten Seite).
+            Im **head** stehen Angaben über die Seite, die man nicht auf ihr sieht, vor allem der **Seitentitel** title:
+            Er erscheint im Reiter des Browsers. Im **body** steht alles, was man sieht: Überschriften h1 bis h3, Absätze
+            p, Listen ul mit Punkten li. Eine Webseite mit Verweisen auf andere Seiten ist ein
+            [Hypertext](https://lernapps.net/apps/map/informatik/c/hypertext/).
+          en: >-
+            At the very top comes **DOCTYPE**: it tells the browser that modern HTML follows. Then **html** wraps
+            everything. lang="de" says that the page is in German (more about such details on the next page). The **head**
+            holds details about the page that you do not see on it, above all the **page title** title: it shows in the
+            browser tab. The **body** holds everything you see: headings h1 to h3, paragraphs p, lists ul with items li.
+            A web page with links to other pages is a [hypertext](https://lernapps.net/apps/map/informatik/c/hypertext/).
+  - type: section
+    id: beispiel
+    title:
+      de: Das Gerüst der Schulfest-Seite
+      en: The structure of the school fair page
+    blocks:
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <!DOCTYPE html>
+            <html lang="de">
+              <head>
+                <meta charset="utf-8">
+                <title>Schulfest der 9b</title>
+              </head>
+              <body>
+                <h1>Schulfest der 9b</h1>
+                <p>Samstag, 14 bis 18 Uhr</p>
+                <ul>
+                  <li>Waffel 2,50 €</li>
+                  <li>Saft 1,50 €</li>
+                  <li>Kuchen 2,00 €</li>
+                  <li>Los 1,50 €</li>
+                </ul>
+              </body>
+            </html>
+          markiert: 5
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Quelltext (CSS), en: Source code (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: >-
+            Links das ganze Grundgerüst in 17 Zeilen: DOCTYPE, html mit lang „de“, darin head mit meta charset „utf-8“ und
+            dem markierten Seitentitel „Schulfest der 9b“ in Zeile 5, dann body mit der Überschrift, der Zeit und der
+            Liste der vier Stände. Rechts die Seite: Im Reiter steht „Schulfest der 9b“, darunter Überschrift, Zeit und
+            Liste.
+          en: >-
+            On the left the whole basic structure in 17 lines: DOCTYPE, html with lang “de”, inside it head with meta
+            charset “utf-8” and the marked page title “Schulfest der 9b” in line 5, then body with the heading, the time
+            and the list of the four stands. On the right the page: the tab says “Schulfest der 9b”, below it the heading,
+            time and list.
+      - type: note
+        title:
+          de: Hausregel der Werkstatt
+          en: The workshop rule
+        blocks:
+          - type: text
+            text:
+              de: >-
+                HTML erlaubt, die Tags von html, head und body wegzulassen; der Browser ergänzt die Elemente. Die
+                Werkstatt verlangt sie für eine ganze Seite. meta charset sorgt dafür, dass ä und € richtig erscheinen.
+              en: >-
+                HTML allows you to leave out the tags of html, head and body; the browser adds the elements. The
+                workshop asks for them on a whole page. meta charset makes sure that ä and € show correctly.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: element-bedeutung
+        text:
+          de: Was bedeutet welches Element?
+          en: What does each element mean?
+        pairs:
+          - left: { de: title, en: title }
+            right:
+              de: Name im Reiter
+              en: name in the tab
+          - left: { de: head, en: head }
+            right:
+              de: Angaben über die Seite
+              en: details about the page
+          - left: { de: body, en: body }
+            right:
+              de: alles, was man sieht
+              en: everything you see
+          - left: { de: li, en: li }
+            right:
+              de: Punkt einer Liste
+              en: item of a list
+        distractors:
+          - de: Kopfzeile der Seite
+            en: header line of the page
+        hint:
+          de: head steht nicht für eine Zeile auf der Seite. Was darin steht, sieht man auf der Seite gar nicht.
+          en: head does not stand for a line on the page. What is in it is not seen on the page at all.
+        explanation:
+          de: head und title sind für den Browser, body für die Lesenden. li gehört in eine Liste ul oder ol.
+          en: head and title are for the browser, body for the readers. li belongs in a list ul or ol.
+      - type: single-choice
+        id: richtig-verschachtelt
+        text:
+          de: Ali will den Preis fett hervorheben. Welcher Quelltext ist richtig verschachtelt?
+          en: Ali wants to make the price stand out in bold. Which source code is nested correctly?
+        material:
+          - type: code
+            language: plaintext
+            code: |
+              A  <p><strong>2,50 €</p></strong>
+              B  <p><strong>2,50 €</strong></p>
+              C  <strong><p>2,50 €</strong></p>
+            caption:
+              de: Drei Versuche A, B und C
+              en: Three attempts A, B and C
+        options:
+          - text: { de: A, en: A }
+            correct: false
+            info:
+              de: p wird geschlossen, während strong darin noch offen ist. Die Elemente überkreuzen sich.
+              en: p is closed while strong inside it is still open. The elements cross each other.
+          - text: { de: B, en: B }
+            correct: true
+            info:
+              de: strong liegt ganz in p und wird zuerst geschlossen.
+              en: strong lies completely inside p and is closed first.
+          - text: { de: C, en: C }
+            correct: false
+            info:
+              de: strong wird geschlossen, während p darin noch offen ist. Auch hier überkreuzen sie sich.
+              en: strong is closed while p inside it is still open. They cross each other here too.
+        explanation:
+          de: Was zuletzt geöffnet wurde, wird zuerst geschlossen. So liegt jedes Element ganz in seinem Elternelement.
+          en: What was opened last is closed first. That way each element lies completely inside its parent element.
+      - type: true-false
+        id: titel-auf-seite
+        text:
+          de: Der Text in title steht als große Überschrift oben auf der Seite.
+          en: The text in title shows as a big heading at the top of the page.
+        answer: false
+        explanation:
+          de: title steht im Reiter, in Lesezeichen und in Suchergebnissen. Die Überschrift auf der Seite ist h1 im body.
+          en: title shows in the tab, in bookmarks and in search results. The heading on the page is h1 in body.
+      - type: multiple-choice
+        id: was-in-den-head
+        text:
+          de: Was gehört in den head?
+          en: What belongs in the head?
+        options:
+          - text: { de: "`<title>Schulfest der 9b</title>`", en: "`<title>Schulfest der 9b</title>`" }
+            correct: true
+            info:
+              de: Der Seitentitel ist eine Angabe über die Seite.
+              en: The page title is a detail about the page.
+          - text: { de: '`<meta charset="utf-8">`', en: '`<meta charset="utf-8">`' }
+            correct: true
+            info:
+              de: Die Zeichen-Angabe sieht man nicht, der Browser braucht sie.
+              en: You do not see the character setting, the browser needs it.
+          - text: { de: "`<h1>Schulfest der 9b</h1>`", en: "`<h1>Schulfest der 9b</h1>`" }
+            correct: false
+            info:
+              de: Eine Überschrift sieht man auf der Seite. Sie gehört in den body.
+              en: You see a heading on the page. It belongs in the body.
+          - text: { de: "`<li>Saft 1,50 €</li>`", en: "`<li>Saft 1,50 €</li>`" }
+            correct: false
+            info:
+              de: Ein Listenpunkt ist Inhalt. Er gehört in eine Liste im body.
+              en: A list item is content. It belongs in a list in the body.
+        explanation:
+          de: In den head kommt, was der Browser über die Seite wissen muss. Alles Sichtbare kommt in den body.
+          en: The head gets what the browser needs to know about the page. Everything visible goes in the body.
+  - type: section
+    id: werkstatt
+    title:
+      de: Selbst bauen in der Werkstatt
+      en: Build it yourself in the workshop
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du eine ganze Seite selbst.
+
+            - [Aufgabe „Die Seite für den Bücherflohmarkt“ öffnen](https://lernapps.net/coding/app/?c=lVZdbttGEL7KZJ7agpJhFChQghDgxEERpEWC2kHQpH5YkiPtgMtdYXcY-QcCdBA7J_Gbb6KTFLu0RDmRmuSNWO7MfDPfzHx7g1PnWyWYH2fINeY4NU63yjcymvnO1jPyHQXBDIXFEOY3WBPmeMoEZ8RCMH2491CThecP95Umv3WAGZLFHM81wVzNCKbOg2iC0rkGgjKEywxFhWbr9S9WUHrVVVqA2BIQz8h-M9IYzirtiUuoVYCZstcEfzyif7gPkkPx7PTNi_N_3r4ELa2ZZFAr31khD0U6gJYFCk2qnkBnayhKV19NxvCqhdduPi3JE1cagpAWqMn3iKywkIH16vOXiNKd38v16jb5iN6SMVmomeDhtiQfKu15KvvM16vbLBYATsqg5Dqh-0AsCdsbL_DTmWqDqBmoEo5_g3faA9seWKU7U3Jp2Imm5udkkmr5Jweh5Kr2xHDihSx8ctty2hxee245ZPDCtVyFDM5Upcv-73hDZ-TIEtUBVE-rmwJLALewXzM8hvc-UhcPF9oZglIFriCI7yrpPO2hpiTjFpD4SNQsWPSGG7XDTeyreAramTqkEAlPalRYr24PknLXGydWBuPoi-1sn-V6dZeldL2aeTXXPaZoJNxSQjU3qqIf4SUaKTAcZOPNE0HDtg6xpLGE4RuMLDNcOG_qOD9yNY8TFEuGGX4iH9jZNNaVs1OexTvpZ47Fs9FoOzGayaee7Mcm9fUYRqPJvxYzrELAHDHDkpQvU88PQWrXdC1ZwVx8RxmSXygvJJh_vMFAhhpxPl6PJPXrI0OhS8EcD3CDGbZk6s7Otjvhld2QPyVtBIrkaXLAQXHU_9626_ddBw7QcgiRf94EHONymT3JpO-Y48NpHMCfOvYR_1fzX-jjfv_U1MI5XR7aCOPdhbpp1mQ8dGNvva9_v8ywH6L9Gc6HBH_5jox2FlUxn3y1rLa4T3YGKF48NEQ_gLQzYBgzVPZaaYP5rz8KfLMWi-5RBNJufNvZJm7HwvBkB34a1nRzZ2JZqA3p5kHgF8sodM6Z0l1i_hFTB8Uid3GMDONFhkGUF8xtZ0w8alkC5jfRjkL8_HiRYaWpauI3hisr6nLkmjSG7WiuQpDoRrNNt3dk-m9iTXbqzGzfti0GQWQL5MNGB-OR3WYBJy28tDVBcZQMnjSj8zX5__HNNnAdKwVT3g0gUQ-3AST1AsUNv4kRKU95vFcBWmVBddNBfiEwackeVXmoOJx-IdDDhUHh0_wRWwFuY4niW6CmAM-9WwTyYZvge60ErlwHgQicHXRm5ijsRj1_KkDb34NyBe0W6SxpZB8IRJVjXF5k-IlpgXnfvxmWqkrvos6bbf8ese2fa9yMYoVGVQhHCypDhH-0-1472qDfa0L2kNUyQ6NKGkJ-6PzDfdXAdbcp-nr1-VSFJ--r9ep2E--5qhoQN1RpvbpNWvtU9terO1wul_8B)
+            - Zum Üben: [Webseite 9: Das Grundgerüst](https://lernapps.net/coding/app/#html-9), [Webseite 3: Ein Steckbrief](https://lernapps.net/coding/app/#html-3) und [Webseite 4: Schritt für Schritt](https://lernapps.net/coding/app/#html-4)
+          en: |
+            In the programming workshop (a web page of lernapps.net) you write a whole page yourself.
+
+            - [Open the task “The page for the book sale”](https://lernapps.net/coding/en/app/?c=lVZdbttGEL7KZJ7agpJhFChQghDgxEERpEWC2kHQpH5YkiPtgMtdYXcY-QcCdBA7J_Gbb6KTFLu0RDmRmuSNWO7MfDPfzHx7g1PnWyWYH2fINeY4NU63yjcymvnO1jPyHQXBDIXFEOY3WBPmeMoEZ8RCMH2491CThecP95Umv3WAGZLFHM81wVzNCKbOg2iC0rkGgjKEywxFhWbr9S9WUHrVVVqA2BIQz8h-M9IYzirtiUuoVYCZstcEfzyif7gPkkPx7PTNi_N_3r4ELa2ZZFAr31khD0U6gJYFCk2qnkBnayhKV19NxvCqhdduPi3JE1cagpAWqMn3iKywkIH16vOXiNKd38v16jb5iN6SMVmomeDhtiQfKu15KvvM16vbLBYATsqg5Dqh-0AsCdsbL_DTmWqDqBmoEo5_g3faA9seWKU7U3Jp2Imm5udkkmr5Jweh5Kr2xHDihSx8ctty2hxee245ZPDCtVyFDM5Upcv-73hDZ-TIEtUBVE-rmwJLALewXzM8hvc-UhcPF9oZglIFriCI7yrpPO2hpiTjFpD4SNQsWPSGG7XDTeyreAramTqkEAlPalRYr24PknLXGydWBuPoi-1sn-V6dZeldL2aeTXXPaZoJNxSQjU3qqIf4SUaKTAcZOPNE0HDtg6xpLGE4RuMLDNcOG_qOD9yNY8TFEuGGX4iH9jZNNaVs1OexTvpZ47Fs9FoOzGayaee7Mcm9fUYRqPJvxYzrELAHDHDkpQvU88PQWrXdC1ZwVx8RxmSXygvJJh_vMFAhhpxPl6PJPXrI0OhS8EcD3CDGbZk6s7Otjvhld2QPyVtBIrkaXLAQXHU_9626_ddBw7QcgiRf94EHONymT3JpO-Y48NpHMCfOvYR_1fzX-jjfv_U1MI5XR7aCOPdhbpp1mQ8dGNvva9_v8ywH6L9Gc6HBH_5jox2FlUxn3y1rLa4T3YGKF48NEQ_gLQzYBgzVPZaaYP5rz8KfLMWi-5RBNJufNvZJm7HwvBkB34a1nRzZ2JZqA3p5kHgF8sodM6Z0l1i_hFTB8Uid3GMDONFhkGUF8xtZ0w8alkC5jfRjkL8_HiRYaWpauI3hisr6nLkmjSG7WiuQpDoRrNNt3dk-m9iTXbqzGzfti0GQWQL5MNGB-OR3WYBJy28tDVBcZQMnjSj8zX5__HNNnAdKwVT3g0gUQ-3AST1AsUNv4kRKU95vFcBWmVBddNBfiEwackeVXmoOJx-IdDDhUHh0_wRWwFuY4niW6CmAM-9WwTyYZvge60ErlwHgQicHXRm5ijsRj1_KkDb34NyBe0W6SxpZB8IRJVjXF5k-IlpgXnfvxmWqkrvos6bbf8ese2fa9yMYoVGVQhHCypDhH-0-1472qDfa0L2kNUyQ6NKGkJ-6PzDfdXAdbcp-nr1-VSFJ--r9ep2E--5qhoQN1RpvbpNWvtU9terO1wul_8B)
+            - For practice: [Web page 9: The basic structure](https://lernapps.net/coding/en/app/#html-9), [Web page 3: A profile](https://lernapps.net/coding/en/app/#html-3) and [Web page 4: Step by step](https://lernapps.net/coding/en/app/#html-4)
+      - type: text
+        text:
+          de: |
+            **Mia:** Die Seite für meinen Bücherflohmarkt steht. Jetzt muss man von der Schulfest-Seite nur noch hinkommen.
+
+            **Selin:** Dafür brauchen wir einen Link.
+          en: |
+            **Mia:** The page for my book sale is ready. Now people just need to get there from the school fair page.
+
+            **Selin:** For that we need a link.
