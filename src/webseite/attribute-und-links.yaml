@@ -30,47 +30,49 @@ blocks:
       - type: text
         text:
           de: >-
-            Auf dieser Seite lernst du, wie du einem HTML-Element mit einem **Attribut** mehr Angaben gibst: wohin ein
-            Link führt und welches Bild erscheint. Du baust auf Elementen mit Start-Tag und End-Tag auf, wie im
-            Grundgerüst. Rate zuerst:
+            Hier lernst du, wie du einem HTML-Element mit einem **Attribut** mehr Angaben gibst: wohin ein Link führt und
+            welches Bild erscheint. Du kennst schon Elemente mit Start-Tag und End-Tag aus dem Grundgerüst. Rate zuerst:
           en: >-
-            On this page you learn how to give an HTML element more details with an **attribute**: where a link leads and
-            which picture appears. You build on elements with an opening tag and a closing tag, as in the basic
-            structure. Guess first:
+            Here you learn how to give an HTML element more details with an **attribute**: where a link leads and which
+            picture appears. You already know elements with an opening tag and a closing tag from the basic structure.
+            Guess first:
       - type: single-choice
         id: wohin-fuehrt-der-link
         text:
-          de: "Auf der Seite steht ein Link mit dem Linktext „Zum Flohmarkt“. Wohin kommt man mit einem Klick darauf?"
-          en: "The page has a link with the link text “Zum Flohmarkt” (to the book sale). Where does a click on it take you?"
+          de: "Wohin kommt man mit einem Klick auf diesen Link?"
+          en: "Where does a click on this link take you?"
         material:
           - type: code
             language: html
             code: '<a href="flohmarkt.html">Zum Flohmarkt</a>'
+            caption:
+              de: Ein Link mit dem Linktext „Zum Flohmarkt“
+              en: A link with the link text “Zum Flohmarkt” (to the book sale)
         options:
           - text:
               de: Zur Seite flohmarkt.html
               en: To the page flohmarkt.html
             correct: true
             info:
-              de: Das Ziel steht im Start-Tag hinter href, in Anführungszeichen.
-              en: The target is in the opening tag after href, in quotation marks.
+              de: Das Ziel steht im Start-Tag hinter href.
+              en: The target is in the opening tag after href.
           - text:
               de: Zu einer Seite mit dem Namen „Zum Flohmarkt“
               en: To a page called “Zum Flohmarkt”
             correct: false
             info:
-              de: „Zum Flohmarkt“ ist der Linktext. Er steht zwischen den Tags und ist das, worauf man klickt. Wohin es geht, sagt er nicht.
-              en: “Zum Flohmarkt” is the link text. It stands between the tags and is what you click. It does not say where you go.
+              de: „Zum Flohmarkt“ ist der Linktext, also das, worauf man klickt. Wohin es geht, steht woanders.
+              en: “Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else.
           - text:
               de: Nirgendwohin, weil die Adresse nicht mit https beginnt
               en: Nowhere, because the address does not start with https
             correct: false
             info:
-              de: flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse mit https.
-              en: flohmarkt.html is a file in the same folder as this page. You do not need a whole address with https for that.
+              de: flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse.
+              en: flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that.
         explanation:
-          de: Ein Link hat zwei Teile. href im Start-Tag sagt, wohin er führt. Der Linktext zwischen den Tags sagt, worauf man klickt.
-          en: A link has two parts. href in the opening tag says where it leads. The link text between the tags says what you click.
+          de: href im Start-Tag sagt, wohin der Link führt. Der Linktext zwischen den Tags ist das, worauf man klickt.
+          en: href in the opening tag says where the link leads. The link text between the tags is what you click.
   - type: section
     id: erklaerung
     title:
@@ -81,47 +83,75 @@ blocks:
         language: html
         code: '<a href="flohmarkt.html">Bücherflohmarkt</a>'
         caption:
-          de: "Das Element a: Im Start-Tag steht das Attribut href mit dem Wert flohmarkt.html. Dazwischen steht der Linktext."
-          en: "The element a: the opening tag holds the attribute href with the value flohmarkt.html. In between is the link text."
+          de: "Element a, im Start-Tag das Attribut href mit dem Wert flohmarkt.html, dazwischen der Linktext"
+          en: "Element a, in the opening tag the attribute href with the value flohmarkt.html, the link text in between"
       - type: definition
         term:
           de: Attribut
           en: attribute
         explanation:
           de: >-
-            Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: erst der Name, dann =,
-            dann der Wert in Anführungszeichen, zum Beispiel href="flohmarkt.html". Ein Start-Tag kann mehrere Attribute
-            haben, getrennt durch Leerzeichen.
+            Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in
+            Anführungszeichen. Mehrere Attribute trennt ein Leerzeichen.
           en: >-
-            An extra detail for an HTML element. It goes in the opening tag, never in the closing tag: first the name,
-            then =, then the value in quotation marks, for example href="flohmarkt.html". An opening tag can have several
-            attributes, separated by spaces.
+            An extra detail for an HTML element. It goes in the opening tag, never in the closing tag: name, =, value in
+            quotation marks. A space separates several attributes.
       - type: text
         text:
           de: >-
-            Das Element **a** macht einen **Link** (Verweis). Sein Attribut **href** nennt das **Linkziel**:
-            flohmarkt.html ist eine Datei im selben Ordner wie die Schulfest-Seite, eine Adresse mit https://
-            am Anfang wäre eine ganze Adresse im Internet. Wie eine Adresse aufgebaut ist, steht im Baustein
-            [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/). Der **Linktext** zwischen
-            Start-Tag und End-Tag ist das, worauf man klickt. Er soll sagen, wohin es geht.
+            Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im
+            selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr im Baustein
+            [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). Der **Linktext** ist das,
+            worauf man klickt. Er soll sagen, wohin es geht.
           en: >-
-            The element **a** makes a **link**. Its attribute **href** names the **link target**: flohmarkt.html is a
-            file in the same folder as the school fair page, an address starting with https:// would be a whole address
-            on the internet. How an
-            address is built is in the topic [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/).
-            The **link text** between the opening tag and the closing tag is what you click. It should say where you go.
+            The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same
+            folder, an address with https:// in front a page somewhere on the internet (more in the topic
+            [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). The **link text** is what you
+            click. It should say where you go.
+      - type: code
+        language: html
+        code: '<img src="waffel.svg" alt="Eine Waffel">'
+        caption:
+          de: Element img mit den Attributen src und alt, ohne End-Tag
+          en: Element img with the attributes src and alt, without a closing tag
       - type: text
         text:
           de: >-
-            Das Element **img** zeigt ein Bild. Es ist ein **leeres Element**: Es hat nur ein Start-Tag und kein End-Tag.
-            **src** nennt die Bilddatei. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht
-            sehen, zum Beispiel wenn ein Screenreader die Seite vorliest oder das Bild nicht lädt. Er beschreibt, was zu
-            sehen ist. Er ist kein Titel und kein Hinweis beim Darüberfahren mit der Maus.
+            **img** zeigt ein Bild. Es ist ein **leeres Element**: nur ein Start-Tag, kein End-Tag. **src** nennt die
+            Bilddatei. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel
+            wenn ein Screenreader vorliest. Er beschreibt, was zu sehen ist, und ist kein Titel.
           en: >-
-            The element **img** shows a picture. It is a **void element**: it has only an opening tag and no closing tag.
-            **src** names the picture file. **alt** is the **alt text**: it replaces the picture for everyone who cannot
-            see it, for example when a screen reader reads the page aloud or the picture does not load. It describes what
-            can be seen. It is not a title and not a tip shown when you move the mouse over it.
+            **img** shows a picture. It is a **void element**: only an opening tag, no closing tag. **src** names the
+            picture file. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for
+            example when a screen reader reads aloud. It describes what can be seen and is not a title.
+  - type: section
+    id: beispiel
+    title:
+      de: Die Schulfest-Seite mit Link und Bild
+      en: The school fair page with a link and a picture
+    blocks:
+      # TODO(app-templates: Code-Prop): hier kommt GeteilteAnsicht hin (Quelltext und Seite nebeneinander), sobald
+      # eine Komponente HTML-Quelltext als Prop bekommen darf. Bis dahin Quelltext als code-Block.
+      - type: code
+        language: html
+        code: |
+          <h1>Schulfest der 9b</h1>
+          <p>Samstag, 14 bis 18 Uhr</p>
+          <h2>Unsere Stände</h2>
+          <ul>
+            <li>
+              <img src="waffel.svg" alt="Eine Waffel">
+              Waffel 2,50 €
+            </li>
+            <li>Saft 1,50 €</li>
+          </ul>
+          <p>
+            Um 16 Uhr beginnt der
+            <a href="flohmarkt.html">Bücherflohmarkt</a>.
+          </p>
+        caption:
+          de: "Selins Fassung: der Browser zeigt vor „Waffel 2,50 €“ das Bild und unterstreicht „Bücherflohmarkt“ als Link."
+          en: "Selin's version: the browser shows the picture in front of “Waffel 2,50 €” and underlines “Bücherflohmarkt” as a link."
       - type: note
         title:
           de: Hausregel der Werkstatt
@@ -130,61 +160,11 @@ blocks:
           - type: text
             text:
               de: >-
-                HTML erlaubt es, einen einfachen Wert ohne Anführungszeichen zu schreiben (href=flohmarkt.html). Die
-                Programmierwerkstatt verlangt sie immer. So findet sie Fehler sicher, und du gewöhnst dir eine
-                Schreibweise an, die immer klappt.
+                HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt
+                verlangt sie immer. So findet sie Fehler sicher.
               en: >-
-                HTML allows a simple value without quotation marks (href=flohmarkt.html). The programming workshop
-                always asks for them. That way it finds mistakes safely, and you get used to a way of writing that always
-                works.
-  - type: section
-    id: beispiel
-    title:
-      de: Quelltext und Seite nebeneinander
-      en: Source code and page side by side
-    blocks:
-      - type: text
-        text:
-          de: >-
-            Selin hat Link und Bild eingebaut. Links steht der Quelltext, rechts die Seite, wie ein Browser sie zeigt.
-            Das Bild zeigt die Ansicht als Rahmen mit seinem Alternativtext, so wie ein Screenreader es vorliest.
-          en: >-
-            Selin has added the link and the picture. On the left is the source code, on the right the page as a browser
-            shows it. The view shows the picture as a frame with its alt text, the way a screen reader reads it.
-      - type: vue-component
-        component: GeteilteAnsicht
-        props:
-          html: |
-            <h1>Schulfest der 9b</h1>
-            <p>Samstag, 14 bis 18 Uhr</p>
-            <h2>Unsere Stände</h2>
-            <ul>
-              <li><img src="waffel.svg" alt="Eine Waffel"> Waffel 2,50 €</li>
-              <li>Saft 1,50 €</li>
-            </ul>
-            <p>Um 16 Uhr beginnt der <a href="flohmarkt.html">Bücherflohmarkt</a>.</p>
-          markiert: 5
-          words:
-            html: { de: Quelltext (HTML), en: Source code (HTML) }
-            css: { de: Quelltext (CSS), en: Source code (CSS) }
-            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
-            ohneTitel: { de: (ohne Titel), en: (no title) }
-            bild: { de: Bild, en: Picture }
-            markiert: { de: markierte Zeile, en: marked line }
-        nojs:
-          de: >-
-            Links der Quelltext der Schulfest-Seite. Markiert ist Zeile 5: der erste Listenpunkt mit dem Element img,
-            Attribut src mit dem Wert waffel.svg und Attribut alt mit dem Wert „Eine Waffel“, danach „Waffel 2,50 €“. In
-            Zeile 8 steht ein Link (Element a) mit href „flohmarkt.html“ und dem Linktext „Bücherflohmarkt“. Rechts die
-            Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit dem Bild „Eine Waffel“ vor
-            „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen ist.
-          en: >-
-            On the left the source code of the school fair page. Line 5 is marked: the first list item with the element
-            img, attribute src with the value waffel.svg and attribute alt with the value “Eine Waffel” (a waffle), then
-            “Waffel 2,50 €”. Line 8 holds a link (element a) with href “flohmarkt.html” and the link text
-            “Bücherflohmarkt”. On the right the page: the heading “Schulfest der 9b”, the time, the list of stands with the
-            picture “Eine Waffel” in front of “Waffel 2,50 €” and the paragraph in which “Bücherflohmarkt” is underlined
-            as a link.
+                HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always
+                asks for them. That way it finds mistakes safely.
   - type: section
     id: uebung
     title:
@@ -216,83 +196,114 @@ blocks:
           de: Der Linktext ist kein Attribut. Er steht zwischen Start-Tag und End-Tag.
           en: The link text is not an attribute. It stands between the opening tag and the closing tag.
         explanation:
-          de: href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags und ist darum kein Attribut.
-          en: href, src and alt go in the opening tag. The link text stands between the tags and so is not an attribute.
+          de: href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags.
+          en: href, src and alt go in the opening tag. The link text stands between the tags.
       - type: single-choice
         id: fehler-im-attribut
         text:
-          de: Ben hat Link und Bild eingebaut, aber die Werkstatt meldet einen Syntaxfehler. In welcher Zeile steckt er?
-          en: Ben has added the link and the picture, but the workshop reports a syntax error. Which line is it in?
+          de: Die Werkstatt meldet bei Bens Quelltext einen Syntaxfehler. In welcher Zeile steckt er?
+          en: The workshop reports a syntax error in Ben's source code. Which line is it in?
         material:
           - type: code
             language: html
             code: |
               <ul>
-                <li><img src="waffel.svg" alt="Eine Waffel"> Waffel 2,50 €</li>
+                <li><img src="waffel.svg" alt="Waffel"></li>
               </ul>
-              <p>Um 16 Uhr: <a href="flohmarkt.html>Bücherflohmarkt</a></p>
+              <a href="flohmarkt.html>Flohmarkt</a>
+            caption:
+              de: Bens Quelltext, vier Zeilen
+              en: Ben's source code, four lines
         options:
           - text:
-              de: 'Zeile 2: `<li><img src="waffel.svg" alt="Eine Waffel"> …</li>`'
-              en: 'Line 2: `<li><img src="waffel.svg" alt="Eine Waffel"> …</li>`'
+              de: Zeile 2
+              en: Line 2
             correct: false
             info:
               de: Diese Zeile ist richtig. img ist ein leeres Element und braucht kein End-Tag.
               en: This line is right. img is a void element and needs no closing tag.
           - text:
-              de: "Zeile 3: `</ul>`"
-              en: "Line 3: `</ul>`"
+              de: Zeile 3
+              en: Line 3
             correct: false
             info:
               de: Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.
               en: The closing tag closes the list from line 1. That is right.
           - text:
-              de: 'Zeile 4: `<a href="flohmarkt.html>…`'
-              en: 'Line 4: `<a href="flohmarkt.html>…`'
+              de: Zeile 4
+              en: Line 4
             correct: true
             info:
-              de: Hinter flohmarkt.html fehlt das schließende Anführungszeichen. So gehört der ganze Rest zum Wert.
-              en: The closing quotation mark is missing after flohmarkt.html. So all the rest belongs to the value.
+              de: Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
+              en: The closing quotation mark is missing after flohmarkt.html.
         explanation:
-          de: Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo der Wert endet.
-          en: A value stands between two quotation marks. If the second one is missing, the program does not know where the value ends.
+          de: Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.
+          en: A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.
       - type: single-choice
         id: richtiger-link
         text:
-          de: Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welcher Quelltext macht das?
-          en: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which source code does that?
+          de: Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welche Zeile macht das?
+          en: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which line does that?
+        material:
+          - type: code
+            language: html
+            code: |
+              <a href="flohmarkt.html">Bücherflohmarkt</a>
+              <a>Bücherflohmarkt</a href="flohmarkt.html">
+              <a href="Bücherflohmarkt">flohmarkt.html</a>
+              <a src="flohmarkt.html">Bücherflohmarkt</a>
+            caption:
+              de: Vier Versuche, Zeile 1 bis 4
+              en: Four attempts, lines 1 to 4
         options:
           - text:
-              de: '`<a href="flohmarkt.html">Bücherflohmarkt</a>`'
-              en: '`<a href="flohmarkt.html">Bücherflohmarkt</a>`'
+              de: Zeile 1
+              en: Line 1
             correct: true
             info:
               de: href steht im Start-Tag, der Linktext dazwischen.
               en: href goes in the opening tag, the link text in between.
           - text:
-              de: '`<a>Bücherflohmarkt</a href="flohmarkt.html">`'
-              en: '`<a>Bücherflohmarkt</a href="flohmarkt.html">`'
+              de: Zeile 2
+              en: Line 2
             correct: false
             info:
-              de: Ein Attribut steht nie im End-Tag. Der Link hat so kein Ziel.
+              de: Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel.
               en: An attribute never goes in the closing tag. This way the link has no target.
           - text:
-              de: '`<a href="Bücherflohmarkt">flohmarkt.html</a>`'
-              en: '`<a href="Bücherflohmarkt">flohmarkt.html</a>`'
+              de: Zeile 3
+              en: Line 3
             correct: false
             info:
-              de: Hier sind Ziel und Linktext vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt.
-              en: Here the target and the link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.
+              de: Ziel und Linktext sind vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt.
+              en: Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.
           - text:
-              de: '`<a src="flohmarkt.html">Bücherflohmarkt</a>`'
-              en: '`<a src="flohmarkt.html">Bücherflohmarkt</a>`'
+              de: Zeile 4
+              en: Line 4
             correct: false
             info:
               de: src nennt bei img die Bilddatei. Das Ziel eines Links nennt href.
               en: src names the picture file for img. The target of a link is named by href.
         explanation:
-          de: Das Linkziel steht in href im Start-Tag. Der Linktext zwischen den Tags sagt, wohin es geht.
-          en: The link target is in href in the opening tag. The link text between the tags says where you go.
+          de: Das Linkziel steht in href im Start-Tag, der Linktext zwischen den Tags.
+          en: The link target is in href in the opening tag, the link text between the tags.
+      - type: ordering
+        id: link-bauen
+        text:
+          de: Bring die Teile in die richtige Reihenfolge, sodass ein Link zum Flohmarkt entsteht.
+          en: Put the parts in the right order so that they make a link to the book sale.
+        items:
+          - { de: "<a", en: "<a" }
+          - { de: 'href="flohmarkt.html"', en: 'href="flohmarkt.html"' }
+          - { de: ">", en: ">" }
+          - { de: Bücherflohmarkt, en: Bücherflohmarkt }
+          - { de: "</a>", en: "</a>" }
+        hint:
+          de: Das Attribut gehört ins Start-Tag, vor sein >.
+          en: The attribute belongs in the opening tag, before its >.
+        explanation:
+          de: Start-Tag mit Attribut, dann der Linktext, dann das End-Tag.
+          en: The opening tag with the attribute, then the link text, then the closing tag.
       - type: multiple-choice
         id: guter-alternativtext
         text:
@@ -317,22 +328,22 @@ blocks:
               en: '`alt="Eine Waffel"`'
             correct: true
             info:
-              de: Kurz und sagt, was zu sehen ist.
-              en: Short and says what can be seen.
+              de: Kurz, und sagt, was zu sehen ist.
+              en: Short, and says what can be seen.
           - text:
               de: '`alt="Waffel in Herzform"`'
               en: '`alt="Waffel in Herzform"`'
             correct: true
             info:
-              de: Sagt, was zu sehen ist, sogar mit der Form.
-              en: Says what can be seen, even with the shape.
+              de: Sagt, was zu sehen ist, sogar die Form.
+              en: Says what can be seen, even the shape.
           - text:
               de: '`alt="waffel.svg"`'
               en: '`alt="waffel.svg"`'
             correct: false
             info:
-              de: Der Dateiname steht schon in src. Wer das Bild nicht sieht, erfährt so nicht, was es zeigt.
-              en: The file name is already in src. Someone who cannot see the picture does not learn what it shows.
+              de: Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand.
+              en: The file name is already in src. Nobody learns what the picture shows.
           - text:
               de: '`alt="Bild"`'
               en: '`alt="Bild"`'
@@ -343,15 +354,6 @@ blocks:
         explanation:
           de: Ein guter Alternativtext ersetzt das Bild. Er beschreibt kurz, was zu sehen ist.
           en: A good alt text replaces the picture. It briefly describes what can be seen.
-      - type: true-false
-        id: img-end-tag
-        text:
-          de: "Ein Bild mit img braucht ein End-Tag `</img>`."
-          en: "A picture with img needs a closing tag `</img>`."
-        answer: false
-        explanation:
-          de: img ist ein leeres Element. Es hat nur ein Start-Tag, alle Angaben stehen in seinen Attributen.
-          en: img is a void element. It has only an opening tag, and all details are in its attributes.
   - type: section
     id: werkstatt
     title:
@@ -361,12 +363,12 @@ blocks:
       - type: text
         text:
           de: |
-            In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort. „Prüfen“ sagt dir, ob alles stimmt.
+            In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.
 
             - [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv)
             - Zum Üben: [Webseite 5: Ein Link](https://lernapps.net/coding/app/#html-5) und [Webseite 6: Ein Bild](https://lernapps.net/coding/app/#html-6)
           en: |
-            In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once. “Check” tells you whether everything is right.
+            In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once.
 
             - [Open the task “A link and a picture for the school fair”](https://lernapps.net/coding/en/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv)
             - For practice: [Web page 5: A link](https://lernapps.net/coding/en/app/#html-5) and [Web page 6: A picture](https://lernapps.net/coding/en/app/#html-6)
