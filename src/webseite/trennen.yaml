@@ -1,0 +1,277 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Inhalt und Darstellung trennen
+  en: Separating content from presentation
+description:
+  de: "Warum der Inhalt im HTML steht und das Aussehen im CSS: ein Stil für viele Seiten, für jedes Gerät."
+  en: "Why the content goes in HTML and the look in CSS: one style for many pages, for every device."
+competencies: [css]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Stil für zwei Seiten
+      en: One style for two pages
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Tom:** Ich kopiere unser CSS einfach auch in die Flohmarkt-Seite.
+
+            **Mia:** Und wenn Frau Berg die Überschriften dann doch grün will? Dann ändern wir alles doppelt.
+
+            **Selin:** Nein. Wir legen das CSS in eine eigene Datei stil.css, und beide Seiten benutzen sie.
+          en: |
+            **Tom:** I'll just copy our CSS into the book sale page too.
+
+            **Mia:** And what if Frau Berg wants the headings green after all? Then we change everything twice.
+
+            **Selin:** No. We put the CSS in a file of its own, stil.css, and both pages use it.
+      - type: text
+        text:
+          de: >-
+            Hier lernst du, warum man den Inhalt einer Seite von ihrem Aussehen trennt. Du kannst schon CSS-Regeln
+            schreiben. Rate zuerst:
+          en: >-
+            Here you learn why you separate the content of a page from its look. You can already write CSS rules. Guess
+            first:
+      - type: single-choice
+        id: wie-viele-stellen
+        text:
+          de: Beide Seiten benutzen stil.css. Frau Berg will alle h1 grün statt blau. An wie vielen Stellen änderst du etwas?
+          en: Both pages use stil.css. Frau Berg wants every h1 green instead of blue. In how many places do you change something?
+        options:
+          - text: { de: an einer, en: in one }
+            correct: true
+            info:
+              de: In stil.css wird aus navy green. Beide Seiten lesen dieselbe Datei.
+              en: In stil.css, navy becomes green. Both pages read the same file.
+          - text: { de: an zwei, en: in two }
+            correct: false
+            info:
+              de: So wäre es, wenn jede Seite ihr eigenes CSS hätte, wie Tom es wollte.
+              en: That would be the case if each page had its own CSS, as Tom wanted.
+          - text: { de: an jeder Überschrift, en: at every heading }
+            correct: false
+            info:
+              de: Die Überschriften im HTML ändern sich nicht. Ihr Aussehen steht im CSS.
+              en: The headings in the HTML do not change. Their look is in the CSS.
+        explanation:
+          de: "Eine Stildatei für viele Seiten heißt: einmal ändern, überall gleich."
+          en: "One style file for many pages means: change it once, the same everywhere."
+  - type: section
+    id: erklaerung
+    title:
+      de: Warum trennen?
+      en: Why separate?
+    blocks:
+      - type: definition
+        term:
+          de: Trennung von Inhalt und Darstellung
+          en: separating content from presentation
+        explanation:
+          de: Was eine Seite sagt und bedeutet, steht im HTML. Wie sie aussieht, steht im CSS.
+          en: What a page says and means goes in the HTML. How it looks goes in the CSS.
+      - type: code
+        language: html
+        code: |
+          <head>
+            <title>Bücherflohmarkt</title>
+            <link rel="stylesheet"
+              href="stil.css">
+          </head>
+        caption:
+          de: "Das Element link im head verbindet die Seite mit stil.css. Anklicken kann man es nicht."
+          en: "The element link in the head connects the page to stil.css. You cannot click on it."
+      - type: text
+        text:
+          de: >-
+            Das bringt drei Dinge. Erstens: Eine Stildatei gilt für viele Seiten. Zweitens: Dieselbe Seite kann auf dem
+            Handy, beim Drucken oder in einem anderen Stil anders aussehen, ohne dass sich das HTML ändert. Drittens: Ein
+            Screenreader liest die Bedeutung vor, nicht das Aussehen. Darum war Bens Überschrift für die Preise falsch,
+            auch wenn sie groß aussah.
+          en: >-
+            That brings three things. First: one style file applies to many pages. Second: the same page can look
+            different on a phone, when printed or in another style, without the HTML changing. Third: a screen reader
+            reads out the meaning, not the look. That is why Ben's heading for the prices was wrong, even though it
+            looked big.
+  - type: section
+    id: beispiel
+    title:
+      de: Dieselbe Seite, zwei Stile
+      en: The same page, two styles
+    blocks:
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <h1>Bücherflohmarkt</h1>
+            <p class="hinweis">
+              Jedes Buch 1 €</p>
+          css: |
+            h1 { color: navy; }
+            .hinweis {
+              background-color: yellow;
+            }
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Stil 1 (CSS), en: Style 1 (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: Die Flohmarkt-Seite mit Stil 1. Die Überschrift ist dunkelblau, der Hinweis „Jedes Buch 1 €“ gelb hinterlegt.
+          en: The book sale page with style 1. The heading is dark blue, the note “Jedes Buch 1 €” has a yellow background.
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <h1>Bücherflohmarkt</h1>
+            <p class="hinweis">
+              Jedes Buch 1 €</p>
+          css: |
+            h1 { color: green;
+              text-align: center; }
+            .hinweis {
+              font-size: 24px;
+            }
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Stil 2 (CSS), en: Style 2 (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: Dasselbe HTML mit Stil 2. Die Überschrift ist grün und zentriert, der Hinweis groß.
+          en: The same HTML with style 2. The heading is green and centred, the note big.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: was-macht-welcher-teil
+        text:
+          de: Was macht welcher Teil?
+          en: What does each part do?
+        pairs:
+          - left: { de: "`<h1>`", en: "`<h1>`" }
+            right:
+              de: sagt, was eine Überschrift ist
+              en: says what is a heading
+          - left: { de: "`color: green;`", en: "`color: green;`" }
+            right:
+              de: legt eine Farbe fest
+              en: sets a colour
+          - left: { de: "`<link …>`", en: "`<link …>`" }
+            right:
+              de: verbindet HTML und CSS
+              en: connects HTML and CSS
+          - left: { de: "`.hinweis`", en: "`.hinweis`" }
+            right:
+              de: wählt Elemente aus
+              en: chooses elements
+        hint:
+          de: Was in spitzen Klammern steht, ist HTML. Selektor und Deklaration gehören zu CSS.
+          en: What is in angle brackets is HTML. Selector and declaration belong to CSS.
+        explanation:
+          de: HTML trägt Inhalt und Bedeutung, CSS das Aussehen. link im head verbindet beide.
+          en: HTML carries the content and meaning, CSS the look. link in the head connects the two.
+      - type: true-false
+        id: nur-ordentlicher
+        text:
+          de: Inhalt und Darstellung trennt man nur, damit der Quelltext ordentlicher aussieht.
+          en: You separate content from presentation only so that the source code looks tidier.
+        answer: false
+        explanation:
+          de: >-
+            Die Gründe sind handfest: ein Stil für viele Seiten, verschiedene Geräte, und ein Screenreader liest die
+            Bedeutung vor.
+          en: >-
+            The reasons are solid: one style for many pages, different devices, and a screen reader reads out the
+            meaning.
+      - type: single-choice
+        id: wohin-link
+        text:
+          de: 'Wohin gehört `<link rel="stylesheet" href="stil.css">`?'
+          en: 'Where does `<link rel="stylesheet" href="stil.css">` belong?'
+        options:
+          - text: { de: in den head, en: in the head }
+            correct: true
+            info:
+              de: Es ist eine Angabe über die Seite und auf ihr nicht zu sehen.
+              en: It is a detail about the page and cannot be seen on it.
+          - text: { de: in den body, en: in the body }
+            correct: false
+            info:
+              de: Im body steht, was man sieht. Den Verweis auf die Stildatei sieht man nicht.
+              en: The body holds what you see. You do not see the reference to the style file.
+          - text: { de: in die Datei stil.css, en: in the file stil.css }
+            correct: false
+            info:
+              de: stil.css enthält nur CSS-Regeln. HTML steht dort nicht.
+              en: stil.css only holds CSS rules. HTML does not go there.
+        explanation:
+          de: Im head stehen Angaben für den Browser, auch, wo das Aussehen steht.
+          en: The head holds details for the browser, including where the look is.
+      - type: ordering
+        id: gruen-machen
+        text:
+          de: Frau Berg will grüne Überschriften auf beiden Seiten. In welcher Reihenfolge gehst du vor?
+          en: Frau Berg wants green headings on both pages. In which order do you go?
+        items:
+          - de: stil.css öffnen
+            en: Open stil.css
+          - de: die Regel für h1 suchen
+            en: Find the rule for h1
+          - de: navy durch green ersetzen
+            en: Replace navy with green
+          - de: beide Seiten neu laden
+            en: Reload both pages
+        hint:
+          de: Das HTML der beiden Seiten fasst du gar nicht an.
+          en: You do not touch the HTML of the two pages at all.
+        explanation:
+          de: Eine Änderung in einer Datei, und beide Seiten sehen sie.
+          en: One change in one file, and both pages show it.
+  - type: section
+    id: werkstatt
+    title:
+      de: Selbst ausprobieren in der Werkstatt
+      en: Try it yourself in the workshop
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Programmierwerkstatt (einer Webseite von lernapps.net) wird dein CSS auch auf Schulfest-Seiten ausprobiert, die du nicht siehst. Es muss überall passen.
+
+            - [Aufgabe „Ein Stil für alle Schulfest-Seiten“ öffnen](https://lernapps.net/coding/app/?c=7VhNb9tGEP0r0z0lACVFbtIPQhVgNy7QJmgKuK3RxD4sySF3oeGusDu0ohgCjP4Op73k2HNPufmf-JcUQ-ozVtoAvQW5ivsx8-a9Nzu6VKUPtWaVDhNlC5WqmJuGSozcQ-t6kS2pRLFlQpVeqgJVqo6tgxO2BOXN2wCaCOFkvesELaNTiUKnUvXMIUSeE0Lp26UQc-M9QaltgKmuMKpFoljHyfr4x_bueRA9EbrusorQ5gZ0EyMadH1ZHdBmgNbBtycnm7hS-AELhJvrDEPMTbAlgxmCjQxF4yZIGekG7jl9Mb_fh0MijFBbhgIDPCEdI8Lt1R_GuhnaeHt13e4skRkaV0CFlIGxjjEQVgz3Su-4N0NbGU4g0_mkCr5xRS_35MP6Au0KDAgZoc04gZlFwCgn9-HxKoOZDQXops2yXO5wsMSiwLgBKAoO0-Azi4ETKCxC0YCzuWGIFk3kFI4j1E2MUPjAUKHTTfQwlfRcf1Wpw321gWh8QwWQ9xNggxB1jX04DZYRvMMO7WVlfSlL6hTwAsMcDOrCuqrDGwodJpBRg2u0j2UVG1kys2za43PBHG6vrteQv5bNmaeiW6RhjkR-toXuf8O-dRNSFELqeQQdwTLY2IfffBPaTGwETdEDB4sFeAeeDa6g6NLbwYiNZpj7BgoPzjNExFQOrRuhiWXZEBDY-76wfOYDFUJznk-F6IZrEdcFhmi9ayWYe1faSta0H1M1MsPxutYtL7_ORgMzHJ-50XR8ouvIukpg-BAyG2H4Ffxiwmgwlc_mYPxT8FXQdT0amAP5qaHxmQMYkR0PH8rSFI7Dzd9l6RpXjQZkN58fdZ-_a27-zDQRN8FZDMs1o0F70mjaVeybM7Us2JkaHwXrKoYnhNZVSIUI6rMuJJWoPEaVKpWoDHXIOq9I218ThWGmAyOr9MWlikg4YR8Ep6FKVOtE6aVqi6pSJSwSUGukonHV2j32Cl7c467iIaJ1Saew1l06fa0lcfwuj5dqyPAOnRNhi4ig5UpfLRbJTgrT_hKgrUy2aKtSJRwXWN6hr0pVx_h9uX6AYbWZ7zpWlzVWmmCGlBuMcExYo-M-nN68MdSeuApY7GUXkQ_Q7AaoVrraFUvdJjAzmsUgAFd3niBhzt2Bq1vvItgQkH0vek66GO3Hj4N2caoDOt4H4qmOS7sU79wLotFiLHf9egXLqfhA4TG2LmD0Bb4fmV3vuZOmOdjD9Yx0PtkXu7TKXa4fLOMUn5rp8KoPPzZBuNt2lI0E1rH_bHBD8YNlfO2FfXjmaC57M8x9jVsmLnGfL6Rxe0-Zf6nSF8tgk53C7KnHuaSnA6vUNUSJIltbjiq9lNOkn7Xq3-uDRzdvc4OhJG9qHSa88cHDDIZfiGGBda0WWsvMbEZWLHzSX1rilv89Cba2cdvz9niZmEmEI-nDQ7j9_a9d-_sXyyL7SfD_U_DTj1_sZFPHppcbS8W94f2PMeHzNue9cv4VA_nYPjw6HZuDPRJ8btE0roKmhuGX6ecPugdO95yZjmUUeeojTHxkZBgmjx6ITvvr98Z73xQHnwT6SaB7-XqeqNxgPpFOpOLcsX7Z8xOVqMLXPZmaWJqYzH1dr2rjXj_woLSuQAbXBDjM4s0bfoV9OGxKKGR-3Z3kJNJ2ypO576mNjG7auAmDF_qgde-09w0m62x3L44w1UFXQU9NBO9oLk28TX97lNFAMshaxhpkeNs8AHTcwqqbW84TdWFxJqXDl6uWLvVqAq3LNrCu-yPBTnoi8V4e42CGWZQ8BxzQOXSDVcx7V6Pbs2GRKNIZbi563oSbt_kEXjWhA1HI8b0zmjo9PdYhMhKJZSxPub26Xl18pPMJsG9zFCiEDicokLGkn3vH6BjK4GuYBozoWLP17vbqtVosFv8A)
+            - Zum Üben: [Webseite 8: Ein Stil für viele Seiten](https://lernapps.net/coding/app/#html-8)
+          en: |
+            In the programming workshop (a web page of lernapps.net) your CSS is also tried on school fair pages that you do not see. It must fit everywhere.
+
+            - [Open the task “One style for all school fair pages”](https://lernapps.net/coding/en/app/?c=7VhNb9tGEP0r0z0lACVFbtIPQhVgNy7QJmgKuK3RxD4sySF3oeGusDu0ohgCjP4Op73k2HNPufmf-JcUQ-ozVtoAvQW5ivsx8-a9Nzu6VKUPtWaVDhNlC5WqmJuGSozcQ-t6kS2pRLFlQpVeqgJVqo6tgxO2BOXN2wCaCOFkvesELaNTiUKnUvXMIUSeE0Lp26UQc-M9QaltgKmuMKpFoljHyfr4x_bueRA9EbrusorQ5gZ0EyMadH1ZHdBmgNbBtycnm7hS-AELhJvrDEPMTbAlgxmCjQxF4yZIGekG7jl9Mb_fh0MijFBbhgIDPCEdI8Lt1R_GuhnaeHt13e4skRkaV0CFlIGxjjEQVgz3Su-4N0NbGU4g0_mkCr5xRS_35MP6Au0KDAgZoc04gZlFwCgn9-HxKoOZDQXops2yXO5wsMSiwLgBKAoO0-Azi4ETKCxC0YCzuWGIFk3kFI4j1E2MUPjAUKHTTfQwlfRcf1Wpw321gWh8QwWQ9xNggxB1jX04DZYRvMMO7WVlfSlL6hTwAsMcDOrCuqrDGwodJpBRg2u0j2UVG1kys2za43PBHG6vrteQv5bNmaeiW6RhjkR-toXuf8O-dRNSFELqeQQdwTLY2IfffBPaTGwETdEDB4sFeAeeDa6g6NLbwYiNZpj7BgoPzjNExFQOrRuhiWXZEBDY-76wfOYDFUJznk-F6IZrEdcFhmi9ayWYe1faSta0H1M1MsPxutYtL7_ORgMzHJ-50XR8ouvIukpg-BAyG2H4Ffxiwmgwlc_mYPxT8FXQdT0amAP5qaHxmQMYkR0PH8rSFI7Dzd9l6RpXjQZkN58fdZ-_a27-zDQRN8FZDMs1o0F70mjaVeybM7Us2JkaHwXrKoYnhNZVSIUI6rMuJJWoPEaVKpWoDHXIOq9I218ThWGmAyOr9MWlikg4YR8Ep6FKVOtE6aVqi6pSJSwSUGukonHV2j32Cl7c467iIaJ1Saew1l06fa0lcfwuj5dqyPAOnRNhi4ig5UpfLRbJTgrT_hKgrUy2aKtSJRwXWN6hr0pVx_h9uX6AYbWZ7zpWlzVWmmCGlBuMcExYo-M-nN68MdSeuApY7GUXkQ_Q7AaoVrraFUvdJjAzmsUgAFd3niBhzt2Bq1vvItgQkH0vek66GO3Hj4N2caoDOt4H4qmOS7sU79wLotFiLHf9egXLqfhA4TG2LmD0Bb4fmV3vuZOmOdjD9Yx0PtkXu7TKXa4fLOMUn5rp8KoPPzZBuNt2lI0E1rH_bHBD8YNlfO2FfXjmaC57M8x9jVsmLnGfL6Rxe0-Zf6nSF8tgk53C7KnHuaSnA6vUNUSJIltbjiq9lNOkn7Xq3-uDRzdvc4OhJG9qHSa88cHDDIZfiGGBda0WWsvMbEZWLHzSX1rilv89Cba2cdvz9niZmEmEI-nDQ7j9_a9d-_sXyyL7SfD_U_DTj1_sZFPHppcbS8W94f2PMeHzNue9cv4VA_nYPjw6HZuDPRJ8btE0roKmhuGX6ecPugdO95yZjmUUeeojTHxkZBgmjx6ITvvr98Z73xQHnwT6SaB7-XqeqNxgPpFOpOLcsX7Z8xOVqMLXPZmaWJqYzH1dr2rjXj_woLSuQAbXBDjM4s0bfoV9OGxKKGR-3Z3kJNJ2ypO576mNjG7auAmDF_qgde-09w0m62x3L44w1UFXQU9NBO9oLk28TX97lNFAMshaxhpkeNs8AHTcwqqbW84TdWFxJqXDl6uWLvVqAq3LNrCu-yPBTnoi8V4e42CGWZQ8BxzQOXSDVcx7V6Pbs2GRKNIZbi563oSbt_kEXjWhA1HI8b0zmjo9PdYhMhKJZSxPub26Xl18pPMJsG9zFCiEDicokLGkn3vH6BjK4GuYBozoWLP17vbqtVosFv8A)
+            - For practice: [Web page 8: One style for many pages](https://lernapps.net/coding/en/app/#html-8)
+  - type: section
+    id: rueckblick
+    title:
+      de: Rückblick
+      en: Looking back
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Frau Berg:** Die Seiten sind auf dem Schulserver. Danke, 9b!
+
+            **Ben:** Und alles fing mit meinem Entwurf an.
+
+            Du kannst jetzt Syntax und Semantik unterscheiden, Syntaxfehler mit Hilfe der Meldung finden, ein Grundgerüst mit Links und Bildern schreiben und das Aussehen mit CSS festlegen, getrennt vom Inhalt.
+          en: |
+            **Frau Berg:** The pages are on the school server. Thank you, 9b!
+
+            **Ben:** And it all started with my draft.
+
+            You can now tell syntax from semantics, find syntax errors with the help of the message, write a basic structure with links and pictures, and set the look with CSS, separate from the content.

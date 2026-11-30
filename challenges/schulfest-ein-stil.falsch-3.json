@@ -1,0 +1,5 @@
+{
+  "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Programm</h2>\n<ul>\n  <li>14 Uhr: Eröffnung</li>\n  <li>15 Uhr: Fußballturnier</li>\n</ul>\n<p class=\"hinweis\">Bringt Kleingeld mit!</p>\n",
+  "css": "h1 {\n  color: navy;\n}\n\nhinweis {\n  font-weight: bold;\n  background-color: yellow;\n}\n",
+  "meldung": "Wähl mit .hinweis aus"
+}

@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 8, explainer-readable-without-js: 1, usable-at-360px: 1 }
+failedChecks: { accessible: 1, checks-pass: 9, explainer-readable-without-js: 1, usable-at-360px: 1 }
 ---
 
 # Plan: informatik-html-css, first version
@@ -427,7 +427,7 @@ coding, Herkunft im Kopf, CC BY 4.0).
 - [x] Seite regeln/syntaxfehler mit Fehlerzeile finden, Meldungen deuten und Challenge schulfest-reparieren (+ #html-1, #html-2)
 - [x] Seite webseite/grundgeruest mit Gerüst ordnen, Verschachtelung und Challenge flohmarkt-grundgeruest im Dokument-Modus (+ #html-3, #html-4, #html-9)
 - [x] Seite webseite/css mit Vorhersagen, Selektor zuordnen und Challenge schulfest-gestalten (+ #html-7)
-- [ ] Seite webseite/trennen mit Inhalt/Darstellung, zwei Stilen und Challenge schulfest-ein-stil mit verdeckten Seiten (+ #html-8); Rückblick
+- [x] Seite webseite/trennen mit Inhalt/Darstellung, zwei Stilen und Challenge schulfest-ein-stil mit verdeckten Seiten (+ #html-8); Rückblick
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
