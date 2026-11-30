@@ -39,6 +39,18 @@ lets learners read and interpret code, and links workshop challenges. It never r
 - `url-aufbau` (#502) is no prerequisite on the map; `attribute-und-links` links it once for relative and absolute
   addresses.
 
+**Exercises and workshop tasks per page (as built)**
+
+| Page | Exercises (id, type; the first is the required one) | Own challenge (`challenges/`) | Built-in tasks |
+|---|---|---|---|
+| `regeln/quelltext` | none (recap) | – | – |
+| `regeln/syntax-und-semantik` | saetze-sortieren (matching), fehler-einordnen (matching), browser-zeigt-richtig (true-false), syntax-regeln (multiple-choice), bedeutung-waehlen (single-choice) | – | – |
+| `regeln/syntaxfehler` | wo-steckt-der-fehler (single-choice), meldung-reparatur (matching), reparieren-reihenfolge (ordering), erste-meldung-weg (true-false), warum-zeigt-der-browser (single-choice) | schulfest-reparieren (3 errors, target picture) | #html-1 |
+| `webseite/grundgeruest` | geruest-ordnen (ordering), element-bedeutung (matching), richtig-verschachtelt (single-choice), titel-auf-seite (true-false), was-in-den-head (multiple-choice) | flohmarkt-grundgeruest (document mode) | #html-9, #html-3, #html-4 |
+| `webseite/attribute-und-links` | wohin-fuehrt-der-link (single-choice), attribut-bedeutung (matching), fehler-im-attribut (single-choice), richtiger-link (single-choice), link-bauen (ordering), guter-alternativtext (multiple-choice) | schulfest-links | #html-5, #html-6 |
+| `webseite/css` | was-wird-blau (multiple-choice), selektor-trifft (matching), semikolon-vorhersage (single-choice), regel-bauen (ordering), ohne-punkt (true-false) | schulfest-gestalten (CSS only) | #html-7, #html-2 |
+| `webseite/trennen` | wie-viele-stellen (single-choice), was-macht-welcher-teil (matching), nur-ordentlicher (true-false), wohin-link (single-choice), gruen-machen (ordering) | schulfest-ein-stil (CSS on 2 hidden pages) | #html-8 |
+
 ## Content structure
 
 - Sections, same ids on every page: `einstieg` (chat + first task before any explanation), `erklaerung`, `beispiel`
@@ -111,15 +123,29 @@ lets learners read and interpret code, and links workshop challenges. It never r
 - **Zuordnen Tag/Attribut/Selektor ↔ Bedeutung** (grundgeruest, attribute-und-links, css): `matching`.
 - **Vorhersagen** (css): `single-choice`/`multiple-choice` "Was wird blau?", HTML and CSS as `material`.
 - **Bewerten** (attribute-und-links, trennen): `multiple-choice` of good alt texts / reasons, each wrong with reason.
-- **Werkstatt-Aufgabe**: a Markdown link in a `text` block to `/coding/app/?c=…` (de) and `/coding/en/app/?c=…`
-  (en), made by `scripts/challenges.mjs` from `challenges/<id>.json` with `back.url` to the page; plus links to the
-  built-in tasks `/coding/app/#html-n`. Every own challenge has a solution and derived wrong solutions that must fail.
+- **Werkstatt-Aufgabe**: a Markdown link in a `text` block of section `werkstatt` to `https://lernapps.net/coding/app/?c=…`
+  (de) and `…/coding/en/app/?c=…` (en), plus links to the built-in tasks `…/coding/app/#html-n`.
+  - `challenges/<id>.json` (schema `/coding/schemas/challenge.v1.schema.json`, world `html`, `back.url` de/en to the
+    page under `/informatik-html-css/`), `challenges/<id>.loesung.json` (`{ html, css }`) and
+    `challenges/<id>.falsch-<n>.json` (`{ html, css, meldung }`: a wrong solution derived from the right one and the part
+    of the workshop's message it must get, so that every typical mistake has its own message).
+  - `node scripts/challenges.ts` (also in `test/challenges.test.ts`): the workshop's check script
+    (`scripts/challenge-check.v1.mjs`, a copy) accepts each challenge, its link is ≤ 2000 characters, every link in the
+    pages is current and on the page its `back.url` names. `node scripts/challenges.ts --links` prints the links.
+  - `CHROMIUM=/opt/pw-browsers/chromium node scripts/challenges-live.ts [<id>]`: opens each challenge in the published
+    workshop, types the solution (de and en must pass) and every wrong solution (must fail with its `meldung`). The check
+    script cannot check HTML solutions itself; run this after every change of a challenge. A changed challenge changes
+    its link: run `--links` and replace the link in the page.
+  - Keep in mind: `dom-passt` checks the first expectation that fails, so order expectations from specific to general
+    (e.g. `li` before `span.preis`); it cannot check the order of text and image inside an element; `anzahl` means at
+    least; a missing `;` before `}` is no error in CSS.
 - Every exercise stands alone (also in the self-assessment and on the tutor page): no "oben", no "drück Prüfen", the
   figure as `material`, no answer before the first input. `\$` and `\*` in exercise texts; quote YAML containing `#`.
 
 ## Figures
 
-- `GeteilteAnsicht` (component, display only, `src/components/GeteilteAnsicht.vue` + logic `seite.ts`): left the
+- `GeteilteAnsicht` (component, display only, `src/components/GeteilteAnsicht.vue` + logic `Seite.ts`; props `html`
+  (`@code html`), `css` (`@code css`, optional), `markiert`, `markiertCss`, `words`; app-templates ≥ 0.33.0): left the
   source (HTML, optional CSS) with line numbers, syntax colours and an optional marked line; right the page in a drawn
   browser window with the page title in the tab. The page is built by our own small parser from the props into Vue
   elements of a whitelist (h1–h3 p strong em ul ol li a img br span div; attributes class, href, src, alt; CSS
@@ -127,8 +153,10 @@ lets learners read and interpret code, and links workshop challenges. It never r
   `innerHTML`. Stacked below ~40rem. Without JS: the `nojs` text (code block + one sentence on the page). Syntax
   colours: tag blue #2f5fb3, attribute name violet #6a4c93, value green #23704a, marked line red #b3261e background
   #fde8e6.
-- Pictograms `src/images/waffel.svg`, `saft.svg`, `kuchen.svg`, `los.svg`, `buch.svg`, `kiko.svg`: copies from
-  lernapps/coding `public/bilder/` (CC BY 4.0), origin in the file head; shown by GeteilteAnsicht for `img`.
+- `src/images/waffel.svg`: copy from lernapps/coding `public/bilder/` (CC BY 4.0), origin in the file head, viewBox
+  widened at the bottom right for the licence badge; used as `material` of `guter-alternativtext`. GeteilteAnsicht shows
+  every `img` as a dashed frame with „Bild: <alt>“ (a component imports nothing outside `src/components/`). The workshop
+  itself has `waffel.svg`, `saft.svg`, `kuchen.svg`, `los.svg`, `buch.svg`, `kiko.svg`.
 - `src/images/klasse-9b.svg`: copy from lernapps/informatik-datenbanken (own drawing, CC BY 4.0), origin in the file
   head, as `labelled-figure` with markers 1 Frau Berg, 2 Jona, 3 Selin, 4 Mia, 5 Tom, 6 Ben, 7 Ali, 8 Lea; names in the
   legend, never in the SVG.
@@ -156,4 +184,15 @@ lets learners read and interpret code, and links workshop challenges. It never r
 
 ## Rules learned from mistakes
 
-None yet.
+- Code that learners search for a mistake: `code` block with `language: plaintext` and line numbers written in, short
+  lines (≤ 32 characters); syntax colours give the mistake away (learner check of the pattern page).
+- No inline code in prose (`text`), no tags in prose: the build rejects both. Tags go in exercise texts in backticks,
+  code in `code` blocks; inline code in options does not wrap, so keep it ≤ 25 characters or put code in `material`.
+- Lines in GeteilteAnsicht ≤ 30 characters, else they run out of the box at 360 px and on half a desktop.
+- In GeteilteAnsicht a page's `a` is a `span` and headings are `div`s: a `div` inside a `p` broke hydration.
+- Styles for elements made by a render function need `:deep()` in the scoped style.
+- In YAML `{ de: …, en: … }` with a comma: block style; the formatter turns „2,50“ in a flow map into „2, 50“.
+- A wrong solution derived from the right one may be right after all (a missing `;` before `}`): run the live check.
+- The workshop task must not accept what a page calls wrong (an alt text like „waffel.svg“): give fixed values where the
+  check cannot judge quality, and judge quality in the explainer.
+- English pages: values learners judge (alt texts) in English; the school fair page itself stays German.
