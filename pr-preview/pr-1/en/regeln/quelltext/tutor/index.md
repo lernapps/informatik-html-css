@@ -47,7 +47,7 @@ Picture: Eight people in front of bookshelves: a teacher and seven teenagers. On
 
 This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea are 14 years old. Frau Berg is their class teacher and teaches computing. The school fair is on Saturday. Class 9b runs the till, and before that they build the web page for the fair.
 
-**Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale.
+**Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale. Mia, you look after the book sale.
 
 **Selin:** I'll make sure everything gets finished.
 
@@ -55,7 +55,7 @@ This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea are 14 years old. Frau
 
 ### Source code is text for a program
 
-Can you do this already? I can write an algorithm as a program in a text-based programming language and run it. A program that you write as text is called **source code**. Another program reads it character by character and does exactly what it says. It does not guess what you meant.
+Text-based programming: can you already write an algorithm as a program in a text-based programming language and run it? You need that here. A program that you write as text is called **source code**. Another program reads it character by character and does exactly what it says. It does not guess what you meant.
 
 A short piece of source code in Python: it works out what four waffles cost and prints 10.0.:
 

@@ -51,7 +51,7 @@ Jede Computersprache hat Schreib- und Bauregeln (Syntax) und eine Bedeutung (Sem
 
 **Selin:** Nur einer davon gehört so auf unsere Seite.
 
-Hier lernst du zwei Wörter, mit denen man über jede Computersprache spricht: Syntax und Semantik. Du kennst schon den Quelltext, den ein Programm genau liest. Sortiere zuerst die drei Sätze:
+Die Klasse 9b (alle 14 Jahre alt) baut mit ihrer Klassenlehrerin Frau Berg die Webseite für das Schulfest. Hier lernst du zwei Wörter für jede Computersprache: Syntax und Semantik. Du kennst schon den Quelltext, den ein Programm genau liest. Sortiere zuerst die drei Sätze:
 
 - Aufgabe `saetze-sortieren` (unten)
 
@@ -63,13 +63,21 @@ Hier lernst du zwei Wörter, mit denen man über jede Computersprache spricht: S
 
 Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest und sind eindeutig, darum kann ein Programm sie lesen. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist. Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li ein Punkt einer Liste.
 
+Ein Element besteht aus Start-Tag, Inhalt und End-Tag mit Schrägstrich. Hier steckt das Element li ganz in ul: Elemente werden verschachtelt wie Kästen und überkreuzen sich nie.:
+
+```html
+<ul>
+  <li>Saft 1,50 €</li>
+</ul>
+```
+
 ### Bens Entwurf ist laut
 
 Ben will, dass die Preise auffallen. Darum schreibt er jeden Stand als Überschrift h1. Links sein Quelltext, rechts die Seite im Browser.
 
 Interaktiv: Links Bens Quelltext in vier Zeilen: drei Überschriften h1 („Schulfest der 9b“, „Waffel 2,50 €“, „Saft 1,50 €“) und ein Absatz p mit „Unsere Stände“. Rechts die Seite: alle drei Zeilen groß und fett, „Unsere Stände“ klein darunter.
 
-Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für den Browser und für einen Screenreader, der Seiten vorliest, sind die Preise jetzt Überschriften der obersten Stufe, und „Unsere Stände“ ist keine Überschrift mehr. Wie die Preise auffallen, legt später CSS fest.
+Die Syntax stimmt: Jedes Start-Tag hat sein End-Tag. Die Bedeutung nicht. Für den Browser und für einen Screenreader, der Seiten vorliest, sind die Preise jetzt Überschriften der obersten Stufe, und „Unsere Stände“ steht nur in einem Absatz, obwohl es eine Überschrift ist. Wie die Preise auffallen, legt später CSS fest.
 
 ### Übung
 

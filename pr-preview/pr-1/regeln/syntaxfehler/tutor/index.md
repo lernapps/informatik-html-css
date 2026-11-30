@@ -43,15 +43,16 @@ Eine Fehlermeldung nennt Zeile und Grund. Du lernst, sie zu deuten, und reparier
 
 ### Die Werkstatt meckert
 
-**Jona:** Die Werkstatt meldet zu Bens Entwurf das hier.
+**Jona:** Die Werkstatt meldet zum letzten Absatz von Bens Entwurf das hier.
 
-**Ben:** Aber Zeile 5 ist doch ein ganz normaler Listenpunkt!
+**Ben:** Aber Zeile 10 ist doch nur das End-Tag vom Absatz!
 
 Die Meldung der Programmierwerkstatt:
 
 ```plaintext
-HTML, Zeile 5: Ein Listenpunkt <li> steht nur
-direkt in einer Liste <ul> oder <ol>.
+HTML, Zeile 10: </p> kommt zu früh. Erst muss
+<strong> aus Zeile 9 mit </strong> geschlossen
+werden.
 ```
 
 Hier lernst du, Syntaxfehler (Fehler in den Schreib- und Bauregeln) zu finden, Fehlermeldungen zu deuten und die Fehler zu beheben. Rate zuerst, wo der Fehler wirklich steckt:
@@ -72,7 +73,7 @@ Ein Browser zeigt eine Seite auch mit vielen Syntaxfehlern. Er repariert sie nac
 
 Bens Entwurf hat drei Fehler: zwei Syntaxfehler und einen Verstoß gegen die Hausregel. Sieh dir an, was der Browser daraus macht. Die markierte Zeile ist schuld daran, dass fast alles groß und fett ist.
 
-Interaktiv: Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong. Rechts die Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
+Interaktiv: Links Bens Quelltext in zehn Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong (gemeldet in Zeile 10). Rechts die Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
 
 ### Übung
 
@@ -88,7 +89,7 @@ Interaktiv: Links Bens Quelltext in neun Zeilen. Zeile 1 ist markiert: Die Über
 
 In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens Entwurf selbst. Ein Zielbild zeigt, wie die Seite aussehen soll.
 
-- [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A)
+- [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
 - Zum Üben: [Webseite 1: Repariere das Rezept](https://lernapps.net/coding/app/#html-1)
 
 **Ben:** Keine Meldung mehr! Meine Seite läuft.
@@ -97,13 +98,13 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens
 
 ### Aufgabe wo-steckt-der-fehler
 
-- Aufgabe: Die Meldung nennt Zeile 5. In welcher Zeile muss Ben etwas ändern?
+- Aufgabe: Die Meldung nennt Zeile 10. In welcher Zeile muss Ben etwas ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zeile 4 – Am Ende von Zeile 4 steht `&lt;li>` statt `&lt;/li>`. So beginnt dort ein neuer, leerer Listenpunkt. HTML erlaubt das, die Hausregel der Werkstatt nicht.
-  - ✗ Zeile 5 – Zeile 5 ist richtig geschrieben. Hier merkt das Programm nur, dass etwas nicht passt.
-  - ✗ Zeile 6 – Das End-Tag schließt die Liste aus Zeile 3. Das ist richtig.
-- Lösung: Zeile 4
+  - ✗ Zeile 8 – Hier beginnt der Absatz. Das ist richtig.
+  - ✓ Zeile 9 – Hier öffnet Ben `&lt;strong>`, schließt es aber nie. Hinter „Bücherflohmarkt“ fehlt `&lt;/strong>`.
+  - ✗ Zeile 10 – Das End-Tag des Absatzes ist richtig. Hier merkt das Programm nur, dass strong noch offen ist.
+- Lösung: Zeile 9
 - Erklärung: Ein Programm bemerkt einen Fehler oft erst später, wenn etwas nicht mehr passt. Darum steckt er oft in der gemeldeten Zeile oder davor.
 - Link: [../?via=tutor#wo-steckt-der-fehler](../?via=tutor#wo-steckt-der-fehler)
 
@@ -111,7 +112,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens
 
 - Aufgabe: Welche Reparatur passt zu welcher Meldung der Werkstatt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Zeile 1: Das Tag `&lt;hl>` kennt diese Werkstatt nicht. Ein Tippfehler? – &lt;/hl> durch &lt;/h1> ersetzen; Zeile 9: `&lt;/p>` kommt zu früh. Erst muss `&lt;strong>` mit `&lt;/strong>` geschlossen werden. – &lt;/strong> vor &lt;/p> setzen; Zeile 5: Ein Listenpunkt `&lt;li>` steht nur direkt in einer Liste `&lt;ul>` oder `&lt;ol>`. – in Zeile 5 &lt;/li> statt &lt;li>
+- Lösung: Zeile 1: Das Tag `&lt;hl>` kennt diese Werkstatt nicht. Ein Tippfehler? – &lt;/hl> durch &lt;/h1> ersetzen; Zeile 10: `&lt;/p>` kommt zu früh. Erst muss `&lt;strong>` aus Zeile 9 mit `&lt;/strong>` geschlossen werden. – &lt;/strong> vor &lt;/p> setzen; Zeile 5: Ein Listenpunkt `&lt;li>` steht nur direkt in einer Liste `&lt;ul>` oder `&lt;ol>`. – in Zeile 5 &lt;/li> statt &lt;li>
 - Erklärung: Die Meldung sagt, was nicht passt. Die Reparatur ändert genau das, nicht mehr.
 - Tipp der App: Jede Meldung nennt ein Tag und was daran nicht stimmt.
 - Link: [../?via=tutor#meldung-reparatur](../?via=tutor#meldung-reparatur)

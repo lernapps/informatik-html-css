@@ -43,7 +43,7 @@ CSS is a second language: its rules set how the elements of an HTML page look.
 
 ### The prices should stand out
 
-**Ali:** The prices get lost in all the text. Ben made them into headings, and that was no good either.
+**Ali:** I want to make the prices stand out, but not with headings like Ben.
 
 **Selin:** There is a language of its own for the look: CSS. The HTML stays as it is.
 
@@ -64,7 +64,7 @@ A rule: the selector .preis, then two declarations in curly brackets:
 
 - **CSS rule**: A selector that chooses elements, and declarations in curly brackets. Each declaration is a property, a colon and a value, for example color: navy. A semicolon separates the declarations.
 
-A **type selector** like p chooses all elements of that kind. The attribute **class** gives elements a name you choose, the **class**. A **class selector** starts with a dot: .preis chooses all elements with class="preis", whatever they are. span is an element with no meaning of its own, good for marking like this. li strong chooses strong inside an li. If two rules want to change the same thing, the class beats the element, and with the same selector the later rule wins. CSS is a **style sheet language**: it only sets the look.
+A **type selector** like p chooses all elements of that kind. The attribute **class** gives elements a name you choose, the **class**. A **class selector** starts with a dot: .preis chooses all elements with class="preis", whatever they are. span is an element with no meaning of its own, good for marking like this. li strong chooses strong that sits inside an li (a descendant). If two rules want to change the same thing, the class beats the element, and with the same selector the later rule wins. CSS is a **style sheet language**: it only sets the look.
 
 ### The styled school fair page
 

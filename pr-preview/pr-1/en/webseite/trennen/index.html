@@ -51,8 +51,8 @@
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">One style for two pages</a></li><li><a href="#erklaerung">Why separate?</a></li><li><a href="#beispiel">The same page, two styles</a></li><li><a href="#uebung">Practice</a></li><li><a href="#werkstatt">Try it yourself in the workshop</a></li><li><a href="#rueckblick">Looking back</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="einstieg">One style for two pages</h2>
-<div class="explainer-block" data-block="einstieg/1" data-block-id="72cad966" data-block-type="text" data-block-order="1">
-<div class="block-text"><p><strong>Tom:</strong> I&#39;ll just copy our CSS into the book sale page too.</p>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="e496f37d" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Tom:</strong> Done: the CSS is now in the book sale page too.</p>
 <p><strong>Mia:</strong> And what if Frau Berg wants the headings green after all? Then we change everything twice.</p>
 <p><strong>Selin:</strong> No. We put the CSS in a file of its own, stil.css, and both pages use it.</p></div>
 </div>
@@ -99,13 +99,13 @@
 <div class="explainer-block" data-block="erklaerung/1" data-block-id="069cd68b" data-block-type="definition" data-block-order="4">
 <dl class="explainer-definition"><dt><dfn id="begriff-trennung-von-inhalt-und-darstellung"><a href="../../../en/glossar/#trennung-von-inhalt-und-darstellung">separating content from presentation</a></dfn></dt><dd><p>What a page says and means goes in the HTML. How it looks goes in the CSS.</p></dd></dl>
 </div>
-<div class="explainer-block" data-block="erklaerung/2" data-block-id="c200c1a8" data-block-type="code" data-block-order="5">
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="7f49a57d" data-block-type="code" data-block-order="5">
 <figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
   <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Bücherflohmarkt<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
   <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">&quot;stylesheet&quot;</span>
     <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;stil.css&quot;</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
-</code></pre><figcaption>The element link in the head connects the page to stil.css. You cannot click on it.</figcaption></figure>
+</code></pre><figcaption>The element link in the head connects the page to stil.css; rel=&quot;stylesheet&quot; says that the file holds the look. You cannot click on it.</figcaption></figure>
 </div>
 <div class="explainer-block" data-block="erklaerung/3" data-block-id="be6fc123" data-block-type="text" data-block-order="6">
 <div class="block-text"><p>That brings three things. First: one style file applies to many pages. Second: the same page can look different on a phone, when printed or in another style, without the HTML changing. Third: the HTML stays built by meaning, and a screen reader reads out the meaning, not the look. That is why Ben&#39;s heading for the prices was wrong, even though it looked big.</p></div>
@@ -252,10 +252,10 @@
 </section>
 <section class="explainer-section">
 <h2 id="werkstatt">Try it yourself in the workshop</h2>
-<div class="explainer-block" data-block="werkstatt/1" data-block-id="73be50c3" data-block-type="text" data-block-order="13">
+<div class="explainer-block" data-block="werkstatt/1" data-block-id="a9623921" data-block-type="text" data-block-order="13">
 <div class="block-text"><p>In the programming workshop (a web page of lernapps.net) your CSS is also tried on school fair pages that you do not see. It must fit everywhere.</p>
 <ul>
-<li><a href="https://lernapps.net/coding/en/app/?c=7VhNb9tGEP0r0z0lACVFbtIPQhVgNy7QJmgKuK3RxD4sySF3oeGusDu0ohgCjP4Op73k2HNPufmf-JcUQ-ozVtoAvQW5ivsx8-a9Nzu6VKUPtWaVDhNlC5WqmJuGSozcQ-t6kS2pRLFlQpVeqgJVqo6tgxO2BOXN2wCaCOFkvesELaNTiUKnUvXMIUSeE0Lp26UQc-M9QaltgKmuMKpFoljHyfr4x_bueRA9EbrusorQ5gZ0EyMadH1ZHdBmgNbBtycnm7hS-AELhJvrDEPMTbAlgxmCjQxF4yZIGekG7jl9Mb_fh0MijFBbhgIDPCEdI8Lt1R_GuhnaeHt13e4skRkaV0CFlIGxjjEQVgz3Su-4N0NbGU4g0_mkCr5xRS_35MP6Au0KDAgZoc04gZlFwCgn9-HxKoOZDQXops2yXO5wsMSiwLgBKAoO0-Azi4ETKCxC0YCzuWGIFk3kFI4j1E2MUPjAUKHTTfQwlfRcf1Wpw321gWh8QwWQ9xNggxB1jX04DZYRvMMO7WVlfSlL6hTwAsMcDOrCuqrDGwodJpBRg2u0j2UVG1kys2za43PBHG6vrteQv5bNmaeiW6RhjkR-toXuf8O-dRNSFELqeQQdwTLY2IfffBPaTGwETdEDB4sFeAeeDa6g6NLbwYiNZpj7BgoPzjNExFQOrRuhiWXZEBDY-76wfOYDFUJznk-F6IZrEdcFhmi9ayWYe1faSta0H1M1MsPxutYtL7_ORgMzHJ-50XR8ouvIukpg-BAyG2H4Ffxiwmgwlc_mYPxT8FXQdT0amAP5qaHxmQMYkR0PH8rSFI7Dzd9l6RpXjQZkN58fdZ-_a27-zDQRN8FZDMs1o0F70mjaVeybM7Us2JkaHwXrKoYnhNZVSIUI6rMuJJWoPEaVKpWoDHXIOq9I218ThWGmAyOr9MWlikg4YR8Ep6FKVOtE6aVqi6pSJSwSUGukonHV2j32Cl7c467iIaJ1Saew1l06fa0lcfwuj5dqyPAOnRNhi4ig5UpfLRbJTgrT_hKgrUy2aKtSJRwXWN6hr0pVx_h9uX6AYbWZ7zpWlzVWmmCGlBuMcExYo-M-nN68MdSeuApY7GUXkQ_Q7AaoVrraFUvdJjAzmsUgAFd3niBhzt2Bq1vvItgQkH0vek66GO3Hj4N2caoDOt4H4qmOS7sU79wLotFiLHf9egXLqfhA4TG2LmD0Bb4fmV3vuZOmOdjD9Yx0PtkXu7TKXa4fLOMUn5rp8KoPPzZBuNt2lI0E1rH_bHBD8YNlfO2FfXjmaC57M8x9jVsmLnGfL6Rxe0-Zf6nSF8tgk53C7KnHuaSnA6vUNUSJIltbjiq9lNOkn7Xq3-uDRzdvc4OhJG9qHSa88cHDDIZfiGGBda0WWsvMbEZWLHzSX1rilv89Cba2cdvz9niZmEmEI-nDQ7j9_a9d-_sXyyL7SfD_U_DTj1_sZFPHppcbS8W94f2PMeHzNue9cv4VA_nYPjw6HZuDPRJ8btE0roKmhuGX6ecPugdO95yZjmUUeeojTHxkZBgmjx6ITvvr98Z73xQHnwT6SaB7-XqeqNxgPpFOpOLcsX7Z8xOVqMLXPZmaWJqYzH1dr2rjXj_woLSuQAbXBDjM4s0bfoV9OGxKKGR-3Z3kJNJ2ypO576mNjG7auAmDF_qgde-09w0m62x3L44w1UFXQU9NBO9oLk28TX97lNFAMshaxhpkeNs8AHTcwqqbW84TdWFxJqXDl6uWLvVqAq3LNrCu-yPBTnoi8V4e42CGWZQ8BxzQOXSDVcx7V6Pbs2GRKNIZbi563oSbt_kEXjWhA1HI8b0zmjo9PdYhMhKJZSxPub26Xl18pPMJsG9zFCiEDicokLGkn3vH6BjK4GuYBozoWLP17vbqtVosFv8A" rel="noopener">Open the task “One style for all school fair pages”</a></li>
+<li><a href="https://lernapps.net/coding/en/app/?c=7VhNbxs3EP0rU54SYCVFbtKPhSrAaVygTdAUUFujiX3g7s4uCXFJgZy1ohgCjP4Op73k2HNPvumf-JcUw9VnvGkD9BbkquXHzJv33nB0KUrna0kiHSZCFyIVIVeNKTFQD7XtBdJGJII0GRTppShQpOJEW5iQNlCubjxIYxAm210T1IRWJAKtSMVzixBoYRBKF5dCyJVzBkqpPcxkhUEsE0EyTLfHP9F3z4PgjEHbXlYZ1LkC2YSACm2fV3vUGaC28O1ksosrhR-wQFhdZ-hDrrwuCdQQdCCo_OrGwr3KI9r7fTg2BgPUmqBAD0-NDAHh9uoPpe0cdbi9uo67SiSCxhZQoclAaUvoDVYE90pnqTdHXSlKIJP5tPKusUUvd8b57QXSFugRMoM6owTmGgEDn9yHJ5vo59oXIJuYYbneYWGNQ4FhB05gDGbeZRo9JVBohKIBq3NFEDSqQCmcBKibEKBwnqBCK5vgYMbp2f6mSsdddYGgXGMKMM5NgRRCkDX24dRrQnAWW6TXVXUlL6lTwAv0C1AoC22rFmuIGPfhhD-R4t_nmlQ8M2eg4fbqeovzG96ROVO0iyQs0Bg334P0v7HeuwlNYAbKRQAZQBPo0IffXONj-DqANMEBeY0FOAuOFG7yb3M6AIaUJFi4BgoH1hEExJQPrRvmhibe4BHIuT7Teu68KZjXtJgxsxXVrKYL9EE7GzWXO1vqitfEj6kYqeF4W-BIxq-z0UANx2d2NBtPZB1IVgkMH0KmAwy_gl-UHw1m_FkdjX_yrvKyrkcDdcQ_NWZ8ZgFGRo-HD3lpCid-9XdZ2sZWo4HRu8-P2s_fNas_M2kMNd5q9Os1o0E8aTRrK_bNmVgX7EyMH3ttK4KnBrWt0BSsos_akEQi8hBEKkQiMpQ-a80hjb8mAv1cekIS6ctLEdDglJxnnIYiEdF60ksRiypSEVnEqNZoisZWW7_olDj7xaHGIaC2Saup6CWtorYiOHmXuWv-Z9gSOGF-MNcjO_piuUwOgp7115Dsxb5HVJEKZjUD8Q5hRSpajncl9wG-FFM9NKY2VaykgTmaXGGAE4M1WurD6eqtMvHETcDsIocwfIBKd-hEsUpbrJWawFxJYh8A3Nw5QYM5tQdubr2LYGPA6PeiZ7lRmW78yEsbZtKjpS4QT2VYuyJbZCeISrKV3LXlDSynrPzCYYi6V_IC34_ModvcSVMddbA7MzKfdsXO3fCQ3EfrONmZ5tK_7sOPjWfCxsYROb8N-2eFO0ofrUOLd_XhuTUL3pZh7mrc2LRYLs-X3JKdM5l7JdKX6xiTg3p0lOGcs5KeRGobYxJhdK0piPSST-NuFWXeaXiPVze5Ql8ap2rpp7QzvOMMhl-wM4G2UQLRGzOdGc1ePe2vvW_P6J56Xeuwb24dpsWmEeAxd9kh3P7-16HP_Ys3Gf1J5_9T57OPX-NGp5ZUL1faFPeG9z_GhM9jzp1y_hW9cSG-MFodq6MOCb7QqBpbQVPD8Mv08wftS6Z9t8zGPGQ8cwGmLhASDJNHD1in_e3D4r2Ph6NPAv0k0E6-niciV5hPuROJsLAkX_XcVCSicHWPZyLiJsZTXdurYtzbdx2U2hZIYBsPx1lYvaXX2IfjpoSCJ9PDOY0jjTMcT3XPdCC0s8ZOCRzTB7V9p6vvMNlme3hxgJn0svJypgI4axbcwGP6-zOLBMNjqiasgUezXfOXYQ-rdkA5T8SFxjmXDl9tWjrXq_FmW7aBtu1fBHraY4n38hAGc8wC5zkgj9aiHWxi7lyNtmPDMhFGZri76EXjVzf5FF43vgWRyfG9VdK0enoifSA0hi1jfcrt1fXm4scynwK5mCNDwXSYIENGnH7uLKElKL2rYeYxoCVJ2tnbqzdiuVz-Aw" rel="noopener">Open the task “One style for all school fair pages”</a></li>
 <li>For practice: <a href="https://lernapps.net/coding/en/app/#html-8" rel="noopener">Web page 8: One style for many pages</a></li>
 </ul></div>
 </div>
@@ -309,7 +309,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"416a1f3","page":{"title":"Separating content from presentation","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"6259e41","page":{"title":"Separating content from presentation","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

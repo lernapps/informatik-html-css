@@ -51,7 +51,7 @@ Every computer language has rules for writing and building (syntax) and a meanin
 
 **Selin:** Only one of these belongs on our page like that.
 
-Here you learn two words for talking about any computer language: syntax and semantics. You already know source code, which a program reads exactly. Sort the three sentences first:
+Class 9b (all 14 years old) builds the web page for the school fair with their class teacher Frau Berg. Here you learn two words for any computer language: syntax and semantics. You already know source code, which a program reads exactly. Sort the three sentences first:
 
 - Exercise `saetze-sortieren` (below)
 
@@ -63,13 +63,21 @@ Here you learn two words for talking about any computer language: syntax and sem
 
 This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not. A computer language is a **formal language**: its rules are fixed and clear, so a program can read it. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
 
+An element is made of an opening tag, content and a closing tag with a slash. Here the element li sits completely inside ul: elements are nested like boxes and never cross.:
+
+```html
+<ul>
+  <li>Saft 1,50 €</li>
+</ul>
+```
+
 ### Ben's draft is loud
 
 Ben wants the prices to stand out. So he writes each stand as a heading h1. On the left his source code, on the right the page in the browser.
 
 Interactive: On the left Ben's source code in four lines: three headings h1 (“Schulfest der 9b”, “Waffel 2,50 €”, “Saft 1,50 €”) and a paragraph p with “Unsere Stände”. On the right the page: all three lines big and bold, “Unsere Stände” small below.
 
-The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is no longer a heading. How the prices stand out is set later with CSS.
+The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is only in a paragraph, although it is a heading. How the prices stand out is set later with CSS.
 
 ### Practice
 

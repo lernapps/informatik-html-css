@@ -43,7 +43,7 @@ Mit Attributen gibst du einem HTML-Element mehr Angaben: wohin ein Link führt u
 
 ### Ein Link zum Flohmarkt
 
-**Mia:** Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?
+**Mia:** Auf die Schulfest-Seite kommt noch: „Um 16 Uhr beginnt der Bücherflohmarkt.“ Kann man auf das Wort klicken und landet auf der Seite vom Flohmarkt?
 
 **Lea:** Und unter „Unsere Stände“ soll unser Waffel-Bild.
 
@@ -132,11 +132,11 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 - Aufgabe: Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zeile 1 – Das Start-Tag der Liste ist richtig.
-  - ✗ Zeile 2 – Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag.
-  - ✗ Zeile 4 – Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.
-  - ✓ Zeile 5 – Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
-- Lösung: Zeile 5
+  - ✗ Zeile 1 – Das Start-Tag von img darf in Zeile 2 weitergehen.
+  - ✗ Zeile 2 – alt hat seinen Wert in Anführungszeichen, und img braucht kein End-Tag.
+  - ✓ Zeile 3 – Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
+  - ✗ Zeile 4 – Linktext und End-Tags stimmen.
+- Lösung: Zeile 3
 - Erklärung: Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.
 - Link: [../?via=tutor#fehler-im-attribut](../?via=tutor#fehler-im-attribut)
 

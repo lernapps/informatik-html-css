@@ -48,7 +48,7 @@
 <h2>Kontext: die Seite „Gestalten mit CSS“</h2>
 <p>CSS ist eine zweite Sprache: Ihre Regeln legen fest, wie die Elemente einer HTML-Seite aussehen.</p>
 <h3>Die Preise sollen auffallen</h3>
-<p><strong>Ali:</strong> Die Preise gehen in dem ganzen Text unter. Ben hatte sie zu Überschriften gemacht, das war auch nichts.</p>
+<p><strong>Ali:</strong> Ich will die Preise hervorheben, aber nicht wie Ben mit Überschriften.</p>
 <p><strong>Selin:</strong> Für das Aussehen gibt es eine eigene Sprache: CSS. Das HTML bleibt, wie es ist.</p>
 <p>Hier lernst du, das Aussehen einer Seite mit CSS festzulegen. Du kennst schon Elemente und Attribute. Rate zuerst, was diese eine CSS-Regel ändert:</p>
 <ul>
@@ -64,7 +64,7 @@
 <ul>
 <li><strong>CSS-Regel</strong>: Ein Selektor, der Elemente auswählt, und in geschweiften Klammern Deklarationen. Jede Deklaration ist eine CSS-Eigenschaft, ein Doppelpunkt und ein Wert, zum Beispiel color: navy. Ein Semikolon trennt die Deklarationen.</li>
 </ul>
-<p>Ein <strong>Elementselektor</strong> wie p wählt alle Elemente dieser Art. Das Attribut <strong>class</strong> gibt Elementen einen selbst gewählten Namen, die <strong>Klasse</strong>. Ein <strong>Klassenselektor</strong> beginnt mit einem Punkt: .preis wählt alle Elemente mit class=&quot;preis&quot;, egal welche es sind. span ist ein Element ohne eigene Bedeutung, gut für so eine Markierung. li strong wählt strong in einem li. Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor dem Element, bei gleichem Selektor die spätere Regel. CSS ist eine <strong>Stylesheet-Sprache</strong>: Sie legt nur das Aussehen fest.</p>
+<p>Ein <strong>Elementselektor</strong> wie p wählt alle Elemente dieser Art. Das Attribut <strong>class</strong> gibt Elementen einen selbst gewählten Namen, die <strong>Klasse</strong>. Ein <strong>Klassenselektor</strong> beginnt mit einem Punkt: .preis wählt alle Elemente mit class=&quot;preis&quot;, egal welche es sind. span ist ein Element ohne eigene Bedeutung, gut für so eine Markierung. li strong wählt strong, das in einem li steckt (ein Nachfahre). Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor dem Element, bei gleichem Selektor die spätere Regel. CSS ist eine <strong>Stylesheet-Sprache</strong>: Sie legt nur das Aussehen fest.</p>
 <h3>Die gestaltete Schulfest-Seite</h3>
 <p>Selin gestaltet die Seite. In Zeile 3 ihres CSS fehlt ein Semikolon. Dann liest der Browser color: navy text-align: center als eine einzige Deklaration mit einem ungültigen Wert und überspringt sie ganz, ohne Meldung. Darum ist die Überschrift weder blau noch zentriert.</p>
 <p>Interaktiv: Links das HTML (Überschrift und eine Liste mit zwei Preisen, jeder in einem span mit class „preis“) und das CSS: eine Regel für h1 mit font-size 28px, color navy ohne Semikolon in Zeile 3 (markiert) und text-align center, dann eine Regel für .preis mit fett und gelbem Hintergrund. Rechts die Seite: die Überschrift 28px groß, aber schwarz und links, die Preise fett auf Gelb.</p>

@@ -43,15 +43,16 @@ An error message names a line and a reason. You learn to read it and repair Ben'
 
 ### The workshop complains
 
-**Jona:** The workshop reports this about Ben's draft.
+**Jona:** The workshop reports this about the last paragraph of Ben's draft.
 
-**Ben:** But line 5 is a perfectly normal list item!
+**Ben:** But line 10 is just the closing tag of the paragraph!
 
-The message of the programming workshop (in English: a list item li only stands directly inside a list ul or ol):
+The message of the programming workshop (in English: line 10: the closing tag of p comes too early; first strong from line 9 must be closed.):
 
 ```plaintext
-HTML, Zeile 5: Ein Listenpunkt <li> steht nur
-direkt in einer Liste <ul> oder <ol>.
+HTML, Zeile 10: </p> kommt zu früh. Erst muss
+<strong> aus Zeile 9 mit </strong> geschlossen
+werden.
 ```
 
 Here you learn to find syntax errors (mistakes in the rules for writing and building), to read error messages and to fix the mistakes. Guess first where the mistake really is:
@@ -72,7 +73,7 @@ A browser shows a page even with many syntax errors. It repairs them by fixed ru
 
 Ben's draft has three mistakes: two syntax errors and one break of the workshop rule. Look at what the browser makes of it. The marked line is to blame for almost everything being big and bold.
 
-Interactive: On the left Ben's source code in nine lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1. In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing. On the right the page: because h1 is never closed, almost everything is big and bold, including the list and the paragraphs.
+Interactive: On the left Ben's source code in ten lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1. In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing (reported in line 10). On the right the page: because h1 is never closed, almost everything is big and bold, including the list and the paragraphs.
 
 ### Practice
 
@@ -88,7 +89,7 @@ Interactive: On the left Ben's source code in nine lines. Line 1 is marked: the 
 
 In the programming workshop (a web page of lernapps.net) you repair Ben's draft yourself. A target picture shows what the page should look like.
 
-- [Open the task “Repair Ben's draft”](https://lernapps.net/coding/en/app/?c=tVbNjts2EH6VAS_9gWzHaVq0grFA0iRN0SQN4k0DJN0DJY1EQhRpcEbr_YEBo8-x215y7CPk5jfxkxSkbK_s3TboIRdDMIfD-Wa-mfkuRel8I1mk40ToQqSCctWaEokHHmfSa_RoRSJYs0GRXooCRSoeoSV4Ynne-hL27NCKVLzGmdQeHqH9gqDwsmSxSARLqvseQEmGQiNMd09OUTOCtBWW4ccO4WcLhNpiA8-OXzwHYsxrtFChlS0UHjU8RWXQp3AxRw3Tc8vyrIx_QWsLQG3hN_TEbvUXVFihjU8-ky15rNBAgR7eoq-JJfMQHvvVx7yG9fLPV371sUS7Xl6l8FgjvEBTtLYCi9Zy8IvwDrXB-EyBFn7yrS2G8HqbjmhjN_GBlbmCAhuQtgi5SiDTBEX0s4HdEmlUDHONUEiCdxpNpk0x3Oa1SxoBsfSMBbBCoFw5Z6AMCZ_JCofwTFOXrGCKZzJncw6sPCI0mljWSCnw3AHFZAF67zyFuMBZhMyjrMGV0fvc-ZqUm4FvDQ7hlUciWC-vflSY1-vldRqtGiSSFYKVDRJIMAFU8BcOPUpytsuL9vGJTRggS0YfjRyrWDDWBs5d20EB41xNYHSN0Yilr5BhpnNuPQ4Dp-bOmyKQis9ngVaKGyMScYqetLOR1bmzpa6CTTxMxUSNj3aUi_X_IZuMlDn63U5mR1PZEMsqgfGDWKHx9_BG-cloFo7bYAQwMfrorSxLNHA_-fYerP_4ezIyenc2lSXDeHvSO_ilzRVauJ_c61-ajNrN428aGH8X3oMMKx14FsKbEHtnq6NHq4-5Ql8apxrpax52UYlE5EQiFSIRGUqfBTbZm2RcaDSfhj_-XPBHnw3_ZLQ5uJWIRSLQz0OTsEjfXwpCgzU7H5IyDtMMz1ik4jANIhFN1-W7ORU6f3WVoadceV0ykDOm6_6QSGg0x64-xjMOU-PQ5Xp5FQfYroePFYJCWWhbASnXmgKy0Cydu7lm1XG983d129_1UCwWyR6m1oDRIhHSXkhlRPrNDuHX_wLpuSbGDkscoq9aWzOCkhnaFLriJhALGcZbV7c9DEYTbwEoeYqbCaMZGzrwIHse7gw9tawGudKm-PLBVz0c9z4ZfG8P9CEkcYbq5vYIvTP0_SEZISQgCbS9e-4cYJhBx8MbYh0y9Y4qvGx9HPJvnY_EObwSiRMgartrgLD-1H-h-9VGFHFuF4E-t71e91jXc_2_8PZKdP-TVOuWW-ZlmysGrTx2q_phRqsPfIEwmXVtFFpor05xB1jEgkAzxZU1k15WXs4UxWtdu8R7i8XJIogM50zmzkT6vuv0EGsbpmBskE2dTsKX9CxS2xoTzhrNJNLL4AApfL4_SUQellz4Ft2mHLhaJKJwzWAmiTi4UdpG6w3e5xop6outWIj8TOGFtLlqpOn0S9fLG13QExKFPHV-eCOiZLG3XXPpsWyNOU-BXIOsw7INBnGBg6a4W-PuzbB03YbcBDYNcAfHsort_MQW8Tv2StAuhCZ8vZRN0FxPtO2Z8EbHTHPlVx8qYq9zlUKc3XvlcjO0YaqxrHbLPzeOtv9tpgQCyabTCkN4eGAR1AMZSTcPLE4ScapxLtKOaInIZB51ZOvNjmgjbTshq-tB2HODnGgUBZ4dUU8TjrYB33kB7d13FokwMsOb5961nUy8aP2G32H097VnqW0RxeNOu8m8BnYxAZHY6-XVU227PdAXYuvltVgsFv8A)
+- [Open the task “Repair Ben's draft”](https://lernapps.net/coding/en/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
 - For practice: [Web page 1: Repair the recipe](https://lernapps.net/coding/en/app/#html-1)
 
 **Ben:** No more messages! My page works.
@@ -97,13 +98,13 @@ In the programming workshop (a web page of lernapps.net) you repair Ben's draft 
 
 ### Exercise wo-steckt-der-fehler
 
-- Task: The message names line 5. In which line must Ben change something?
+- Task: The message names line 10. In which line must Ben change something?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Line 4 – At the end of line 4 there is `&lt;li>` instead of `&lt;/li>`. So a new, empty list item starts there. HTML allows that, the workshop rule does not.
-  - ✗ Line 5 – Line 5 is written correctly. This is just where the program notices that something does not fit.
-  - ✗ Line 6 – The closing tag closes the list from line 3. That is right.
-- Solution: Line 4
+  - ✗ Line 8 – This is where the paragraph starts. That is right.
+  - ✓ Line 9 – Here Ben opens `&lt;strong>` but never closes it. `&lt;/strong>` is missing after “Bücherflohmarkt”.
+  - ✗ Line 10 – The closing tag of the paragraph is right. This is just where the program notices that strong is still open.
+- Solution: Line 9
 - Explanation: A program often notices a mistake only later, when something no longer fits. So it is often in the line named or before it.
 - Link: [../?via=tutor#wo-steckt-der-fehler](../?via=tutor#wo-steckt-der-fehler)
 
@@ -111,7 +112,7 @@ In the programming workshop (a web page of lernapps.net) you repair Ben's draft 
 
 - Task: Which repair fits which message from the workshop?
 - Answer format: match each item on the left with one on the right
-- Solution: Line 1: this workshop does not know the tag `&lt;hl>`. A typo? – replace &lt;/hl> with &lt;/h1>; Line 9: `&lt;/p>` comes too early. First `&lt;strong>` must be closed with `&lt;/strong>`. – put &lt;/strong> before &lt;/p>; Line 5: a list item `&lt;li>` only stands directly inside a list `&lt;ul>` or `&lt;ol>`. – &lt;/li> instead of &lt;li> in line 5
+- Solution: Line 1: this workshop does not know the tag `&lt;hl>`. A typo? – replace &lt;/hl> with &lt;/h1>; Line 10: `&lt;/p>` comes too early. First `&lt;strong>` from line 9 must be closed with `&lt;/strong>`. – put &lt;/strong> before &lt;/p>; Line 5: a list item `&lt;li>` only stands directly inside a list `&lt;ul>` or `&lt;ol>`. – &lt;/li> instead of &lt;li> in line 5
 - Explanation: The message says what does not fit. The repair changes exactly that, nothing more.
 - The app's hint: Each message names a tag and what is wrong with it.
 - Link: [../?via=tutor#meldung-reparatur](../?via=tutor#meldung-reparatur)

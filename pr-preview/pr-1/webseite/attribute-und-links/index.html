@@ -51,8 +51,8 @@
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Ein Link zum Flohmarkt</a></li><li><a href="#erklaerung">So ist ein Attribut gebaut</a></li><li><a href="#beispiel">Die Schulfest-Seite mit Link und Bild</a></li><li><a href="#uebung">Übung</a></li><li><a href="#werkstatt">Selbst bauen in der Werkstatt</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="einstieg">Ein Link zum Flohmarkt</h2>
-<div class="explainer-block" data-block="einstieg/1" data-block-id="2d705127" data-block-type="text" data-block-order="1">
-<div class="block-text"><p><strong>Mia:</strong> Auf unserer Schulfest-Seite steht „Bücherflohmarkt“. Kann man darauf klicken und landet auf der Seite vom Flohmarkt?</p>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="9d6428b9" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Mia:</strong> Auf die Schulfest-Seite kommt noch: „Um 16 Uhr beginnt der Bücherflohmarkt.“ Kann man auf das Wort klicken und landet auf der Seite vom Flohmarkt?</p>
 <p><strong>Lea:</strong> Und unter „Unsere Stände“ soll unser Waffel-Bild.</p>
 <p><strong>Selin:</strong> Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.</p></div>
 </div>
@@ -165,32 +165,30 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"attribut-bedeutung","text":"Welche Angabe macht welches Attribut?","explanation":"href, src und alt sind Attribute und stehen darum im Start-Tag. Der Linktext ist Inhalt, kein Attribut.","links":[],"hint":"Der Linktext ist kein Attribut. Er steht zwischen Start-Tag und End-Tag.","type":"matching","pairs":[{"left":"href","right":"wohin ein Link führt"},{"left":"src","right":"welche Bilddatei erscheint"},{"left":"alt","right":"was das Bild zeigt, als Text"}],"distractors":["worauf man beim Link klickt"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="683d60f0" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-block" data-block="uebung/2" data-block-id="f88e4bbc" data-block-type="single-choice" data-block-order="14">
 <div class="explainer-exercise explainer-question" id="fehler-im-attribut">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-fehler-im-attribut" data-id="fehler-im-attribut" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?</legend>
-<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">1  &lt;ul&gt;
-2  &lt;li&gt;&lt;img src="kuchen.svg"
-3    alt="Kuchen"&gt;&lt;/li&gt;
-4  &lt;/ul&gt;
-5  &lt;a href="flohmarkt.html&gt;
-6    Flohmarkt&lt;/a&gt;
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">1  &lt;p&gt;&lt;img src="kuchen.svg"
+2    alt="Kuchen"&gt;&lt;/p&gt;
+3  &lt;p&gt;&lt;a href="flohmarkt.html&gt;
+4    Flohmarkt&lt;/a&gt;&lt;/p&gt;
 </code></pre><figcaption>Bens Quelltext mit Zeilennummern</figcaption></figure></div>
 <label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="0"> <span>Zeile 1</span></label>
 <label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="1"> <span>Zeile 2</span></label>
-<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Zeile 4</span></label>
-<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="3"> <span>Zeile 5</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Zeile 3</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="3"> <span>Zeile 4</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong></p><p>Das Start-Tag der Liste ist richtig.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Zeile 4</strong></p><p>Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.</p></li>
-<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Zeile 5</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong></p><p>Das Start-Tag von img darf in Zeile 2 weitergehen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>alt hat seinen Wert in Anführungszeichen, und img braucht kein End-Tag.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Zeile 3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Zeile 4</strong></p><p>Linktext und End-Tags stimmen.</p></li>
 </ul>
 <p class="question-explanation">Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.</p>
 </div>
@@ -199,14 +197,14 @@
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong></p><p>Das Start-Tag der Liste ist richtig.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Zeile 4</strong></p><p>Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.</p></li>
-<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Zeile 5</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Zeile 1</strong></p><p>Das Start-Tag von img darf in Zeile 2 weitergehen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Zeile 2</strong></p><p>alt hat seinen Wert in Anführungszeichen, und img braucht kein End-Tag.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Zeile 3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Hinter flohmarkt.html fehlt das schließende Anführungszeichen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Zeile 4</strong></p><p>Linktext und End-Tags stimmen.</p></li>
 </ul>
 <p class="question-explanation">Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"fehler-im-attribut","text":"Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?","explanation":"Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003cul>\n2  \u003cli>\u003cimg src=\"kuchen.svg\"\n3    alt=\"Kuchen\">\u003c/li>\n4  \u003c/ul>\n5  \u003ca href=\"flohmarkt.html>\n6    Flohmarkt\u003c/a>\n","caption":"Bens Quelltext mit Zeilennummern"}],"type":"single-choice","options":[{"text":"Zeile 1","correct":false,"info":"Das Start-Tag der Liste ist richtig."},{"text":"Zeile 2","correct":false,"info":"Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag."},{"text":"Zeile 4","correct":false,"info":"Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig."},{"text":"Zeile 5","correct":true,"info":"Hinter flohmarkt.html fehlt das schließende Anführungszeichen."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"fehler-im-attribut","text":"Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?","explanation":"Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003cp>\u003cimg src=\"kuchen.svg\"\n2    alt=\"Kuchen\">\u003c/p>\n3  \u003cp>\u003ca href=\"flohmarkt.html>\n4    Flohmarkt\u003c/a>\u003c/p>\n","caption":"Bens Quelltext mit Zeilennummern"}],"type":"single-choice","options":[{"text":"Zeile 1","correct":false,"info":"Das Start-Tag von img darf in Zeile 2 weitergehen."},{"text":"Zeile 2","correct":false,"info":"alt hat seinen Wert in Anführungszeichen, und img braucht kein End-Tag."},{"text":"Zeile 3","correct":true,"info":"Hinter flohmarkt.html fehlt das schließende Anführungszeichen."},{"text":"Zeile 4","correct":false,"info":"Linktext und End-Tags stimmen."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/3" data-block-id="35cfb2c3" data-block-type="single-choice" data-block-order="15">
@@ -380,7 +378,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Sprachen für den Computer: HTML und CSS","root":"../../","repository":"lernapps/informatik-html-css","revision":"416a1f3","page":{"title":"Attribute und Links","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Sprachen für den Computer: HTML und CSS","root":"../../","repository":"lernapps/informatik-html-css","revision":"6259e41","page":{"title":"Attribute und Links","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

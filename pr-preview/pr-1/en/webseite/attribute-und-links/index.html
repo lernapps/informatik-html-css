@@ -51,8 +51,8 @@
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">A link to the book sale</a></li><li><a href="#erklaerung">How an attribute is built</a></li><li><a href="#beispiel">The school fair page with a link and a picture</a></li><li><a href="#uebung">Practice</a></li><li><a href="#werkstatt">Build it yourself in the workshop</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="einstieg">A link to the book sale</h2>
-<div class="explainer-block" data-block="einstieg/1" data-block-id="2d705127" data-block-type="text" data-block-order="1">
-<div class="block-text"><p><strong>Mia:</strong> Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?</p>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="9d6428b9" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Mia:</strong> The school fair page still needs: “Um 16 Uhr beginnt der Bücherflohmarkt.” (The book sale starts at 4 pm.) Can you click on the word and get to the page of the book sale?</p>
 <p><strong>Lea:</strong> And our waffle picture should go below “Unsere Stände”.</p>
 <p><strong>Selin:</strong> The basic structure is done. Now we need attributes.</p></div>
 </div>
@@ -165,32 +165,30 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"attribut-bedeutung","text":"Which detail does each attribute give?","explanation":"href, src and alt are attributes, so they go in the opening tag. The link text is content, not an attribute.","links":[],"hint":"The link text is not an attribute. It stands between the opening tag and the closing tag.","type":"matching","pairs":[{"left":"href","right":"where a link leads"},{"left":"src","right":"which picture file appears"},{"left":"alt","right":"what the picture shows, as text"}],"distractors":["what you click on a link"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="683d60f0" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-block" data-block="uebung/2" data-block-id="f88e4bbc" data-block-type="single-choice" data-block-order="14">
 <div class="explainer-exercise explainer-question" id="fehler-im-attribut">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-fehler-im-attribut" data-id="fehler-im-attribut" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">The workshop reports a syntax error in Ben's source code, a mistake in the rules for writing. Which line is it in?</legend>
-<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">1  &lt;ul&gt;
-2  &lt;li&gt;&lt;img src="kuchen.svg"
-3    alt="Kuchen"&gt;&lt;/li&gt;
-4  &lt;/ul&gt;
-5  &lt;a href="flohmarkt.html&gt;
-6    Flohmarkt&lt;/a&gt;
+<div class="question-material"><figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">1  &lt;p&gt;&lt;img src="kuchen.svg"
+2    alt="Kuchen"&gt;&lt;/p&gt;
+3  &lt;p&gt;&lt;a href="flohmarkt.html&gt;
+4    Flohmarkt&lt;/a&gt;&lt;/p&gt;
 </code></pre><figcaption>Ben's source code with line numbers</figcaption></figure></div>
 <label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="0"> <span>Line 1</span></label>
 <label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="1"> <span>Line 2</span></label>
-<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Line 4</span></label>
-<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="3"> <span>Line 5</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="2"> <span>Line 3</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-attribut" value="3"> <span>Line 4</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 1</strong></p><p>The opening tag of the list is right.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>The opening tag of img may continue in line 3. img needs no closing tag.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Line 4</strong></p><p>The closing tag closes the list from line 1. That is right.</p></li>
-<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Line 5</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 1</strong></p><p>The opening tag of img may continue in line 2.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>alt has its value in quotation marks, and img needs no closing tag.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Line 3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Line 4</strong></p><p>The link text and the closing tags are right.</p></li>
 </ul>
 <p class="question-explanation">A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.</p>
 </div>
@@ -199,14 +197,14 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 1</strong></p><p>The opening tag of the list is right.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>The opening tag of img may continue in line 3. img needs no closing tag.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Line 4</strong></p><p>The closing tag closes the list from line 1. That is right.</p></li>
-<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Line 5</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Line 1</strong></p><p>The opening tag of img may continue in line 2.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Line 2</strong></p><p>alt has its value in quotation marks, and img needs no closing tag.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Line 3</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The closing quotation mark is missing after flohmarkt.html.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Line 4</strong></p><p>The link text and the closing tags are right.</p></li>
 </ul>
 <p class="question-explanation">A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"fehler-im-attribut","text":"The workshop reports a syntax error in Ben's source code, a mistake in the rules for writing. Which line is it in?","explanation":"A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003cul>\n2  \u003cli>\u003cimg src=\"kuchen.svg\"\n3    alt=\"Kuchen\">\u003c/li>\n4  \u003c/ul>\n5  \u003ca href=\"flohmarkt.html>\n6    Flohmarkt\u003c/a>\n","caption":"Ben's source code with line numbers"}],"type":"single-choice","options":[{"text":"Line 1","correct":false,"info":"The opening tag of the list is right."},{"text":"Line 2","correct":false,"info":"The opening tag of img may continue in line 3. img needs no closing tag."},{"text":"Line 4","correct":false,"info":"The closing tag closes the list from line 1. That is right."},{"text":"Line 5","correct":true,"info":"The closing quotation mark is missing after flohmarkt.html."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"fehler-im-attribut","text":"The workshop reports a syntax error in Ben's source code, a mistake in the rules for writing. Which line is it in?","explanation":"A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.","links":[],"material":[{"type":"code","language":"plaintext","code":"1  \u003cp>\u003cimg src=\"kuchen.svg\"\n2    alt=\"Kuchen\">\u003c/p>\n3  \u003cp>\u003ca href=\"flohmarkt.html>\n4    Flohmarkt\u003c/a>\u003c/p>\n","caption":"Ben's source code with line numbers"}],"type":"single-choice","options":[{"text":"Line 1","correct":false,"info":"The opening tag of img may continue in line 2."},{"text":"Line 2","correct":false,"info":"alt has its value in quotation marks, and img needs no closing tag."},{"text":"Line 3","correct":true,"info":"The closing quotation mark is missing after flohmarkt.html."},{"text":"Line 4","correct":false,"info":"The link text and the closing tags are right."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/3" data-block-id="35cfb2c3" data-block-type="single-choice" data-block-order="15">
@@ -380,7 +378,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"416a1f3","page":{"title":"Attributes and links","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"6259e41","page":{"title":"Attributes and links","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

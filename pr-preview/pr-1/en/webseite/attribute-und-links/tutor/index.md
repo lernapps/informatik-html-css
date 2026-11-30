@@ -43,7 +43,7 @@ With attributes you give an HTML element more details: where a link leads and wh
 
 ### A link to the book sale
 
-**Mia:** Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?
+**Mia:** The school fair page still needs: “Um 16 Uhr beginnt der Bücherflohmarkt.” (The book sale starts at 4 pm.) Can you click on the word and get to the page of the book sale?
 
 **Lea:** And our waffle picture should go below “Unsere Stände”.
 
@@ -132,11 +132,11 @@ In the programming workshop (a web page of lernapps.net) you write the HTML your
 - Task: The workshop reports a syntax error in Ben's source code, a mistake in the rules for writing. Which line is it in?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Line 1 – The opening tag of the list is right.
-  - ✗ Line 2 – The opening tag of img may continue in line 3. img needs no closing tag.
-  - ✗ Line 4 – The closing tag closes the list from line 1. That is right.
-  - ✓ Line 5 – The closing quotation mark is missing after flohmarkt.html.
-- Solution: Line 5
+  - ✗ Line 1 – The opening tag of img may continue in line 2.
+  - ✗ Line 2 – alt has its value in quotation marks, and img needs no closing tag.
+  - ✓ Line 3 – The closing quotation mark is missing after flohmarkt.html.
+  - ✗ Line 4 – The link text and the closing tags are right.
+- Solution: Line 3
 - Explanation: A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.
 - Link: [../?via=tutor#fehler-im-attribut](../?via=tutor#fehler-im-attribut)
 

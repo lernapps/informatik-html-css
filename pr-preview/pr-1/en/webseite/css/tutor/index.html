@@ -48,7 +48,7 @@
 <h2>Context: the page “Styling with CSS”</h2>
 <p>CSS is a second language: its rules set how the elements of an HTML page look.</p>
 <h3>The prices should stand out</h3>
-<p><strong>Ali:</strong> The prices get lost in all the text. Ben made them into headings, and that was no good either.</p>
+<p><strong>Ali:</strong> I want to make the prices stand out, but not with headings like Ben.</p>
 <p><strong>Selin:</strong> There is a language of its own for the look: CSS. The HTML stays as it is.</p>
 <p>Here you learn to set the look of a page with CSS. You already know elements and attributes. Guess first what this one CSS rule changes:</p>
 <ul>
@@ -64,7 +64,7 @@
 <ul>
 <li><strong>CSS rule</strong>: A selector that chooses elements, and declarations in curly brackets. Each declaration is a property, a colon and a value, for example color: navy. A semicolon separates the declarations.</li>
 </ul>
-<p>A <strong>type selector</strong> like p chooses all elements of that kind. The attribute <strong>class</strong> gives elements a name you choose, the <strong>class</strong>. A <strong>class selector</strong> starts with a dot: .preis chooses all elements with class=&quot;preis&quot;, whatever they are. span is an element with no meaning of its own, good for marking like this. li strong chooses strong inside an li. If two rules want to change the same thing, the class beats the element, and with the same selector the later rule wins. CSS is a <strong>style sheet language</strong>: it only sets the look.</p>
+<p>A <strong>type selector</strong> like p chooses all elements of that kind. The attribute <strong>class</strong> gives elements a name you choose, the <strong>class</strong>. A <strong>class selector</strong> starts with a dot: .preis chooses all elements with class=&quot;preis&quot;, whatever they are. span is an element with no meaning of its own, good for marking like this. li strong chooses strong that sits inside an li (a descendant). If two rules want to change the same thing, the class beats the element, and with the same selector the later rule wins. CSS is a <strong>style sheet language</strong>: it only sets the look.</p>
 <h3>The styled school fair page</h3>
 <p>Selin styles the page. A semicolon is missing in line 3 of her CSS. The browser then reads color: navy text-align: center as one single declaration with an invalid value and skips it completely, without a message. That is why the heading is neither blue nor centred.</p>
 <p>Interactive: On the left the HTML (a heading and a list with two prices, each in a span with class “preis”) and the CSS: a rule for h1 with font-size 28px, color navy without a semicolon in line 3 (marked) and text-align center, then a rule for .preis with bold and a yellow background. On the right the page: the heading 28px big, but black and on the left, the prices bold on yellow.</p>

@@ -57,8 +57,8 @@
 <p><strong>Tom:</strong> The cake plays football at 3 pm.</p>
 <p><strong>Selin:</strong> Only one of these belongs on our page like that.</p></div>
 </div>
-<div class="explainer-block" data-block="einstieg/2" data-block-id="5c7a6076" data-block-type="text" data-block-order="2">
-<div class="block-text"><p>Here you learn two words for talking about any computer language: syntax and semantics. You already know source code, which a program reads exactly. Sort the three sentences first:</p></div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="5ed90367" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Class 9b (all 14 years old) builds the web page for the school fair with their class teacher Frau Berg. Here you learn two words for any computer language: syntax and semantics. You already know source code, which a program reads exactly. Sort the three sentences first:</p></div>
 </div>
 <div class="explainer-block" data-block="einstieg/3" data-block-id="a07e0969" data-block-type="matching" data-block-order="3">
 <div class="explainer-exercise explainer-question" id="saetze-sortieren">
@@ -101,26 +101,32 @@
 <div class="explainer-block" data-block="erklaerung/3" data-block-id="d28c73b8" data-block-type="text" data-block-order="6">
 <div class="block-text"><p>This is where the comparison with the chat ends: people understand Ben&#39;s sentence too. A program does not. A computer language is a <strong>formal language</strong>: its rules are fixed and clear, so a program can read it. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.</p></div>
 </div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="0e4fb4bd" data-block-type="code" data-block-order="7">
+<figure class="block-code"><pre role="region" aria-label="Code in html" tabindex="0"><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Saft 1,50 €<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+</code></pre><figcaption>An element is made of an opening tag, content and a closing tag with a slash. Here the element li sits completely inside ul: elements are nested like boxes and never cross.</figcaption></figure>
+</div>
 </section>
 <section class="explainer-section">
 <h2 id="beispiel">Ben's draft is loud</h2>
-<div class="explainer-block" data-block="beispiel/1" data-block-id="92da3924" data-block-type="text" data-block-order="7">
+<div class="explainer-block" data-block="beispiel/1" data-block-id="92da3924" data-block-type="text" data-block-order="8">
 <div class="block-text"><p>Ben wants the prices to stand out. So he writes each stand as a heading h1. On the left his source code, on the right the page in the browser.</p></div>
 </div>
-<div class="explainer-block" data-block="beispiel/2" data-block-id="7ad1eaaf" data-block-type="vue-component" data-block-order="8">
+<div class="explainer-block" data-block="beispiel/2" data-block-id="7ad1eaaf" data-block-type="vue-component" data-block-order="9">
 <div class="explainer-component" data-component="GeteilteAnsicht" data-island="geteilteansicht-1-">
 <div class="explainer-island" hidden><div class="ga" data-v-9094f6b3><div class="ga-quellen" data-v-9094f6b3><figure class="ga-kasten" data-v-9094f6b3><figcaption data-v-9094f6b3>Source code (HTML)</figcaption><pre class="ga-code" tabindex="0" role="region" aria-label="Source code (HTML)" data-v-9094f6b3><code><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">1</span><!----><span class="ga-tag">&lt;h1</span><span class="ga-tag">&gt;</span><span class="ga-text">Schulfest der 9b</span><span class="ga-tag">&lt;/h1</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">2</span><!----><span class="ga-tag">&lt;h1</span><span class="ga-tag">&gt;</span><span class="ga-text">Waffel 2,50 €</span><span class="ga-tag">&lt;/h1</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">3</span><!----><span class="ga-tag">&lt;h1</span><span class="ga-tag">&gt;</span><span class="ga-text">Saft 1,50 €</span><span class="ga-tag">&lt;/h1</span><span class="ga-tag">&gt;</span><!----></span><span class="ga-zeile"><span class="ga-nr" aria-hidden="true">4</span><!----><span class="ga-tag">&lt;p</span><span class="ga-tag">&gt;</span><span class="ga-text">Unsere Stände</span><span class="ga-tag">&lt;/p</span><span class="ga-tag">&gt;</span><!----></span></code></pre></figure><!----></div><div class="ga-fenster" role="group" aria-label="How the browser shows the page" data-v-9094f6b3><div class="ga-leiste" aria-hidden="true" data-v-9094f6b3><span class="ga-reiter" data-v-9094f6b3>(no title)</span></div><div class="ga-seite" data-v-9094f6b3><!--[--><div class="ga-h1" style="">Schulfest der 9b</div><div class="ga-h1" style="">Waffel 2,50 €</div><div class="ga-h1" style="">Saft 1,50 €</div><p class="" style="">Unsere Stände</p><!--]--></div></div></div></div>
 <div class="explainer-nojs"><p>On the left Ben&#39;s source code in four lines: three headings h1 (“Schulfest der 9b”, “Waffel 2,50 €”, “Saft 1,50 €”) and a paragraph p with “Unsere Stände”. On the right the page: all three lines big and bold, “Unsere Stände” small below.</p></div>
 <script type="application/json" class="explainer-component-props">{"html":"\u003ch1>Schulfest der 9b\u003c/h1>\n\u003ch1>Waffel 2,50 €\u003c/h1>\n\u003ch1>Saft 1,50 €\u003c/h1>\n\u003cp>Unsere Stände\u003c/p>\n","words":{"html":"Source code (HTML)","css":"Source code (CSS)","seite":"How the browser shows the page","ohneTitel":"(no title)","bild":"Picture","markiert":"marked line"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="beispiel/3" data-block-id="b379056d" data-block-type="text" data-block-order="9">
-<div class="block-text"><p>The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is no longer a heading. How the prices stand out is set later with CSS.</p></div>
+<div class="explainer-block" data-block="beispiel/3" data-block-id="2fb2ded1" data-block-type="text" data-block-order="10">
+<div class="block-text"><p>The syntax is right: every opening tag has its closing tag. The meaning is not. For the browser and for a screen reader that reads pages aloud, the prices are now headings of the top level, and “Unsere Stände” is only in a paragraph, although it is a heading. How the prices stand out is set later with CSS.</p></div>
 </div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Practice</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="ba4672cf" data-block-type="matching" data-block-order="10">
+<div class="explainer-block" data-block="uebung/1" data-block-id="ba4672cf" data-block-type="matching" data-block-order="11">
 <div class="explainer-exercise explainer-question" id="fehler-einordnen">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-fehler-einordnen" data-id="fehler-einordnen" data-type="matching">
@@ -149,7 +155,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"fehler-einordnen","text":"Which mistake is in which piece of source code? Each one is meant to be a list of the stands.","explanation":"In the first piece, ul and li cross each other. The second is built correctly but turns the stands into headings instead of list items.","links":[],"hint":"First check whether every element is closed correctly. Then whether the element means what is meant.","type":"matching","pairs":[{"left":"`\u003cul>\u003cli>Saft\u003c/ul>\u003c/li>`","right":"syntax error"},{"left":"`\u003ch1>Saft\u003c/h1>`","right":"semantic error"},{"left":"`\u003cul>\u003cli>Saft\u003c/li>\u003c/ul>`","right":"no mistake"}]},"rendered":{"`\u003cul>\u003cli>Saft\u003c/ul>\u003c/li>`":"\u003ccode>&lt;ul&gt;&lt;li&gt;Saft&lt;/ul&gt;&lt;/li&gt;\u003c/code>","`\u003ch1>Saft\u003c/h1>`":"\u003ccode>&lt;h1&gt;Saft&lt;/h1&gt;\u003c/code>","`\u003cul>\u003cli>Saft\u003c/li>\u003c/ul>`":"\u003ccode>&lt;ul&gt;&lt;li&gt;Saft&lt;/li&gt;&lt;/ul&gt;\u003c/code>"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="a07eecfd" data-block-type="true-false" data-block-order="11">
+<div class="explainer-block" data-block="uebung/2" data-block-id="a07eecfd" data-block-type="true-false" data-block-order="12">
 <div class="explainer-exercise explainer-question" id="browser-zeigt-richtig">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-browser-zeigt-richtig" data-id="browser-zeigt-richtig" data-type="true-false">
@@ -174,7 +180,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"browser-zeigt-richtig","text":"If the browser shows a page, its source code is right.","explanation":"The browser shows Ben's loud page too, although the meaning is wrong. Even with some syntax errors it still shows something: it repairs them by fixed rules.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="09a0fa27" data-block-type="multiple-choice" data-block-order="12">
+<div class="explainer-block" data-block="uebung/3" data-block-id="09a0fa27" data-block-type="multiple-choice" data-block-order="13">
 <div class="explainer-exercise explainer-question" id="syntax-regeln">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-syntax-regeln" data-id="syntax-regeln" data-type="multiple-choice">
@@ -211,7 +217,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"syntax-regeln","text":"Which statements are rules of HTML syntax?","explanation":"Syntax says how source code must be built. What an element means is semantics.","links":[],"type":"multiple-choice","options":[{"text":"An opening tag goes with a closing tag of the same name.","correct":true,"info":"That is a rule for building. The exceptions are void elements like img. For p and li, HTML also allows leaving out the closing tag, the workshop does not."},{"text":"Elements must not cross each other.","correct":true,"info":"An element must lie completely inside another one. That is grammar."},{"text":"h1 is a heading of the top level.","correct":false,"info":"That says what h1 means. That is semantics."},{"text":"The prices should stand out on the page.","correct":false,"info":"That is a wish for the look, not a rule of the language."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="49e50d58" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-block" data-block="uebung/4" data-block-id="49e50d58" data-block-type="single-choice" data-block-order="14">
 <div class="explainer-exercise explainer-question" id="bedeutung-waehlen">
 <p class="explainer-exercise-label">Exercise</p>
 <div class="question" id="frage-bedeutung-waehlen" data-id="bedeutung-waehlen" data-type="single-choice">
@@ -255,7 +261,7 @@ C  &lt;ul&gt;&lt;li&gt;Waffel&lt;/li&gt;
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"bedeutung-waehlen","text":"Ali wants to write on the page that there are waffles, juice and cake. Which source code says this with the fitting meaning?","explanation":"A set of items is a list. Only A is built correctly and means what Ali means.","links":[],"material":[{"type":"code","language":"plaintext","code":"A  \u003cul>\u003cli>Waffel\u003c/li>\n   \u003cli>Saft\u003c/li>\n   \u003cli>Kuchen\u003c/li>\u003c/ul>\nB  \u003ch1>Waffel\u003c/h1>\n   \u003ch1>Saft\u003c/h1>\n   \u003ch1>Kuchen\u003c/h1>\nC  \u003cul>\u003cli>Waffel\u003c/li>\n   \u003cli>Saft\u003c/li>\n   \u003cli>Kuchen\u003c/ul>\u003c/li>\n","caption":"Three pieces of source code A, B and C"}],"type":"single-choice","options":[{"text":"A","correct":true,"info":"A list ul with three items li. What is built and what is meant match."},{"text":"B","correct":false,"info":"Built correctly, but three headings of the top level. That is a semantic error."},{"text":"C","correct":false,"info":"At the end li and ul cross each other. That is a syntax error."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="f3b85599" data-block-type="text" data-block-order="14">
+<div class="explainer-block" data-block="uebung/5" data-block-id="f3b85599" data-block-type="text" data-block-order="15">
 <div class="block-text"><p><strong>Ben:</strong> Okay, my headings are loud. But my real draft still has proper mistakes. The workshop is already complaining.</p>
 <p><strong>Jona:</strong> Show me, we&#39;ll find them together.</p></div>
 </div>
@@ -301,7 +307,7 @@ C  &lt;ul&gt;&lt;li&gt;Waffel&lt;/li&gt;
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"416a1f3","page":{"title":"Syntax and semantics","order":1}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"6259e41","page":{"title":"Syntax and semantics","order":1}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

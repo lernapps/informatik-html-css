@@ -47,7 +47,7 @@ Bild: Acht Personen vor Bücherregalen: eine Lehrerin und sieben Jugendliche. Re
 
 Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt. Frau Berg ist ihre Klassenlehrerin und unterrichtet Informatik. Am Samstag ist Schulfest. Die 9b macht die Kasse, und vorher baut sie die Webseite für das Fest.
 
-**Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek.
+**Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek. Mia, du kümmerst dich um den Flohmarkt.
 
 **Selin:** Ich kümmere mich darum, dass alles fertig wird.
 
@@ -55,7 +55,7 @@ Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt
 
 ### Ein Quelltext ist Text für ein Programm
 
-Kannst du das schon? Ich kann einen Algorithmus in einer textbasierten Programmiersprache als Programm schreiben und ausführen. Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm liest ihn Zeichen für Zeichen und führt genau aus, was dasteht. Es rät nicht, was du gemeint hast.
+Textbasierte Programmierung: Kannst du schon einen Algorithmus in einer textbasierten Programmiersprache als Programm schreiben und ausführen? Das brauchst du hier. Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm liest ihn Zeichen für Zeichen und führt genau aus, was dasteht. Es rät nicht, was du gemeint hast.
 
 Ein kurzer Quelltext in Python: Er rechnet aus, was vier Waffeln kosten, und gibt 10.0 aus.:
 

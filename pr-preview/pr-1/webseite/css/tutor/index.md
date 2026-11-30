@@ -43,7 +43,7 @@ CSS ist eine zweite Sprache: Ihre Regeln legen fest, wie die Elemente einer HTML
 
 ### Die Preise sollen auffallen
 
-**Ali:** Die Preise gehen in dem ganzen Text unter. Ben hatte sie zu Überschriften gemacht, das war auch nichts.
+**Ali:** Ich will die Preise hervorheben, aber nicht wie Ben mit Überschriften.
 
 **Selin:** Für das Aussehen gibt es eine eigene Sprache: CSS. Das HTML bleibt, wie es ist.
 
@@ -64,7 +64,7 @@ Eine Regel: der Selektor .preis, dann in geschweiften Klammern zwei Deklaratione
 
 - **CSS-Regel**: Ein Selektor, der Elemente auswählt, und in geschweiften Klammern Deklarationen. Jede Deklaration ist eine CSS-Eigenschaft, ein Doppelpunkt und ein Wert, zum Beispiel color: navy. Ein Semikolon trennt die Deklarationen.
 
-Ein **Elementselektor** wie p wählt alle Elemente dieser Art. Das Attribut **class** gibt Elementen einen selbst gewählten Namen, die **Klasse**. Ein **Klassenselektor** beginnt mit einem Punkt: .preis wählt alle Elemente mit class="preis", egal welche es sind. span ist ein Element ohne eigene Bedeutung, gut für so eine Markierung. li strong wählt strong in einem li. Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor dem Element, bei gleichem Selektor die spätere Regel. CSS ist eine **Stylesheet-Sprache**: Sie legt nur das Aussehen fest.
+Ein **Elementselektor** wie p wählt alle Elemente dieser Art. Das Attribut **class** gibt Elementen einen selbst gewählten Namen, die **Klasse**. Ein **Klassenselektor** beginnt mit einem Punkt: .preis wählt alle Elemente mit class="preis", egal welche es sind. span ist ein Element ohne eigene Bedeutung, gut für so eine Markierung. li strong wählt strong, das in einem li steckt (ein Nachfahre). Wollen zwei Regeln dasselbe ändern, gewinnt die Klasse vor dem Element, bei gleichem Selektor die spätere Regel. CSS ist eine **Stylesheet-Sprache**: Sie legt nur das Aussehen fest.
 
 ### Die gestaltete Schulfest-Seite
 

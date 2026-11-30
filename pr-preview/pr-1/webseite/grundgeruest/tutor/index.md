@@ -43,7 +43,7 @@ Jede Webseite hat ein Grundgerüst aus html, head und body. Darin stecken Elemen
 
 ### Wir fangen sauber an
 
-**Selin:** Bens Seite läuft, aber jetzt bauen wir sie richtig auf: mit einem ganzen Grundgerüst.
+**Selin:** Eine ganze Webseite braucht mehr als Überschrift und Liste. Ich habe ein Gerüst angefangen.
 
 **Tom:** Wozu? Man sieht doch nur Überschrift und Liste.
 
@@ -59,7 +59,7 @@ Hier lernst du, eine ganze Webseite in HTML zu schreiben und Elemente mit Start-
 
 - **verschachteln**: Ein Element ganz in ein anderes setzen, wie einen Kasten in einen Kasten. Das äußere heißt Elternelement, das innere Kindelement. Elemente überkreuzen sich nie.
 
-Ganz oben steht **DOCTYPE**. Er ist Pflicht, sonst zeigt der Browser die Seite in einem alten Modus. Dann umschließt **html** alles. lang="de" sagt, dass die Seite deutsch ist. Im **head** stehen Angaben über die Seite, die man nicht auf ihr sieht, vor allem der **Seitentitel** title (Pflicht): Er erscheint im Reiter des Browsers. Im **body** steht alles, was man sieht: Überschriften h1 bis h3, Absätze p, Listen ul mit Punkten li. Eine Webseite mit Verweisen auf andere Seiten ist ein [Hypertext](https://lernapps.net/apps/map/informatik/c/hypertext/).
+Ganz oben steht **DOCTYPE**. Er ist Pflicht, sonst zeigt der Browser die Seite in einem alten Modus. Dann umschließt **html** alles. lang="de" (ein Attribut, mehr auf der nächsten Seite) sagt: Die Seite ist deutsch. Im **head** (Kopfbereich) stehen unsichtbare Angaben über die Seite, vor allem der **Seitentitel** title (Pflicht): Er erscheint im Reiter des Browsers. Im **body** steht alles, was man sieht: Überschriften h1 bis h3, Absätze p, Listen ul mit Punkten li, und strong für ein wichtiges Wort. Eine Webseite mit Verweisen auf andere Seiten ist ein [Hypertext](https://lernapps.net/apps/map/informatik/c/hypertext/).
 
 ### Das Gerüst der Schulfest-Seite
 
@@ -67,7 +67,7 @@ Interaktiv: Links das ganze Grundgerüst in 17 Zeilen: DOCTYPE, html mit lang �
 
 **Merke: Hausregel der Werkstatt**
 
-HTML erlaubt, die Tags von html, head und body wegzulassen; der Browser ergänzt die Elemente. Die Werkstatt verlangt sie für eine ganze Seite. meta charset sorgt dafür, dass ä und € richtig erscheinen.
+HTML erlaubt, die Tags von html, head und body wegzulassen. Die Werkstatt verlangt sie. meta charset sorgt dafür, dass ä und € richtig erscheinen.
 
 ### Übung
 
@@ -83,10 +83,10 @@ HTML erlaubt, die Tags von html, head und body wegzulassen; der Browser ergänzt
 
 In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du eine ganze Seite selbst.
 
-- [Aufgabe „Die Seite für den Bücherflohmarkt“ öffnen](https://lernapps.net/coding/app/?c=3VfbbttGEP2VyTy1ACXDDVCghCDAjoMiSIsGtYugTf2wJEfagZa7wu4w8gUC9CF2vsRv_hN9SbFLS5QcKbb71r4R5M7lzDkzO7zGkfO1EswPM-QKcxwZp2vlJ9Ib-8ZWY_INBcEMhcUQ5tdYEeZ4wgSnxEIwur_zUJGF4_u7UpNfO8AMyWKOZ5pgqsYEI-dBNEHh3ASCMoTzDEWFydrrr6yg8KoptQCxJSAek30yUh9OS-2JC6hUgLGyVwQ_P2R_fxckh8Grk9_enP354S1oqc0wg0r5xgp5GKQXULPAQJOqhtDYCgaFqy6HfXhXw3s3HRXkiUsNQUgLVOTbjKywkIHl4svjjNKZn4rl4ib5iN6SMVmomOD-piAfSu15JLvMl4ubLLk4KoKSq3jkqIZTVQdRY1AFHP4If2gPbNtkSt2YggvDTjRN-svFTUKRSvgLB6GEr_LE8KGxEyGbw3vPNYcM3riay5DBqSp10ebRX1EX-bBEVQDVUuhGwBLAzezXbPbho480xZcz7QxBoQKXEMQ3pTSedtBQkHEzSLVPNMxY9IoHtcFD1FB8C9qZKqQQKZ8kSlgubvYScNsaJwY64-iL7XiX5XJxmz0E8Grs1VTHUy8r_21KXoHhIC0m0Z4IWKgOT5R-nuHMeVPFppDLaWyLWBvM8DP5wM6mXi2dHfE4nkkfcxy86vXWbaCZfBJa2wtJrH3o9YZ_W8ywDAFzxAwLUr5IQu6CVG7S1GQFc_ENZUh-pryQYP7pGgMZmojz8Xhko50JGQpdCOa4hwTMsCZTNXa8bvR3dsXyiLQRGCRPwz0OBgft57Uun3ccOEDNIUSieRWwj_N5toWklcbhfhh78k_SfMj_q6Ye6MN2qFRUwxld7Gvz_uaUXKkyGT_IhkBa611CfYyw7ZbdCKcdwJeI-Tngu0E1mA7_xbDavilWXdf6enHnvaAkjQHDmKGyV0obzF8_jXVjpA4as6LYbs1WGBgePmu-HrUTInnq-O5GxZOenok2Ac2t6F6p2VTfHX7fiaH1voPmeMW3SLVqFd7i-1Y-WWKGKZCH34k12ZEzY9pSeYKsVTuIW5hPeRTNAZyv0nx8AtsPG9haf_8fbK83sG34-S8BPJ_Hpc85U7gLzD9hGrxxNjXx9jGM5xkGUV4wt40x8VXNEjC_jnYU4uOn8wxLTeUkPmO4tKIuem6Sbq-6N1UhSHSj2abTGyXZgLVjGxl0yyFbIB9WO2F8ZdftBUc1vLUVweAgGWwVKAH9hm-2gatYOhjxZgCJu-E6gKT6UtyAVjGiNBKOjypArSyoZtStohCYtGQPG2o3CuDk0bLaHei23XRtEVsBrmOJ4l5cUYBj72aBfFgD_BjFdOkaCETgbLeHjR2Fzahn2wva-nO32QXtZqGVB0HRBgJRRR_n5xl-Zpph3ko9w0KV6R-h8WYt8AO27a8LT3qxQr0yhIMZFSGmf7D573Kwyn6nCdl9VvMMjSqoC_lX4-_vyglcNauiLxdfTlTY-tfYuM6OVTkBcV2VloubtItur8XLxS3O5_N_AA)
+- [Aufgabe „Die Seite für den Bücherflohmarkt“ öffnen](https://lernapps.net/coding/app/?c=3VfNbhs3EH6VyZxaYCXDDdDDQhBgx0ERpEWD2kHQpj5wd0fiQFxSIGcj_0CAHsTOk_jmN9GTFORaWsmRI7u39iZQ5Df85vtmOHuNI-drJZgfZsgV5jgyTtfKT6Q39o2txuQbCoIZCoshzK-xIszxhAlOiYVgdH_noSILx_d3pSa_BsAMyWKOZ5pgqsYEI-dBNEHh3ASCMoTzDEWFyRr1N1ZQeNWUWoDYEhCPye6N1IfTUnviAioVYKzsFcEvD7e_vwuSw-DVye9vzv788Ba01GaYQaV8Y4U8DNIC1Cww0KSqITS2gkHhqsthH97V8N5NRwV54lJDENICFfn2RlZYyMBy8fXxjdKeYy4MO9E0WS5uElZETSBkoWKC-5uCfCi155HsglkubrIEdVQEJVdxy1ENp6oOosagCjj8GT5qD2zbS5W6McU6an-5uElsUip_5SCUeFaeGD40diJkc3jvueaQwRtXcxkyOFWlLtp79FcSRl0sURVAtVK6EbAEcDP7rap9-OSjXHFxpp0hKFTgEoL4ppTG0w45CjJuBkmDJMeMRa_0UBt6RC_FVdDOVCGFSPdJ5oTl4mavELctSFKiA4mYbMe7EJaL2-whkFdjr6Y67nqZDLeJhALDQVpuoj0RsFAd9kgwz3DmvKlikcjlNJZJzBFm-IV8YGdT7ZbOjngc96Q_cxy86vXWZaGZfDJcWxvJvH3o9YZ_W8ywDAFzxAwLUr5Ixu6CVG7S1GQFc_ENZUh-pryQYP75GgMZmojzcXtUpe0RGQpdCOa4RwzMsCZTNXa8bgDv7Er1EWkjMEiIwz1Ag4N229qvLzsGHKDmEKIBeHWBPs7n2RbD1jKHT9N7gk-y7gOfb4p-oA_b5lNRDWd08VQb6G9205Vb0-EHOxFIe3qXgR8zbKtpN8NpR_AlJn8O-a6RDabDf9HMtl-UVTW2WC-uyBekpDFgGDNU9kppg_nr_Vw3Wu6gMSuJ7VbvhYHh4bP671HbORJSp3fXQvYiPZNtIppb0b1Ss6l-OPyxM0OLvkPmOAq0TLVqHd7y-959sqQMUyAPfxBrsiNnxrTl8kRZq7ZBtzT3IYrmAM5XqW_u4fbTBrcW7__D7fUGtw2c_xLB83kcDp0zhbvA_DOmxht7UxNfJcN4nmEQ5QVz2xgTl2qWgPl1PEch_vx8nmGpqZzE3xguraiLnpukV63uTVUIEmE027R7IyUbtHZMK4NuiGQL5MNqdoxLdl1ecFTDW1sRDA7Sga0EJaLfwWYbuIqpgxFvBpA4O64DSMovxQlpFSNaI_H4pALUyoJqRt3ICoFJS_YwyXatAE4eDbXdhm4qTs8WsRXgOqYozs8VBTj2bhbIhzXBT9FMl66BQATOdnPa2FHYjHq2PcCt_-4mv6DdLLT2ICjaQCCq6OP8PMMvTDPMW6tnWKgyfUs03qwNfsC2_cThSS9mqFeGcDCjIsTrH2x-4xysbr_zCNmnTs0zNKqgLuRfjb-_Kydw1aySvlx8PVFh65tk4zk7VuUExHVZWi5u0oy6PTYvF7c4n8__AQ)
 - Zum Üben: [Webseite 9: Das Grundgerüst](https://lernapps.net/coding/app/#html-9), [Webseite 3: Ein Steckbrief](https://lernapps.net/coding/app/#html-3) und [Webseite 4: Schritt für Schritt](https://lernapps.net/coding/app/#html-4)
 
-**Mia:** Die Seite für meinen Bücherflohmarkt steht. Jetzt muss man von der Schulfest-Seite nur noch hinkommen.
+**Mia:** Die Seite für den Bücherflohmarkt der Bibliothek steht. Jetzt muss man von der Schulfest-Seite nur noch hinkommen.
 
 **Selin:** Dafür brauchen wir einen Link.
 
@@ -110,7 +110,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du eine 
 
 ### Aufgabe richtig-verschachtelt
 
-- Aufgabe: Ali will den Preis fett hervorheben. Welcher Quelltext ist richtig verschachtelt?
+- Aufgabe: Ali will den Preis mit strong als wichtig markieren. Welcher Quelltext ist richtig verschachtelt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ A – p wird geschlossen, während strong darin noch offen ist. Die Elemente überkreuzen sich.
