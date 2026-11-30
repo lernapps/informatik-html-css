@@ -100,12 +100,12 @@ blocks:
           de: >-
             Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im
             selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema
-            [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) auf lernapps.net). Der **Linktext** ist das,
+            [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). Der **Linktext** ist das,
             worauf man klickt.
           en: >-
             The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same
             folder, an address with https:// in front a page somewhere on the internet (more in the topic
-            [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) on lernapps.net). The **link text** is what you
+            [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). The **link text** is what you
             click.
       - type: code
         language: html
@@ -117,44 +117,69 @@ blocks:
         text:
           de: >-
             **img** zeigt ein Bild. Es ist ein **leeres Element**: Zwischen Tags steht kein Inhalt, darum gibt es nur ein
-            Start-Tag. Das Bild selbst kommt aus der Datei, die **src** nennt, hier waffel.svg im selben Ordner. Mehrere
-            Attribute trennt ein Leerzeichen. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es
-            nicht sehen, zum Beispiel wenn ein Screenreader (ein Programm, das die Seite vorliest) sie vorliest. Er
-            beschreibt, was zu sehen ist.
+            Start-Tag. **src** nennt die Bilddatei, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein
+            Leerzeichen. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, etwa beim
+            Vorlesen durch einen Screenreader (ein Programm, das Seiten vorliest). Er beschreibt, was zu sehen ist.
           en: >-
             **img** shows a picture. It is a **void element**: there is no content between tags, so it has only an opening
-            tag. The picture itself comes from the file that **src** names, here waffel.svg in the same folder. A space
-            separates several attributes. **alt** is the **alt text**: it replaces the picture for everyone who cannot
-            see it, for example when a screen reader (a program that reads the page aloud) reads it. It describes what
-            can be seen.
+            tag. **src** names the picture file, here waffel.svg in the same folder. A space separates several
+            attributes. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for example
+            when a screen reader (a program that reads pages aloud) reads it. It describes what can be seen.
   - type: section
     id: beispiel
     title:
       de: Die Schulfest-Seite mit Link und Bild
       en: The school fair page with a link and a picture
     blocks:
-      # TODO(app-templates: Code-Prop): hier kommt GeteilteAnsicht hin (Quelltext und Seite nebeneinander), sobald
-      # eine Komponente HTML-Quelltext als Prop bekommen darf. Bis dahin Quelltext als code-Block.
-      - type: code
-        language: html
-        code: |
-          <h1>Schulfest der 9b</h1>
-          <p>Samstag, 14 bis 18 Uhr</p>
-          <h2>Unsere Stände</h2>
-          <ul>
-            <li>
-              <img src="waffel.svg" alt="Eine Waffel">
-              Waffel 2,50 €
-            </li>
-            <li>Saft 1,50 €</li>
-          </ul>
-          <p>
-            Um 16 Uhr beginnt der
-            <a href="flohmarkt.html">Bücherflohmarkt</a>.
-          </p>
-        caption:
-          de: "Selins Fassung mit Bild (Zeile 6) und Link (Zeile 13)"
-          en: "Selin's version with the picture (line 6) and the link (line 13)"
+      - type: text
+        text:
+          de: >-
+            Links Selins Quelltext (Tags blau, Attributnamen lila, Werte grün), rechts die Seite im Browser. Das Bild
+            erscheint als Rahmen mit seinem Alternativtext.
+          en: >-
+            On the left Selin's source code (tags blue, attribute names purple, values green), on the right the page in
+            the browser. The picture shows as a frame with its alt text.
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <h1>Schulfest der 9b</h1>
+            <p>Samstag, 14 bis 18 Uhr</p>
+            <h2>Unsere Stände</h2>
+            <ul>
+              <li>
+                <img src="waffel.svg"
+                  alt="Eine Waffel">
+                Waffel 2,50 €
+              </li>
+              <li>Saft 1,50 €</li>
+            </ul>
+            <p>
+              Um 16 Uhr beginnt der
+              <a href="flohmarkt.html">
+                Bücherflohmarkt</a>.
+            </p>
+          markiert: 14
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Quelltext (CSS), en: Source code (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: >-
+            Links Selins Quelltext der Schulfest-Seite. In Zeile 6 und 7 steht das Bild (Element img mit src „waffel.svg“ und
+            alt „Eine Waffel“), markiert ist Zeile 14 mit dem Link (Element a mit href „flohmarkt.html“ und dem Linktext
+            „Bücherflohmarkt“). Rechts die Seite: die Überschrift „Schulfest der 9b“, die Zeit, die Liste der Stände mit
+            dem Bild „Eine Waffel“ vor „Waffel 2,50 €“ und der Absatz, in dem „Bücherflohmarkt“ als Link unterstrichen
+            ist.
+          en: >-
+            On the left Selin's source code of the school fair page. Lines 6 and 7 hold the picture (element img with src
+            “waffel.svg” and alt “Eine Waffel”, a waffle); line 14 is marked, with the link (element a with href
+            “flohmarkt.html” and the link text “Bücherflohmarkt”). On the right the page: the heading “Schulfest der 9b”,
+            the time, the list of stands with the picture “Eine Waffel” in front of “Waffel 2,50 €” and the paragraph in
+            which “Bücherflohmarkt” is underlined as a link.
       - type: note
         title:
           de: Hausregel der Werkstatt
@@ -163,13 +188,11 @@ blocks:
           - type: text
             text:
               de: >-
-                HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt
-                verlangt sie immer: Mit Anführungszeichen sieht man genau, wo ein Wert anfängt und aufhört, auch wenn er
-                ein Leerzeichen enthält wie alt="Eine Waffel".
+                HTML erlaubt einfache Werte ohne Anführungszeichen. Die Programmierwerkstatt verlangt sie immer: So sieht
+                man genau, wo ein Wert aufhört, auch bei alt="Eine Waffel" mit Leerzeichen.
               en: >-
-                HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always
-                asks for them: with quotation marks you see exactly where a value starts and ends, even if it holds a
-                space as in alt="A waffle".
+                HTML allows simple values without quotation marks. The programming workshop always asks for them: that
+                way you see exactly where a value ends, even with a space as in alt="A waffle".
   - type: section
     id: uebung
     title:

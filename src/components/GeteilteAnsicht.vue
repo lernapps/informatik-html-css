@@ -10,12 +10,12 @@ import { farben, gestalten, regeln, seite, type Knoten } from "./Seite.ts";
 const props = defineProps<{
   /**
    * Der HTML-Quelltext, genau so, wie er gezeigt wird.
-   * @verbatim
+   * @code html
    */
   html: string;
   /**
    * Der CSS-Quelltext; leer: kein CSS-Kasten.
-   * @verbatim
+   * @code css
    */
   css?: string;
   /** Die Zeile im HTML, die rot markiert wird; 0 oder fehlt: keine. */
@@ -55,14 +55,16 @@ function knoten(k: Knoten | string, i: number): VNode | string {
   if (k.tag === "img")
     return h("span", { key: i, class: "ga-img", style }, `${props.words.bild}: ${k.attrs["alt"] ?? ""}`);
   if (k.tag === "br") return h("br", { key: i });
-  const tag = k.tag in KLASSE || k.tag === "div" ? "div" : k.tag === "a" ? "span" : k.tag;
+  // a link is a span (it leads nowhere); headings become divs, so that this page keeps its own outline
+  const tag = k.tag === "a" ? "span" : k.tag in KLASSE || k.tag === "div" ? "div" : k.tag;
   return h(tag, { key: i, class: [KLASSE[k.tag], k.attrs["class"]], style }, kinder);
 }
 /** The lines of a source with numbers, colours and the marked line, as a <pre>; no whitespace of the template. */
-const Code = (p: { zeilen: string[]; sprache: "html" | "css"; mark: number }): VNode =>
+const Code = (p: { zeilen: string[]; sprache: "html" | "css"; mark: number; name: string }): VNode =>
   h(
     "pre",
-    { class: "ga-code" },
+    // a region that may scroll sideways: reachable with the keyboard, named by its caption
+    { class: "ga-code", tabindex: 0, role: "region", "aria-label": p.name },
     h(
       "code",
       p.zeilen.map((zeile, n) =>
@@ -85,11 +87,11 @@ const Seite = (): VNode[] =>
     <div class="ga-quellen">
       <figure class="ga-kasten">
         <figcaption>{{ words.html }}</figcaption>
-        <Code :zeilen="html" sprache="html" :mark="markiert ?? 0" />
+        <Code :zeilen="html" sprache="html" :mark="markiert ?? 0" :name="words.html" />
       </figure>
       <figure v-if="mitCss" class="ga-kasten">
         <figcaption>{{ words.css }}</figcaption>
-        <Code :zeilen="css" sprache="css" :mark="markiertCss ?? 0" />
+        <Code :zeilen="css" sprache="css" :mark="markiertCss ?? 0" :name="words.css" />
       </figure>
     </div>
     <div class="ga-fenster" role="group" :aria-label="words.seite">
@@ -137,7 +139,7 @@ const Seite = (): VNode[] =>
   color: var(--page-muted);
 }
 
-.ga-code {
+.ga-kasten :deep(.ga-code) {
   margin: 0;
   padding: 0.4rem 0;
   overflow-x: auto;
@@ -146,13 +148,13 @@ const Seite = (): VNode[] =>
   color: var(--page-text);
 }
 
-.ga-zeile {
+.ga-kasten :deep(.ga-zeile) {
   display: block;
   padding-right: 0.6rem;
   white-space: pre;
 }
 
-.ga-nr {
+.ga-kasten :deep(.ga-nr) {
   display: inline-block;
   width: 2.2rem;
   padding-right: 0.6rem;
@@ -161,12 +163,12 @@ const Seite = (): VNode[] =>
   user-select: none;
 }
 
-.ga-markiert {
+.ga-kasten :deep(.ga-markiert) {
   background: var(--page-wrong-background);
   box-shadow: inset 3px 0 0 var(--page-wrong);
 }
 
-.ga-sr {
+.ga-kasten :deep(.ga-sr) {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -176,43 +178,43 @@ const Seite = (): VNode[] =>
 }
 
 /* syntax colours, readable in light and dark; a second mark is the place in the line */
-.ga-tag,
-.ga-zeichen {
+.ga-kasten :deep(.ga-tag),
+.ga-kasten :deep(.ga-zeichen) {
   color: #2f5fb3;
 }
 
-.ga-attr,
-.ga-eigenschaft {
+.ga-kasten :deep(.ga-attr),
+.ga-kasten :deep(.ga-eigenschaft) {
   color: #6a4c93;
 }
 
-.ga-wert {
+.ga-kasten :deep(.ga-wert) {
   color: #23704a;
 }
 
-.ga-selektor {
+.ga-kasten :deep(.ga-selektor) {
   color: #2f5fb3;
   font-weight: 600;
 }
 
-.ga-kommentar {
+.ga-kasten :deep(.ga-kommentar) {
   color: var(--page-muted);
   font-style: italic;
 }
 
 @media (prefers-color-scheme: dark) {
-  .ga-tag,
-  .ga-zeichen,
-  .ga-selektor {
+  .ga-kasten :deep(.ga-tag),
+  .ga-kasten :deep(.ga-zeichen),
+  .ga-kasten :deep(.ga-selektor) {
     color: #8fb3f0;
   }
 
-  .ga-attr,
-  .ga-eigenschaft {
+  .ga-kasten :deep(.ga-attr),
+  .ga-kasten :deep(.ga-eigenschaft) {
     color: #c2a8e8;
   }
 
-  .ga-wert {
+  .ga-kasten :deep(.ga-wert) {
     color: #7fd1a3;
   }
 }
