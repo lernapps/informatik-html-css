@@ -463,15 +463,16 @@ coding, Herkunft im Kopf, CC BY 4.0).
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Der Orchestrator hat PR #1 gemerged (squash, 71fd2c7).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] (skipped: Katalogeintrag macht der Orchestrator, nicht diese Sitzung (Auftrag #504)) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main (Auftrag); Plan per PR von increment/plan, der Orchestrator merged) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -489,9 +490,10 @@ coding, Herkunft im Kopf, CC BY 4.0).
 
 ### Phases reached
 
-commit bis zum Checkpoint „publish“: Recherche, Plan und Musterseite bestätigt; ganze App fachlich und als Lernende
-geprüft, Selbsteinschätzung drin, Vorschau-PR offen. Veröffentlichen, Merge und Eintrag macht der Orchestrator, nicht
-diese Sitzung (Auftrag).
+commit; Recherche, Plan, Musterseite und „publish“ bestätigt. Ganze App fachlich und als Lernende geprüft,
+Selbsteinschätzung drin. Der Orchestrator hat PR #1 gemerged (71fd2c7), die App ist online unter
+http://lernapps.net/informatik-html-css/. Katalogeintrag macht der Orchestrator (Auftrag); der Plan geht per PR von
+`increment/plan` nach `main`, nicht per Push.
 
 ### Creator turns after the plan
 
