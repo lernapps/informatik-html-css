@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: informatik-html-css, first version
@@ -46,6 +46,9 @@ lernapps/apps#504 (Epic lernapps/apps#509); Schreiben und Ausführen in der Werk
   und sind hier übernommen. app-templates 0.31.0.
 - Geschichte und Musterseite vom Orchestrator bestätigt: Schulfest-Seite der 9b; Musterseite
   `webseite/attribute-und-links`. Preise aus #494: Waffel 2,50 €, Saft 1,50 €, Kuchen 2,00 €, Los 1,50 €.
+- Kein `scope`: keine `open-task`, kein eigenes Material eines Auftraggebers; der Tutor folgt den Seiten.
+- `GeteilteAnsicht` rendert mit eigenem Parser: Die Seite wird auf dem Server vorgerendert, der erste Render muss
+  gleich sein, `DOMParser` gibt es dort nicht. Fehlerbeispiele so gewählt, dass Parser und Browser gleich raten.
 
 
 ## Notes
@@ -406,12 +409,12 @@ coding, Herkunft im Kopf, CC BY 4.0).
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite webseite/attribute-und-links: GeteilteAnsicht (Komponente, Test, nojs), Bilder (Piktogramme aus coding), Chat, 4–5 Übungen mit eigenen Hinweisen, Challenge schulfest-links mit scripts/challenges.mjs (Lösung, abgeleitete falsche Lösungen, Link); zeigt das Muster aller Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

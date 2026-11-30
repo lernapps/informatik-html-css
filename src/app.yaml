@@ -1,10 +1,35 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: informatik/sprachen-automaten
+title:
+  de: "Sprachen für den Computer: HTML und CSS"
+  en: "Languages for computers: HTML and CSS"
+intro:
+  de: >-
+    Die Klasse 9b baut die Webseite für das Schulfest. Du lernst, dass Computersprachen feste Schreibregeln (Syntax)
+    und eine Bedeutung (Semantik) haben, findest Fehler im Quelltext und baust eine Seite mit HTML und CSS. Schreiben
+    und ausprobieren kannst du in der Programmierwerkstatt. Für die Klassen 9 und 10.
+  en: >-
+    Class 9b builds the web page for the school fair. You learn that computer languages have fixed rules for writing
+    (syntax) and a meaning (semantics), find mistakes in source code and build a page with HTML and CSS. You can write
+    and try it out in the programming workshop. For years 9 and 10.
+languages: [de, en]
+chapters: [webseite]
+tasks: { start: first }
+sources:
+  - title:
+      de: "Gesellschaft für Informatik: Bildungsstandards Informatik für die Sekundarstufe I (2025)"
+      en: "German Informatics Society: educational standards for computing, lower secondary (2025, German)"
+    url: https://www.mnu.de/images/fachbereiche/Informatik/Bildungsstandards_Sek_I_2025__pdf-A_.pdf
+  - title:
+      de: HTML Living Standard (WHATWG)
+      en: HTML Living Standard (WHATWG)
+    url: https://html.spec.whatwg.org/multipage/
+  - title:
+      de: CSS Syntax Module Level 3 (W3C)
+      en: CSS Syntax Module Level 3 (W3C)
+    url: https://www.w3.org/TR/css-syntax-3/
+  - title:
+      de: Selectors Level 4 (W3C)
+      en: Selectors Level 4 (W3C)
+    url: https://www.w3.org/TR/selectors-4/

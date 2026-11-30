@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "id": "schulfest-links",
+  "title": {
+    "de": "Link und Bild für das Schulfest",
+    "en": "A link and a picture for the school fair"
+  },
+  "task": {
+    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. Im ersten Listenpunkt steht vor „Waffel“ das Bild waffel.svg, mit einem Alternativtext für alle, die das Bild nicht sehen. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
+    "en": "Add two things to the school fair page. 1. In the first list item, the picture waffel.svg comes before “Waffel”, with an alt text for everyone who cannot see the picture. 2. In the last paragraph, the word “Bücherflohmarkt” becomes a link to the page flohmarkt.html."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li>Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der Bücherflohmarkt.</p>\n",
+      "css": "",
+      "bearbeiten": "html",
+      "erwartet": [
+        {
+          "selektor": "ul li:nth-child(1) img",
+          "attribut": {
+            "src": "waffel.svg"
+          },
+          "meldung": {
+            "de": "Im ersten Listenpunkt fehlt das Bild <img> mit src=\"waffel.svg\".",
+            "en": "The picture <img> with src=\"waffel.svg\" is missing in the first list item."
+          }
+        },
+        {
+          "selektor": "img",
+          "attribut": {
+            "alt": "*"
+          },
+          "meldung": {
+            "de": "Das Bild braucht das Attribut alt mit einem Text, der sagt, was zu sehen ist.",
+            "en": "The picture needs the attribute alt with a text that says what can be seen."
+          }
+        },
+        {
+          "selektor": "img",
+          "anzahl": 1,
+          "meldung": {
+            "de": "Es soll genau ein Bild auf der Seite sein.",
+            "en": "There should be exactly one picture on the page."
+          }
+        },
+        {
+          "selektor": "ul li",
+          "anzahl": 2,
+          "text": "*",
+          "meldung": {
+            "de": "Die Liste soll ihre zwei Punkte mit Text behalten.",
+            "en": "The list should keep its two items with text."
+          }
+        },
+        {
+          "selektor": "p a",
+          "attribut": {
+            "href": "flohmarkt.html"
+          },
+          "meldung": {
+            "de": "Im Absatz soll ein Link <a> mit href=\"flohmarkt.html\" stehen.",
+            "en": "The paragraph should have a link <a> with href=\"flohmarkt.html\"."
+          }
+        },
+        {
+          "selektor": "p a",
+          "text": "Bücherflohmarkt",
+          "meldung": {
+            "de": "Der Linktext ist das, worauf man klickt: nur das Wort „Bücherflohmarkt“ steht zwischen <a …> und </a>.",
+            "en": "The link text is what you click: only the word “Bücherflohmarkt” goes between <a …> and </a>."
+          }
+        },
+        {
+          "selektor": "a",
+          "anzahl": 1,
+          "meldung": {
+            "de": "Es soll genau ein Link auf der Seite sein.",
+            "en": "There should be exactly one link on the page."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["img", "a", "li", "p"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Ein Attribut steht im Start-Tag, mit = und dem Wert in Anführungszeichen: <img src=\"…\" alt=\"…\">.",
+      "en": "An attribute goes in the opening tag, with = and the value in quotation marks: <img src=\"…\" alt=\"…\">."
+    },
+    {
+      "de": "<img> ist ein leeres Element: Es hat kein End-Tag. Der Linktext steht zwischen <a href=\"…\"> und </a>.",
+      "en": "<img> is a void element: it has no closing tag. The link text goes between <a href=\"…\"> and </a>."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/attribute-und-links/",
+      "en": "/informatik-html-css/en/webseite/attribute-und-links/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Attribute und Links“",
+      "en": "Back to the page “Attributes and links”"
+    }
+  }
+}
