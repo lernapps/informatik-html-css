@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gestalten mit CSS
+  en: Styling with CSS
+description:
+  de: "CSS ist eine zweite Sprache: Ihre Regeln legen fest, wie die Elemente einer HTML-Seite aussehen."
+  en: "CSS is a second language: its rules set how the elements of an HTML page look."
+competencies: [css]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Preise sollen auffallen
+      en: The prices should stand out
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ali:** Die Preise gehen in dem ganzen Text unter. Ben hatte sie zu Überschriften gemacht, das war auch nichts.
+
+            **Selin:** Für das Aussehen gibt es eine eigene Sprache: CSS. Das HTML bleibt, wie es ist.
+          en: |
+            **Ali:** The prices get lost in all the text. Ben made them into headings, and that was no good either.
+
+            **Selin:** There is a language of its own for the look: CSS. The HTML stays as it is.
+      - type: text
+        text:
+          de: >-
+            Hier lernst du, das Aussehen einer Seite mit CSS festzulegen. Du kennst schon die Elemente einer Seite und
+            das Attribut class. Rate zuerst, was diese eine CSS-Regel ändert:
+          en: >-
+            Here you learn to set the look of a page with CSS. You already know the elements of a page and the
+            attribute class. Guess first what this one CSS rule changes:
+      - type: multiple-choice
+        id: was-wird-blau
+        text:
+          de: Welche Teile der Seite werden dunkelblau?
+          en: Which parts of the page turn dark blue?
+        material:
+          - type: code
+            language: html
+            code: |
+              <h1>Schulfest der 9b</h1>
+              <p>Samstag, 14 bis 18 Uhr</p>
+              <ul>
+                <li>Waffel 2,50 €</li>
+              </ul>
+              <p>Bücherflohmarkt um 16 Uhr</p>
+            caption:
+              de: Das HTML der Seite
+              en: The HTML of the page
+          - type: code
+            language: css
+            code: |
+              p {
+                color: navy;
+              }
+            caption:
+              de: Die CSS-Regel
+              en: The CSS rule
+        options:
+          - text:
+              de: „Samstag, 14 bis 18 Uhr“
+              en: “Samstag, 14 bis 18 Uhr”
+            correct: true
+            info:
+              de: Das ist ein Absatz p.
+              en: That is a paragraph p.
+          - text: { de: „Bücherflohmarkt um 16 Uhr“, en: “Bücherflohmarkt um 16 Uhr” }
+            correct: true
+            info:
+              de: Auch das ist ein Absatz p. Die Regel gilt für jeden.
+              en: That is a paragraph p too. The rule applies to every one.
+          - text: { de: „Schulfest der 9b“, en: “Schulfest der 9b” }
+            correct: false
+            info:
+              de: Das ist eine Überschrift h1, kein p.
+              en: That is a heading h1, not a p.
+          - text:
+              de: „Waffel 2,50 €“
+              en: “Waffel 2,50 €”
+            correct: false
+            info:
+              de: Das ist ein Listenpunkt li, kein p.
+              en: That is a list item li, not a p.
+        explanation:
+          de: Der Selektor p findet alle Absätze, und nur sie.
+          en: The selector p finds all paragraphs, and only them.
+  - type: section
+    id: erklaerung
+    title:
+      de: So ist eine CSS-Regel gebaut
+      en: How a CSS rule is built
+    blocks:
+      - type: code
+        language: css
+        code: |
+          .preis {
+            font-weight: bold;
+            background-color: yellow;
+          }
+        caption:
+          de: "Eine Regel: der Selektor .preis, dann in geschweiften Klammern zwei Deklarationen"
+          en: "A rule: the selector .preis, then two declarations in curly brackets"
+      - type: definition
+        term:
+          de: CSS-Regel
+          en: CSS rule
+        explanation:
+          de: >-
+            Ein Selektor, der Elemente auswählt, und in geschweiften Klammern Deklarationen. Jede Deklaration ist eine
+            CSS-Eigenschaft, ein Doppelpunkt, ein Wert und ein Semikolon, zum Beispiel color: navy;
+          en: >-
+            A selector that chooses elements, and declarations in curly brackets. Each declaration is a property, a
+            colon, a value and a semicolon, for example color: navy;
+      - type: text
+        text:
+          de: >-
+            Ein **Elementselektor** wie p wählt alle Elemente dieser Art. Ein **Klassenselektor** beginnt mit einem Punkt:
+            .preis wählt alle Elemente mit class="preis", egal welches Element sie sind. li strong wählt strong, das in
+            einem li steckt. Stehen zwei Regeln für dasselbe da, gilt die spätere. CSS ist eine
+            **Stylesheet-Sprache**: Sie legt nur das Aussehen fest, nicht den Inhalt.
+          en: >-
+            A **type selector** like p chooses all elements of that kind. A **class selector** starts with a dot: .preis
+            chooses all elements with class="preis", whatever element they are. li strong chooses strong that sits inside
+            an li. If two rules say something about the same thing, the later one wins. CSS is a **style sheet
+            language**: it only sets the look, not the content.
+  - type: section
+    id: beispiel
+    title:
+      de: Die gestaltete Schulfest-Seite
+      en: The styled school fair page
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Selin gestaltet die Seite. In Zeile 3 ihres CSS fehlt ein Semikolon. Dann liest der Browser color: navy
+            text-align: center als eine einzige Deklaration mit einem ungültigen Wert und überspringt sie ganz, ohne
+            Meldung. Darum ist die Überschrift weder blau noch zentriert.
+          en: >-
+            Selin styles the page. A semicolon is missing in line 3 of her CSS. The browser then reads color: navy
+            text-align: center as one single declaration with an invalid value and skips it completely, without a
+            message. That is why the heading is neither blue nor centred.
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <h1>Schulfest der 9b</h1>
+            <ul>
+              <li>Waffel
+                <span class="preis">2,50 €</span></li>
+              <li>Saft
+                <span class="preis">1,50 €</span></li>
+            </ul>
+          css: |
+            h1 {
+              font-size: 28px;
+              color: navy
+              text-align: center;
+            }
+            .preis {
+              font-weight: bold;
+              background-color: yellow;
+            }
+          markiertCss: 3
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Quelltext (CSS), en: Source code (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: >-
+            Links das HTML (Überschrift und eine Liste mit zwei Preisen, jeder in einem span mit class „preis“) und das
+            CSS: eine Regel für h1 mit font-size 28px, color navy ohne Semikolon in Zeile 3 (markiert) und text-align
+            center, dann eine Regel für .preis mit fett und gelbem Hintergrund. Rechts die Seite: die Überschrift 28px
+            groß, aber schwarz und links, die Preise fett auf Gelb.
+          en: >-
+            On the left the HTML (a heading and a list with two prices, each in a span with class “preis”) and the CSS:
+            a rule for h1 with font-size 28px, color navy without a semicolon in line 3 (marked) and text-align center,
+            then a rule for .preis with bold and a yellow background. On the right the page: the heading 28px big, but
+            black and on the left, the prices bold on yellow.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: selektor-trifft
+        text:
+          de: Was wählt welcher Selektor aus?
+          en: What does each selector choose?
+        pairs:
+          - left: { de: "`h1`", en: "`h1`" }
+            right:
+              de: jede Überschrift h1
+              en: every heading h1
+          - left: { de: "`.preis`", en: "`.preis`" }
+            right:
+              de: alles mit class="preis"
+              en: all with class="preis"
+          - left: { de: "`li strong`", en: "`li strong`" }
+            right:
+              de: strong in einem li
+              en: strong inside an li
+        distractors:
+          - de: alle Listenpunkte li
+            en: all list items li
+        hint:
+          de: Ein Punkt vorne heißt Klasse. Zwei Wörter mit Leerzeichen heißen „das zweite im ersten“.
+          en: A dot in front means class. Two words with a space mean “the second inside the first”.
+        explanation:
+          de: Element, Klasse und Nachfahre sind die drei Arten von Selektoren, die du hier brauchst.
+          en: Type, class and descendant are the three kinds of selector you need here.
+      - type: single-choice
+        id: semikolon-vorhersage
+        text:
+          de: Was zeigt der Browser bei dieser Regel?
+          en: What does the browser show with this rule?
+        material:
+          - type: code
+            language: plaintext
+            code: |
+              1  h1 {
+              2    color: red
+              3    background-color: yellow;
+              4    font-size: 40px;
+              5  }
+            caption:
+              de: Eine Regel mit fünf Zeilen
+              en: A rule with five lines
+        options:
+          - text:
+              de: Nur die Größe 40px gilt.
+              en: Only the size 40px applies.
+            correct: true
+            info:
+              de: Zeile 2 und 3 werden eine ungültige Deklaration und fallen weg. Zeile 4 gilt.
+              en: Lines 2 and 3 become one invalid declaration and drop out. Line 4 applies.
+          - text:
+              de: Rot, gelb und 40px gelten.
+              en: Red, yellow and 40px apply.
+            correct: false
+            info:
+              de: Ohne Semikolon nach red läuft die Deklaration bis zum nächsten Semikolon weiter.
+              en: Without a semicolon after red the declaration runs on to the next semicolon.
+          - text:
+              de: Nur Rot fehlt, gelb und 40px gelten.
+              en: Only red is missing, yellow and 40px apply.
+            correct: false
+            info:
+              de: Auch background-color steckt in der kaputten Deklaration. Sie fällt mit weg.
+              en: background-color is part of the broken declaration too. It drops out as well.
+          - text:
+              de: Die ganze Regel gilt nicht.
+              en: The whole rule does not apply.
+            correct: false
+            info:
+              de: Der Browser überspringt nur die kaputte Deklaration, nicht die Regel.
+              en: The browser only skips the broken declaration, not the rule.
+        explanation:
+          de: Ein fehlendes Semikolon kostet diese und die nächste Deklaration. Vor der schließenden Klammer darf es fehlen.
+          en: A missing semicolon costs this and the next declaration. Before the closing bracket it may be left out.
+      - type: ordering
+        id: regel-bauen
+        text:
+          de: Bring die Teile in die richtige Reihenfolge, sodass eine Regel für alle Preise entsteht.
+          en: Put the parts in the right order so that they make a rule for all prices.
+        items:
+          - { de: ".preis", en: ".preis" }
+          - { de: "{", en: "{" }
+          - { de: font-weight, en: font-weight }
+          - { de: ":", en: ":" }
+          - { de: bold, en: bold }
+          - { de: ";", en: ";" }
+          - { de: "}", en: "}" }
+        hint:
+          de: Erst wählt der Selektor aus, dann folgt in Klammern, was sich ändert.
+          en: First the selector chooses, then what changes follows in brackets.
+        explanation:
+          de: Selektor, Klammer auf, Eigenschaft, Doppelpunkt, Wert, Semikolon, Klammer zu.
+          en: Selector, opening bracket, property, colon, value, semicolon, closing bracket.
+      - type: true-false
+        id: ohne-punkt
+        text:
+          de: 'Die Regel `preis { color: red; }` färbt alle Elemente mit class="preis" rot.'
+          en: 'The rule `preis { color: red; }` turns all elements with class="preis" red.'
+        answer: false
+        explanation:
+          de: >-
+            Ohne Punkt ist preis ein Elementselektor. Er sucht ein Element namens preis, das es nicht gibt, und findet
+            nichts. Der Browser meldet das nicht.
+          en: >-
+            Without a dot, preis is a type selector. It looks for an element called preis, which does not exist, and
+            finds nothing. The browser does not report this.
+  - type: section
+    id: werkstatt
+    title:
+      de: Selbst gestalten in der Werkstatt
+      en: Style it yourself in the workshop
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das CSS selbst. Das HTML ist schon fertig.
+
+            - [Aufgabe „Die Preise sollen auffallen“ öffnen](https://lernapps.net/coding/app/?c=pVfbbhs3EP2VAZ8sYCVFRgq0G1VAbmiApG0QJTDa2A_c3dklIS65IGcly4YAo9_h5CmP_YS--U_8JcVQF0uynKbt21ocznDOnHNIX4rS-VqSSAeJ0IVIRchVa0oM1K0wkDSEViSCNBkU6aUoUKTihUZ461EHhOCMQQuyLUvJXyIRaEUq3iuExuscAwTlWlNAIGkLcC2JRSJIhsldOhng1fuf30CBHsab-mPUhKADQYmedNXjNY86g-fjcQp8iJvrDH3IldclgRrE00DR2gmazMgWjqyczjvQ2gIu0JLX6AkCagtHhOfUlUZXttODp8ZsOlIyQwuFRnhtZAgIt1efG166vbpOYaw3PZdI62Sls9Sdoa4ULauhtmihQsO5XmlL6CvPC8vsR5nMJ5V3rS26uTPOd3rwAj28w0CQGdQZJTDTCOgZgN42qhEpVwIphJAr5wyUUntoZMVoQamtDgqLHpx4BjCCxcEKZaFtFXFajiRDKKSfQGZaXGPFQ8oZKyzug7QeqZJTjDlzhghur65XCH2KpeZbBTJnij2AZMRhiiBhjsa4GdzBcRAabtszNIHkPIAMoAl06DGTZs6bgqlE84bJpKg2IhFT9EE7G3mdO1vqimPiYiqGajDa8Cyy7ods2FeD0akdNqOxrAPJKoHBY8h0gMH38EH5Yb_hZXU8-mADeoQx3XyxBQ776pgXWjM6tQBDo0cnsizRwDA00i4R-vFURIBOxeg4-e4R3P7x57DPy6Nh3-jNxrEs6YFtg69se93mCu2D9R49uPGNC_-q3LAfuxSJyEMQqRCJyFD6jIXK9ORfE4F-Jj0hifTjpQhocELO82QGIhGBtOFJxNGKVDDp2F82ROM0yHrh4dZoitZWO8bznzS_xeQUlvk7Ubs70vpfCtnk7YnFItnp3GiRCGkvpDIifXwHwpYqGAp2YubuvgJEKshLGxrp0dIhXH5pfXSsB0w5AatzRTGkkvYCLbzRgdA2rZ0Q9uDk5osyUGuCXmQAyDasN_GvRm9w-tWaeZT-A-6egHUUA2bKGQTDBq4J69CDMRrMCWaa1KrQMjr-wDX2gWPyLQO_BUC2msPwLW3mEHLR-aca_Rq7o_uu37nv-P_s8T14qe3mDpkxwOw1bcSTt9bwltFnqFPYNBkxZqctXevXGB_ds9nOvsN-zVN78JtrISzBlyvPjphLKBxtqu-jr44PCDYzMp_sKzaQ9PRtgj3eud-Cjjd8D5jBagAz7YttMe-o-LBWj_dvBYgUVQPIMHc1hi0Fb0n3PtmaB7s91Bh6eJoFSRerfvgunkl_sXPIRnpZedmo1RljOq58tuBHkHMmc-ci_biqt4NqssPuA7Q-S1a4p7Y1JhFG15qCSC85NQb-_HiWiFxhPuFvEeaW5HnX8fgKV3cbGQJxGqVtjF71Fon7fDzuvsMKTRplyxglUEhrQTPpuVvUJaFlitc1egsvdYU25EqWlMIJenoCF20Nz1CHRqPhkVxCPHsKbKVPYLFhPNcD3xpMV0TlcsTXmraQt97MIfMynyAFaLxr0NM8hak0LT6B0nnAc1k3Bg8W4UHfqf2lwZqdOipx7-Lj11OByzfBuu21Jx5xfNRsZ2fI6_Nu4u6k1Yn5AkhjAJdlV8rbq9sTi7NETDXO2OzxfD1w5lvrzYZ2fW2XD3Y96fJjppuH0J9hFvgK7vMf65MdjES7F7xIhJEZ3hX4vfU3f-UTuGgZAH4_3l59_mn9n0CE7Pl4fHt1va7zTOYTILe8EvgJent1Paa5YW3GTmP4J7FYLP4G)
+            - Zum Üben: [Webseite 7: Gestalte die Seite](https://lernapps.net/coding/app/#html-7) und [Webseite 2: Repariere die Farben](https://lernapps.net/coding/app/#html-2)
+          en: |
+            In the programming workshop (a web page of lernapps.net) you write the CSS yourself. The HTML is already finished.
+
+            - [Open the task “The prices should stand out”](https://lernapps.net/coding/en/app/?c=pVfbbhs3EP2VAZ8sYCVFRgq0G1VAbmiApG0QJTDa2A_c3dklIS65IGcly4YAo9_h5CmP_YS--U_8JcVQF0uynKbt21ocznDOnHNIX4rS-VqSSAeJ0IVIRchVa0oM1K0wkDSEViSCNBkU6aUoUKTihUZ461EHhOCMQQuyLUvJXyIRaEUq3iuExuscAwTlWlNAIGkLcC2JRSJIhsldOhng1fuf30CBHsab-mPUhKADQYmedNXjNY86g-fjcQp8iJvrDH3IldclgRrE00DR2gmazMgWjqyczjvQ2gIu0JLX6AkCagtHhOfUlUZXttODp8ZsOlIyQwuFRnhtZAgIt1efG166vbpOYaw3PZdI62Sls9Sdoa4ULauhtmihQsO5XmlL6CvPC8vsR5nMJ5V3rS26uTPOd3rwAj28w0CQGdQZJTDTCOgZgN42qhEpVwIphJAr5wyUUntoZMVoQamtDgqLHpx4BjCCxcEKZaFtFXFajiRDKKSfQGZaXGPFQ8oZKyzug7QeqZJTjDlzhghur65XCH2KpeZbBTJnij2AZMRhiiBhjsa4GdzBcRAabtszNIHkPIAMoAl06DGTZs6bgqlE84bJpKg2IhFT9EE7G3mdO1vqimPiYiqGajDa8Cyy7ods2FeD0akdNqOxrAPJKoHBY8h0gMH38EH5Yb_hZXU8-mADeoQx3XyxBQ776pgXWjM6tQBDo0cnsizRwDA00i4R-vFURIBOxeg4-e4R3P7x57DPy6Nh3-jNxrEs6YFtg69se93mCu2D9R49uPGNC_-q3LAfuxSJyEMQqRCJyFD6jIXK9ORfE4F-Jj0hifTjpQhocELO82QGIhGBtOFJxNGKVDDp2F82ROM0yHrh4dZoitZWO8bznzS_xeQUlvk7Ubs70vpfCtnk7YnFItnp3GiRCGkvpDIifXwHwpYqGAp2YubuvgJEKshLGxrp0dIhXH5pfXSsB0w5AatzRTGkkvYCLbzRgdA2rZ0Q9uDk5osyUGuCXmQAyDasN_GvRm9w-tWaeZT-A-6egHUUA2bKGQTDBq4J69CDMRrMCWaa1KrQMjr-wDX2gWPyLQO_BUC2msPwLW3mEHLR-aca_Rq7o_uu37nv-P_s8T14qe3mDpkxwOw1bcSTt9bwltFnqFPYNBkxZqctXevXGB_ds9nOvsN-zVN78JtrISzBlyvPjphLKBxtqu-jr44PCDYzMp_sKzaQ9PRtgj3eud-Cjjd8D5jBagAz7YttMe-o-LBWj_dvBYgUVQPIMHc1hi0Fb0n3PtmaB7s91Bh6eJoFSRerfvgunkl_sXPIRnpZedmo1RljOq58tuBHkHMmc-ci_biqt4NqssPuA7Q-S1a4p7Y1JhFG15qCSC85NQb-_HiWiFxhPuFvEeaW5HnX8fgKV3cbGQJxGqVtjF71Fon7fDzuvsMKTRplyxglUEhrQTPpuVvUJaFlitc1egsvdYU25EqWlMIJenoCF20Nz1CHRqPhkVxCPHsKbKVPYLFhPNcD3xpMV0TlcsTXmraQt97MIfMynyAFaLxr0NM8hak0LT6B0nnAc1k3Bg8W4UHfqf2lwZqdOipx7-Lj11OByzfBuu21Jx5xfNRsZ2fI6_Nu4u6k1Yn5AkhjAJdlV8rbq9sTi7NETDXO2OzxfD1w5lvrzYZ2fW2XD3Y96fJjppuH0J9hFvgK7vMf65MdjES7F7xIhJEZ3hX4vfU3f-UTuGgZAH4_3l59_mn9n0CE7Pl4fHt1va7zTOYTILe8EvgJent1Paa5YW3GTmP4J7FYLP4G)
+            - For practice: [Web page 7: Style the page](https://lernapps.net/coding/en/app/#html-7) and [Web page 2: Repair the colours](https://lernapps.net/coding/en/app/#html-2)
+      - type: text
+        text:
+          de: |
+            **Frau Berg:** Sehr schön. Und Mias Flohmarkt-Seite soll genauso aussehen.
+
+            **Tom:** Dann schreibe ich dasselbe CSS da noch mal rein, oder?
+          en: |
+            **Frau Berg:** Very nice. And Mia's book sale page should look exactly the same.
+
+            **Tom:** Then I'll just write the same CSS in there again, right?
