@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "schulfest-reparieren",
+  "title": {
+    "de": "Bens Entwurf reparieren",
+    "en": "Repair Ben's draft"
+  },
+  "task": {
+    "de": "Ben hat die Schulfest-Seite angefangen. In seinem HTML stecken genau drei Fehler: zwei Syntaxfehler und ein Verstoß gegen die Hausregel der Werkstatt. Drück „Prüfen“: Die Meldung nennt eine Zeile und den Grund. Repariere einen Fehler nach dem anderen, bis deine Seite aussieht wie das Zielbild.",
+    "en": "Ben has started the school fair page. His HTML has exactly three mistakes: two syntax errors and one break of the workshop rule. Press “Check”: the message names a line and the reason. Repair one mistake after the other until your page looks like the target picture."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<h1>Schulfest der 9b</hl>\n<p>Samstag, 14 bis 18 Uhr</p>\n<ul>\n  <li>Waffel 2,50 €</li>\n  <li>Saft 1,50 €<li>\n  <li>Kuchen 2,00 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der\n  <strong>Bücherflohmarkt.\n</p>\n",
+      "css": "",
+      "bearbeiten": "html",
+      "ziel": {
+        "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<ul>\n  <li>Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n  <li>Kuchen 2,00 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der\n  <strong>Bücherflohmarkt</strong>.\n</p>\n",
+        "css": ""
+      },
+      "erwartet": [
+        {
+          "selektor": "h1",
+          "text": "Schulfest der 9b",
+          "meldung": {
+            "de": "Die Überschrift soll eine <h1> mit dem Text „Schulfest der 9b“ sein.",
+            "en": "The heading should be an <h1> with the text “Schulfest der 9b”."
+          }
+        },
+        {
+          "selektor": "ul li",
+          "anzahl": 3,
+          "text": "*",
+          "meldung": {
+            "de": "Die Liste soll drei Punkte haben: Waffel, Saft und Kuchen.",
+            "en": "The list should have three items: Waffel, Saft and Kuchen."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(4)",
+          "anzahl": 0,
+          "meldung": {
+            "de": "Die Liste soll genau drei Punkte haben, wie im Zielbild.",
+            "en": "The list should have exactly three items, as in the target picture."
+          }
+        },
+        {
+          "selektor": "p strong",
+          "text": "Bücherflohmarkt",
+          "meldung": {
+            "de": "Nur das Wort „Bücherflohmarkt“ soll in <strong> stehen, wie im Zielbild.",
+            "en": "Only the word “Bücherflohmarkt” should be in <strong>, as in the target picture."
+          }
+        },
+        {
+          "selektor": "p",
+          "anzahl": 2,
+          "text": "*",
+          "meldung": {
+            "de": "Die Seite braucht ihre zwei Absätze <p> mit Text.",
+            "en": "The page needs its two paragraphs <p> with text."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["h1", "p", "ul", "li", "strong"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Lies die Meldung genau: Manchmal steckt der Fehler eine Zeile davor.",
+      "en": "Read the message carefully: sometimes the error is one line before."
+    },
+    {
+      "de": "Start-Tag und End-Tag haben denselben Namen. Ein End-Tag hat einen Schrägstrich: </li>.",
+      "en": "The opening tag and the closing tag have the same name. A closing tag has a slash: </li>."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/regeln/syntaxfehler/",
+      "en": "/informatik-html-css/en/regeln/syntaxfehler/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Syntaxfehler finden“",
+      "en": "Back to the page “Finding syntax errors”"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "id": "schulfest-links",
+  "title": {
+    "de": "Link und Bild für das Schulfest",
+    "en": "A link and a picture for the school fair"
+  },
+  "task": {
+    "de": "Ergänze die Schulfest-Seite um zwei Dinge. 1. Direkt unter die Überschrift „Unsere Stände“ kommt ein eigener Absatz mit dem Bild waffel.svg und dem Alternativtext „Eine Waffel“. 2. Im letzten Absatz wird das Wort „Bücherflohmarkt“ ein Link zur Seite flohmarkt.html.",
+    "en": "Add two things to the school fair page (it is in German). 1. Right below the heading “Unsere Stände” goes a paragraph of its own with the picture waffel.svg and the alt text “Eine Waffel” (a waffle). 2. In the last paragraph, the word “Bücherflohmarkt” (book sale) becomes a link to the page flohmarkt.html."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li>Waffel 2,50 €</li>\n  <li>Saft 1,50 €</li>\n</ul>\n<p>Um 16 Uhr beginnt der Bücherflohmarkt.</p>\n",
+      "css": "",
+      "bearbeiten": "html",
+      "erwartet": [
+        {
+          "selektor": "li img",
+          "anzahl": 0,
+          "meldung": {
+            "de": "Das Bild steht in einem eigenen Absatz, nicht in der Liste.",
+            "en": "The picture goes in a paragraph of its own, not in the list."
+          }
+        },
+        {
+          "selektor": "p img",
+          "attribut": {
+            "src": "waffel.svg"
+          },
+          "meldung": {
+            "de": "Unter der Überschrift fehlt ein Absatz <p> mit dem Bild <img> und src=\"waffel.svg\".",
+            "en": "Below the heading, a paragraph <p> with the picture <img> and src=\"waffel.svg\" is missing."
+          }
+        },
+        {
+          "selektor": "img",
+          "attribut": {
+            "alt": "Eine Waffel"
+          },
+          "meldung": {
+            "de": "Das Bild braucht das Attribut alt mit dem Text „Eine Waffel“.",
+            "en": "The picture needs the attribute alt with the text “Eine Waffel”."
+          }
+        },
+        {
+          "selektor": "img",
+          "anzahl": 1,
+          "meldung": {
+            "de": "Es soll genau ein Bild auf der Seite sein.",
+            "en": "There should be exactly one picture on the page."
+          }
+        },
+        {
+          "selektor": "ul li",
+          "anzahl": 2,
+          "text": "*",
+          "meldung": {
+            "de": "Die Liste soll ihre zwei Punkte mit Text behalten.",
+            "en": "The list should keep its two items with text."
+          }
+        },
+        {
+          "selektor": "p a",
+          "text": "Bücherflohmarkt",
+          "meldung": {
+            "de": "Der Linktext ist das, worauf man klickt: nur das Wort „Bücherflohmarkt“ steht zwischen <a …> und </a>.",
+            "en": "The link text is what you click: only the word “Bücherflohmarkt” goes between <a …> and </a>."
+          }
+        },
+        {
+          "selektor": "p a",
+          "attribut": {
+            "href": "flohmarkt.html"
+          },
+          "meldung": {
+            "de": "Im Absatz soll ein Link <a> stehen. Sein Ziel steht im Attribut href: href=\"flohmarkt.html\".",
+            "en": "The paragraph should have a link <a>. Its target goes in the attribute href: href=\"flohmarkt.html\"."
+          }
+        },
+        {
+          "selektor": "a",
+          "anzahl": 1,
+          "meldung": {
+            "de": "Es soll genau ein Link auf der Seite sein.",
+            "en": "There should be exactly one link on the page."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["img", "a", "li", "p"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Ein Attribut steht im Start-Tag, mit = und dem Wert in Anführungszeichen: <img src=\"…\" alt=\"…\">.",
+      "en": "An attribute goes in the opening tag, with = and the value in quotation marks: <img src=\"…\" alt=\"…\">."
+    },
+    {
+      "de": "<img> ist ein leeres Element: Es hat kein End-Tag. Es kann in einem eigenen Absatz stehen: <p><img …></p>.",
+      "en": "<img> is a void element: it has no closing tag. It can stand in a paragraph of its own: <p><img …></p>."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/attribute-und-links/",
+      "en": "/informatik-html-css/en/webseite/attribute-und-links/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Attribute und Links“",
+      "en": "Back to the page “Attributes and links”"
+    }
+  }
+}

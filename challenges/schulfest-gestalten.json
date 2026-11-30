@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "id": "schulfest-gestalten",
+  "title": {
+    "de": "Die Preise sollen auffallen",
+    "en": "The prices should stand out"
+  },
+  "task": {
+    "de": "Das HTML der Schulfest-Seite ist fertig. Schreib CSS: Die Überschrift h1 soll dunkelblau (navy) und zentriert sein (text-align). Alle Preise haben die Klasse „preis“: Sie sollen fett sein (font-weight) und einen gelben Hintergrund haben (background-color). Der Rest bleibt, wie er ist.",
+    "en": "The HTML of the school fair page is finished. Write CSS: the heading h1 should be dark blue (navy) and centred (text-align). All prices have the class “preis”: they should be bold (font-weight) and have a yellow background (background-color). The rest stays as it is."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li>Waffel <span class=\"preis\">2,50 €</span></li>\n  <li>Saft <span class=\"preis\">1,50 €</span></li>\n  <li>Kuchen <span class=\"preis\">2,00 €</span></li>\n  <li>Los <span class=\"preis\">1,50 €</span></li>\n</ul>\n<p>Alle Preise in <span>Euro</span>.</p>\n",
+      "css": "",
+      "bearbeiten": "css",
+      "erwartet": [
+        {
+          "selektor": "h1",
+          "stil": {
+            "color": "navy",
+            "text-align": "center"
+          },
+          "meldung": {
+            "de": "Die Überschrift h1 soll dunkelblau (navy) und zentriert (text-align: center) sein.",
+            "en": "The heading h1 should be dark blue (navy) and centred (text-align: center)."
+          }
+        },
+        {
+          "selektor": "li",
+          "anzahl": 4,
+          "stil": {
+            "font-weight": "normal",
+            "background-color": "transparent"
+          },
+          "meldung": {
+            "de": "Nur die Preise sollen auffallen, nicht die ganzen Listenpunkte. Wähl mit .preis aus, nicht mit li.",
+            "en": "Only the prices should stand out, not the whole list items. Select with .preis, not with li."
+          }
+        },
+        {
+          "selektor": "p",
+          "stil": {
+            "color": "black",
+            "font-weight": "normal",
+            "background-color": "transparent"
+          },
+          "meldung": {
+            "de": "Der Absatz bleibt, wie er ist.",
+            "en": "The paragraph stays as it is."
+          }
+        },
+        {
+          "selektor": "p span",
+          "stil": {
+            "font-weight": "normal",
+            "background-color": "transparent"
+          },
+          "meldung": {
+            "de": "Nur die Preise mit der Klasse „preis“ sollen auffallen, nicht jedes span. Wähl mit .preis aus.",
+            "en": "Only the prices with the class “preis” should stand out, not every span. Select with .preis."
+          }
+        },
+        {
+          "selektor": "span.preis",
+          "anzahl": 4,
+          "stil": {
+            "font-weight": "bold",
+            "background-color": "yellow"
+          },
+          "meldung": {
+            "de": "Alle vier Preise (Klasse „preis“) sollen fett sein und einen gelben Hintergrund haben. Eine Klasse wählst du mit einem Punkt aus: .preis",
+            "en": "All four prices (class “preis”) should be bold and have a yellow background. You select a class with a dot: .preis"
+          }
+        },
+        {
+          "selektor": "h2",
+          "stil": {
+            "color": "black",
+            "text-align": "start"
+          },
+          "meldung": {
+            "de": "Die Überschrift h2 bleibt, wie sie ist. Nur h1 wird dunkelblau und zentriert.",
+            "en": "The heading h2 stays as it is. Only h1 becomes dark blue and centred."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["color", "text-align", "font-weight", "background-color"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Eine CSS-Regel: Selektor, dann in geschweiften Klammern Eigenschaft: Wert; zum Beispiel h1 { color: navy; }",
+      "en": "A CSS rule: selector, then in curly brackets property: value; for example h1 { color: navy; }"
+    },
+    {
+      "de": "Alle Elemente mit class=\"preis\" findet der Selektor .preis (mit Punkt).",
+      "en": "The selector .preis (with a dot) finds all elements with class=\"preis\"."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/css/",
+      "en": "/informatik-html-css/en/webseite/css/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Gestalten mit CSS“",
+      "en": "Back to the page “Styling with CSS”"
+    }
+  }
+}

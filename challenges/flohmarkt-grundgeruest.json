@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "id": "flohmarkt-grundgeruest",
+  "title": {
+    "de": "Die Seite für den Bücherflohmarkt",
+    "en": "The page for the book sale"
+  },
+  "task": {
+    "de": "Mia braucht eine eigene Seite für den Bücherflohmarkt. Schreib das ganze Grundgerüst: <!DOCTYPE html>, darunter <html> mit <head> und <body>. Im Kopfbereich steht der Seitentitel „Bücherflohmarkt der Bibliothek“. Im body stehen die Überschrift „Bücherflohmarkt“, der Absatz „Am Samstag ab 16 Uhr in der Schulbibliothek.“ und eine Liste mit drei Punkten: Krimis, Comics, Sachbücher.",
+    "en": "Mia needs a page of its own for the book sale. Write the whole basic structure: <!DOCTYPE html>, below it <html> with <head> and <body>. The head holds the page title “Bücherflohmarkt der Bibliothek”. The body holds the heading “Bücherflohmarkt”, the paragraph “Am Samstag ab 16 Uhr in der Schulbibliothek.” and a list with three items: Krimis, Comics, Sachbücher."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<!-- Schreib hier die ganze Seite. -->\n",
+      "css": "",
+      "bearbeiten": "html",
+      "dokument": true,
+      "erwartet": [
+        {
+          "selektor": "head title",
+          "text": "Bücherflohmarkt der Bibliothek",
+          "meldung": {
+            "de": "In <head> fehlt <title>Bücherflohmarkt der Bibliothek</title>.",
+            "en": "<title>Bücherflohmarkt der Bibliothek</title> is missing in <head>."
+          }
+        },
+        {
+          "selektor": "body h1",
+          "text": "Bücherflohmarkt",
+          "meldung": {
+            "de": "In <body> fehlt die Überschrift <h1> mit dem Text „Bücherflohmarkt“.",
+            "en": "The heading <h1> with the text “Bücherflohmarkt” is missing in <body>."
+          }
+        },
+        {
+          "selektor": "body p",
+          "text": "Am Samstag ab 16 Uhr in der Schulbibliothek.",
+          "meldung": {
+            "de": "In <body> fehlt der Absatz <p> „Am Samstag ab 16 Uhr in der Schulbibliothek.“",
+            "en": "The paragraph <p> “Am Samstag ab 16 Uhr in der Schulbibliothek.” is missing in <body>."
+          }
+        },
+        {
+          "selektor": "body ul li",
+          "anzahl": 3,
+          "meldung": {
+            "de": "In <body> fehlt eine Liste <ul> mit den drei Punkten <li> Krimis, Comics, Sachbücher.",
+            "en": "A list <ul> with the three items <li> Krimis, Comics, Sachbücher is missing in <body>."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(1)",
+          "text": "Krimis",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(2)",
+          "text": "Comics",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
+          }
+        },
+        {
+          "selektor": "ul li:nth-child(3)",
+          "text": "Sachbücher",
+          "meldung": {
+            "de": "Die Liste hat die Punkte Krimis, Comics, Sachbücher, in dieser Reihenfolge.",
+            "en": "The list has the items Krimis, Comics, Sachbücher, in this order."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["h1", "p", "ul", "li"],
+  "start": null,
+  "limits": {},
+  "tests": [],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "Die Reihenfolge: <!DOCTYPE html>, <html>, darin erst <head>, dann <body>. Am Ende </html>.",
+      "en": "The order: <!DOCTYPE html>, <html>, inside it first <head>, then <body>. At the end </html>."
+    },
+    {
+      "de": "Was man auf der Seite sieht, steht in <body>. Der Seitentitel steht in <head> und erscheint im Reiter des Browsers.",
+      "en": "What you see on the page goes in <body>. The page title goes in <head> and shows in the browser tab."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/grundgeruest/",
+      "en": "/informatik-html-css/en/webseite/grundgeruest/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Das Grundgerüst“",
+      "en": "Back to the page “The basic structure”"
+    }
+  }
+}

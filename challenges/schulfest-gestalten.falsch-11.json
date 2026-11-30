@@ -1,0 +1,5 @@
+{
+  "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Unsere Stände</h2>\n<ul>\n  <li>Waffel <span class=\"preis\">2,50 €</span></li>\n  <li>Saft <span class=\"preis\">1,50 €</span></li>\n  <li>Kuchen <span class=\"preis\">2,00 €</span></li>\n  <li>Los <span class=\"preis\">1,50 €</span></li>\n</ul>\n<p>Alle Preise in <span>Euro</span>.</p>\n",
+  "css": "span {\n  font-weight: bold;\n  background-color: yellow;\n}\n\nh1 {\n  color: navy;\n  text-align: center;\n}\n",
+  "meldung": "nicht jedes span"
+}

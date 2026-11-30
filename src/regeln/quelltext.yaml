@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Die Klasse 9b und ihr Auftrag: eine Webseite für das Schulfest. Dazu kurz: Was ist ein Quelltext?"
+  en: "Class 9b and their task: a web page for the school fair. And briefly: what is source code?"
+recap: informatik/textbasierte-programmierung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Klasse 9b baut eine Webseite
+      en: Class 9b builds a web page
+    blocks:
+      - type: labelled-figure
+        image: images/klasse-9b.svg
+        alt:
+          de: "Acht Personen vor Bücherregalen: eine Lehrerin und sieben Jugendliche. Rechts steht ein Holzkasten mit Karteikarten auf dem Tisch."
+          en: "Eight people in front of bookshelves: a teacher and seven teenagers. On the right, a wooden box with index cards stands on the table."
+        caption:
+          de: Die Klasse 9b mit Frau Berg. Die Zahlen gehören zu den Namen darunter.
+          en: Class 9b with Frau Berg. The numbers go with the names below.
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC-BY-4.0
+        labels:
+          - { x: 8, y: 22, text: { de: Frau Berg, en: Frau Berg } }
+          - { x: 19, y: 27, text: { de: Jona, en: Jona } }
+          - { x: 29, y: 27, text: { de: Selin, en: Selin } }
+          - { x: 39, y: 27, text: { de: Mia, en: Mia } }
+          - { x: 50, y: 27, text: { de: Tom, en: Tom } }
+          - { x: 60, y: 27, text: { de: Ben, en: Ben } }
+          - { x: 67, y: 33, text: { de: Ali, en: Ali } }
+          - { x: 88, y: 27, text: { de: Lea, en: Lea } }
+      - type: text
+        text:
+          de: |
+            Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt. Frau Berg ist ihre Klassenlehrerin und unterrichtet Informatik. Am Samstag ist Schulfest. Die 9b macht die Kasse, und vorher baut sie die Webseite für das Fest.
+
+            **Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek. Mia, du kümmerst dich um den Flohmarkt.
+
+            **Selin:** Ich kümmere mich darum, dass alles fertig wird.
+
+            **Ben:** Und ich schreibe schon mal den ersten Entwurf!
+          en: |
+            This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea are 14 years old. Frau Berg is their class teacher and teaches computing. The school fair is on Saturday. Class 9b runs the till, and before that they build the web page for the fair.
+
+            **Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale. Mia, you look after the book sale.
+
+            **Selin:** I'll make sure everything gets finished.
+
+            **Ben:** And I'll write the first draft right away!
+  - type: section
+    id: wiederholung
+    title:
+      de: Ein Quelltext ist Text für ein Programm
+      en: Source code is text for a program
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Textbasierte Programmierung: Kannst du schon einen Algorithmus in einer textbasierten Programmiersprache als Programm schreiben und
+            ausführen? Das brauchst du hier. Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm
+            liest ihn Zeichen für Zeichen und führt genau aus, was dasteht. Es rät nicht, was du gemeint hast.
+          en: >-
+            Text-based programming: can you already write an algorithm as a program in a text-based programming language and run it? You need
+            that here. A program that you write as text is called **source code**. Another program reads it character by
+            character and does exactly what it says. It does not guess what you meant.
+      - type: code
+        language: python
+        code: |
+          preis = 2.50
+          anzahl = 4
+          print(preis * anzahl)
+        caption:
+          de: "Ein kurzer Quelltext in Python: Er rechnet aus, was vier Waffeln kosten, und gibt 10.0 aus."
+          en: "A short piece of source code in Python: it works out what four waffles cost and prints 10.0."
+      - type: text
+        text:
+          de: >-
+            Auch eine Webseite hat einen Quelltext. Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie
+            beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Das Aussehen kommt später mit **CSS**
+            dazu. Ein Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.
+          en: >-
+            A web page has source code too. It is written in **HTML**, a **markup language**: it describes what is on the
+            page and is not a programming language. The look comes later with **CSS**. A browser, the program you use to
+            look at web pages, reads the source code and shows the page.

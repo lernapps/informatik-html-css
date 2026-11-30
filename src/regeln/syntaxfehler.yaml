@@ -1,0 +1,284 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Syntaxfehler finden
+  en: Finding syntax errors
+description:
+  de: "Eine Fehlermeldung nennt Zeile und Grund. Du lernst, sie zu deuten, und reparierst Bens Entwurf Fehler für Fehler."
+  en: "An error message names a line and a reason. You learn to read it and repair Ben's draft one mistake at a time."
+competencies: [syntaxfehler-finden]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Werkstatt meckert
+      en: The workshop complains
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Jona:** Die Werkstatt meldet zum letzten Absatz von Bens Entwurf das hier.
+
+            **Ben:** Aber Zeile 10 ist doch nur das End-Tag vom Absatz!
+          en: |
+            **Jona:** The workshop reports this about the last paragraph of Ben's draft.
+
+            **Ben:** But line 10 is just the closing tag of the paragraph!
+      - type: code
+        language: plaintext
+        code: "HTML, Zeile 10: </p> kommt zu früh. Erst muss\n<strong> aus Zeile 9 mit </strong> geschlossen\nwerden."
+        caption:
+          de: Die Meldung der Programmierwerkstatt
+          en: "The message of the programming workshop (in English: line 10: the closing tag of p comes too early; first strong from line 9 must be closed.)"
+      - type: text
+        text:
+          de: >-
+            Hier lernst du, Syntaxfehler (Fehler in den Schreib- und Bauregeln) zu finden, Fehlermeldungen zu deuten und
+            die Fehler zu beheben. Rate zuerst, wo der Fehler wirklich steckt:
+          en: >-
+            Here you learn to find syntax errors (mistakes in the rules for writing and building), to read error
+            messages and to fix the mistakes. Guess first where the mistake really is:
+      - type: single-choice
+        id: wo-steckt-der-fehler
+        text:
+          de: Die Meldung nennt Zeile 10. In welcher Zeile muss Ben etwas ändern?
+          en: The message names line 10. In which line must Ben change something?
+        material:
+          - type: code
+            language: plaintext
+            code: |
+              8  <p>Um 16 Uhr beginnt der
+              9    <strong>Bücherflohmarkt.
+              10 </p>
+            caption:
+              de: Der letzte Absatz von Bens Entwurf mit Zeilennummern
+              en: The last paragraph of Ben's draft with line numbers
+        options:
+          - text: { de: Zeile 8, en: Line 8 }
+            correct: false
+            info:
+              de: Hier beginnt der Absatz. Das ist richtig.
+              en: This is where the paragraph starts. That is right.
+          - text: { de: Zeile 9, en: Line 9 }
+            correct: true
+            info:
+              de: "Hier öffnet Ben `<strong>`, schließt es aber nie. Hinter „Bücherflohmarkt“ fehlt `</strong>`."
+              en: "Here Ben opens `<strong>` but never closes it. `</strong>` is missing after “Bücherflohmarkt”."
+          - text: { de: Zeile 10, en: Line 10 }
+            correct: false
+            info:
+              de: Das End-Tag des Absatzes ist richtig. Hier merkt das Programm nur, dass strong noch offen ist.
+              en: The closing tag of the paragraph is right. This is just where the program notices that strong is still open.
+        explanation:
+          de: >-
+            Ein Programm bemerkt einen Fehler oft erst später, wenn etwas nicht mehr passt. Darum steckt er oft in der
+            gemeldeten Zeile oder davor.
+          en: >-
+            A program often notices a mistake only later, when something no longer fits. So it is often in the line
+            named or before it.
+  - type: section
+    id: erklaerung
+    title:
+      de: So liest du eine Fehlermeldung
+      en: How to read an error message
+    blocks:
+      - type: definition
+        term:
+          de: Fehlermeldung
+          en: error message
+        explanation:
+          de: Ein Text, den ein Programm bei einem Fehler ausgibt. Er nennt die Zeile, in der es den Fehler bemerkt, und einen Grund.
+          en: A text that a program gives out when there is a mistake. It names the line where it notices the mistake, and a reason.
+      - type: text
+        text:
+          de: >-
+            Behebe immer einen Fehler nach dem anderen, und prüf danach neu: Ein Fehler kann weitere Meldungen nach sich
+            ziehen, die mit ihm verschwinden. Ist eine Meldung weg, kann die nächste kommen.
+          en: >-
+            Always fix one mistake after the other, and check again afterwards: one mistake can cause more messages
+            that disappear with it. When a message is gone, the next one may come.
+      - type: note
+        title:
+          de: Der Browser verzeiht, die Werkstatt nicht
+          en: The browser forgives, the workshop does not
+        blocks:
+          - type: text
+            text:
+              de: >-
+                Ein Browser zeigt eine Seite auch mit vielen Syntaxfehlern. Er repariert sie nach festen Regeln, oft
+                anders, als du willst. Die Programmierwerkstatt meldet sie dir. Sie ist sogar strenger als HTML: Ihre
+                Hausregel verlangt, dass du jedes Element mit End-Tag auch schließt, auch p und li.
+              en: >-
+                A browser shows a page even with many syntax errors. It repairs them by fixed rules, often not the way
+                you want. The programming workshop reports them to you. It is even stricter than HTML: its workshop rule
+                asks you to close every element that has a closing tag, including p and li.
+  - type: section
+    id: beispiel
+    title:
+      de: Bens ganzer Entwurf
+      en: Ben's whole draft
+    blocks:
+      - type: text
+        text:
+          de: >-
+            Bens Entwurf hat drei Fehler: zwei Syntaxfehler und einen Verstoß gegen die Hausregel. Sieh dir an, was der
+            Browser daraus macht. Die markierte Zeile ist schuld daran, dass fast alles groß und fett ist.
+          en: >-
+            Ben's draft has three mistakes: two syntax errors and one break of the workshop rule. Look at what the
+            browser makes of it. The marked line is to blame for almost everything being big and bold.
+      - type: vue-component
+        component: GeteilteAnsicht
+        props:
+          html: |
+            <h1>Schulfest der 9b</hl>
+            <p>Samstag, 14 bis 18 Uhr</p>
+            <ul>
+              <li>Waffel 2,50 €</li>
+              <li>Saft 1,50 €<li>
+              <li>Kuchen 2,00 €</li>
+            </ul>
+            <p>Um 16 Uhr beginnt der
+              <strong>Bücherflohmarkt.
+            </p>
+          markiert: 1
+          words:
+            html: { de: Quelltext (HTML), en: Source code (HTML) }
+            css: { de: Quelltext (CSS), en: Source code (CSS) }
+            seite: { de: So zeigt der Browser die Seite, en: How the browser shows the page }
+            ohneTitel: { de: (ohne Titel), en: (no title) }
+            bild: { de: Bild, en: Picture }
+            markiert: { de: markierte Zeile, en: marked line }
+        nojs:
+          de: >-
+            Links Bens Quelltext in zehn Zeilen. Zeile 1 ist markiert: Die Überschrift beginnt mit h1, das End-Tag heißt
+            aber /hl, mit l statt 1. In Zeile 5 endet der Listenpunkt mit li statt /li, in Zeile 9 fehlt das End-Tag von strong (gemeldet in Zeile 10). Rechts die
+            Seite: Weil h1 nie geschlossen wird, ist fast alles groß und fett, auch die Liste und die Absätze.
+          en: >-
+            On the left Ben's source code in ten lines. Line 1 is marked: the heading starts with h1, but the closing tag says /hl, with l instead of 1.
+            In line 5 the list item ends with li instead of /li, in line 9 the closing tag of strong is missing (reported in line 10). On the
+            right the page: because h1 is never closed, almost everything is big and bold, including the list and the
+            paragraphs.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: meldung-reparatur
+        text:
+          de: Welche Reparatur passt zu welcher Meldung der Werkstatt?
+          en: Which repair fits which message from the workshop?
+        pairs:
+          - left:
+              de: "Zeile 1: Das Tag `<hl>` kennt diese Werkstatt nicht. Ein Tippfehler?"
+              en: "Line 1: this workshop does not know the tag `<hl>`. A typo?"
+            right:
+              de: "`</hl>` durch `</h1>` ersetzen"
+              en: "replace `</hl>` with `</h1>`"
+          - left:
+              de: "Zeile 10: `</p>` kommt zu früh. Erst muss `<strong>` aus Zeile 9 mit `</strong>` geschlossen werden."
+              en: "Line 10: `</p>` comes too early. First `<strong>` from line 9 must be closed with `</strong>`."
+            right:
+              de: "`</strong>` vor `</p>` setzen"
+              en: "put `</strong>` before `</p>`"
+          - left:
+              de: "Zeile 5: Ein Listenpunkt `<li>` steht nur direkt in einer Liste `<ul>` oder `<ol>`."
+              en: "Line 5: a list item `<li>` only stands directly inside a list `<ul>` or `<ol>`."
+            right:
+              de: "in Zeile 5 `</li>` statt `<li>`"
+              en: "`</li>` instead of `<li>` in line 5"
+        hint:
+          de: Jede Meldung nennt ein Tag und was daran nicht stimmt.
+          en: Each message names a tag and what is wrong with it.
+        explanation:
+          de: Die Meldung sagt, was nicht passt. Die Reparatur ändert genau das, nicht mehr.
+          en: The message says what does not fit. The repair changes exactly that, nothing more.
+      - type: ordering
+        id: reparieren-reihenfolge
+        text:
+          de: In welcher Reihenfolge reparierst du einen Quelltext mit mehreren Fehlern?
+          en: In which order do you repair source code with several mistakes?
+        items:
+          - de: Prüfen lassen
+            en: Have it checked
+          - de: die Meldung lesen
+            en: Read the message
+          - de: die Zeile und die davor ansehen
+            en: Look at the line and the one before
+          - de: diesen einen Fehler beheben
+            en: Fix this one mistake
+          - de: erneut prüfen lassen
+            en: Have it checked again
+        hint:
+          de: Erst wissen, wo es klemmt, dann ändern, dann nachsehen.
+          en: First know where it is stuck, then change, then look again.
+        explanation:
+          de: So behebst du einen Fehler nach dem anderen und siehst, ob weitere Meldungen mit ihm verschwinden.
+          en: This way you fix one mistake after the other and see whether more messages disappear with it.
+      - type: true-false
+        id: erste-meldung-weg
+        text:
+          de: Wenn die erste Fehlermeldung verschwunden ist, ist der Quelltext fehlerfrei.
+          en: When the first error message has gone, the source code has no more mistakes.
+        answer: false
+        explanation:
+          de: Ein Programm meldet oft nur den ersten Fehler, den es findet. Nach der Reparatur kann der nächste kommen.
+          en: A program often reports only the first mistake it finds. After the repair the next one may come.
+      - type: single-choice
+        id: warum-zeigt-der-browser
+        text:
+          de: Warum zeigt der Browser Bens Seite überhaupt an, obwohl Fehler darin sind?
+          en: Why does the browser show Ben's page at all, although it has mistakes in it?
+        options:
+          - text:
+              de: Er repariert Fehler nach festen Regeln.
+              en: It repairs mistakes by fixed rules.
+            correct: true
+            info:
+              de: So zeigt er fast immer etwas. Aber das Ergebnis kann ganz anders aussehen, als Ben wollte.
+              en: That way it almost always shows something. But the result can look quite different from what Ben wanted.
+          - text:
+              de: Er hat die Fehler nicht bemerkt.
+              en: It did not notice the mistakes.
+            correct: false
+            info:
+              de: Er bemerkt sie und baut die Seite darum anders. Deshalb ist bei Ben fast alles groß.
+              en: It notices them and so builds the page differently. That is why almost everything is big for Ben.
+          - text:
+              de: In HTML sind solche Fehler erlaubt.
+              en: Such mistakes are allowed in HTML.
+            correct: false
+            info:
+              de: Sie sind Verstöße gegen die Syntax. Browser verzeihen sie nur, damit Seiten überhaupt erscheinen.
+              en: They break the syntax. Browsers only forgive them so that pages appear at all.
+        explanation:
+          de: Dass eine Seite erscheint, heißt nicht, dass ihr Quelltext richtig ist.
+          en: That a page appears does not mean that its source code is right.
+  - type: section
+    id: werkstatt
+    title:
+      de: Selbst reparieren in der Werkstatt
+      en: Repair it yourself in the workshop
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Programmierwerkstatt (einer Webseite von lernapps.net) reparierst du Bens Entwurf selbst. Ein Zielbild zeigt, wie die Seite aussehen soll.
+
+            - [Aufgabe „Bens Entwurf reparieren“ öffnen](https://lernapps.net/coding/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
+            - Zum Üben: [Webseite 1: Repariere das Rezept](https://lernapps.net/coding/app/#html-1)
+          en: |
+            In the programming workshop (a web page of lernapps.net) you repair Ben's draft yourself. A target picture shows what the page should look like.
+
+            - [Open the task “Repair Ben's draft”](https://lernapps.net/coding/en/app/?c=tVbNbtw2EH6VAS_9gbybTdOiFRYGkiZpiiZpEDsNkDSHkTQSCVHkgjPy-gcLGH0Ou73k2EfIzW-yT1KQWq9lx23QQy4LYTkczs8333wnqvahQ1H5LFOmUrniUve2JpadQAsMhgI5lSkxYknlJ6oilasH5BgeOVn2oYZrduRUrl7SAk2AB-S-YKgC1qJWmRLkduwBNApUhmBv--QeGSFA11Adf9wEfnbAZBx18GT_2VNgobIlBw057KEKZOAxaUshh-MlGdg7coKHdfoLelcBGQe_UWDxF39BQw259OQT7DlQQxYqCvCaQsuCIhN4GC4-lC2sT_98ES4-1OTWp2c5PDQEz8hWvWvAkXMS_RK8IWMpPVORg59C76oJvLwsR7Jxm_jAYamhog7QVbFWGRSGoUp-Nmn3zIa0wNIQVMjwxpAtjK0ml3UdisbAgkGoAtEEXGrvLdSx4AtsaAJPDA_FiqZ0iKXYIxAdiKAzLNgS5yBLD5yKBRSCDxzjAu8IikDYgq-T96UPLWu_gNBbmsCLQMywPj37UVPZrk_P82TVETM2BA47YkCwManoLx4GQvZuqIsJ6YlNGIC1UEhGXnRqmBgLR74fUgHrfctgTUvJSDA0JLAwpfSBJhFTSx9sFUElR4sIKy2dVZk6oMDGu4Tq0rvaNNEmHeZqrme7W8il_v9QzKfa7v7u5ovdPexYsMlgdi91aPY9vNJhPl3E4z4aAcyt2X2NdU0W7mbf3oH1H3_Pp9Zsz_awFphdnowOfulLTQ7uZnfGl-bTfvP4qw5m38X3oKDGRJxVFNJlluBds_vg4kOpKdTW6w5DK5N4O4amMlUyq1ypTBWEoYiQclcVOTZkP12D2eeqwfRzFmE-3RzcUo1Vpigs47iIyt-eKCZLrfgQKzOLvEaHonJ1sxYqU90w71vGihxwcVZQ4FIHUwuwt3bggVhN6Iyk-d6nQ4n8cdPl-vQsUdl2mvc1gSasjGuAte9tBUUcm8Hd0ogeUD_4O_vY3_lErVbZtZx6C9aoTKE7Rm1V_s02w6__JaWnhoWGXBKdvuhdKwQaC3I5DB3OIHUzEt3QvGs5WMNymYDGA9pwjRHq-IYHHHm4NfTcid4ptbHVl_e-GuVx55PBjzbCOIUssanpPibTW0O_TpcphQyQwbjbGehGDgsYkHgFrJtYvaULz_uQ6P61Dwk4N68k4MQUjduOQFyE-r-y-9WlLBKDVxE-H3s9H6Fu5Pp_5Ttq0d1PQm1Yc0XAvtQCRgcalvb9gi_eyzHBfDGMURyha31K28ARVQxGOC2vBQZsAi40p2vDuKR7q9W7VZQb3tvCH6r87TDpMdY-UmEakE2f3sUvDKJy11sbzzojrPKT6IA4fr59l6kyrrv4rYadueNblanKdzsLZJboRhuXrDf5PjXESWlcyoaEzxyeoSt1h3ZQMsMsbxTCSFJUeODD5EpOYXVtz5YYqO6tPcqBfUdi4tqNBmmVg-G0ZdMWLqj2w67cBLYX093ZxyaN8yNXpe80K1HFMNn49Ry7qL4eGTcykY2i2St1uHjfsART6hwSgV9rl1-Qi6wm2GxlQGk9X_63YQkCxm5QDRO4f8Mi6gi2yFcPrN5l6sDQUuUD0DJVYJkUZR_sFmhT4wZJa9qduOx2SuZpknpuyiN1OL0M-NYL5G6_s8qUxYKunnvTD4LxuA8bfEfqH6vQ2rgqycitisOyBfGpAAnY69Ozx8YNe2Asydan52q1Wv0D)
+            - For practice: [Web page 1: Repair the recipe](https://lernapps.net/coding/en/app/#html-1)
+      - type: text
+        text:
+          de: |
+            **Ben:** Keine Meldung mehr! Meine Seite läuft.
+
+            **Selin:** Super. Jetzt bauen wir sie richtig auf, mit einem ganzen Grundgerüst.
+          en: |
+            **Ben:** No more messages! My page works.
+
+            **Selin:** Great. Now let's build it properly, with a whole basic structure.

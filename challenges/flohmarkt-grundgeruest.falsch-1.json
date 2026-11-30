@@ -1,0 +1,5 @@
+{
+  "html": "<html lang=\"de\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Bücherflohmarkt der Bibliothek</title>\n  </head>\n  <body>\n    <h1>Bücherflohmarkt</h1>\n    <p>Am Samstag ab 16 Uhr in der Schulbibliothek.</p>\n    <ul>\n      <li>Krimis</li>\n      <li>Comics</li>\n      <li>Sachbücher</li>\n    </ul>\n  </body>\n</html>\n",
+  "css": "",
+  "meldung": "beginnt mit <!DOCTYPE html>"
+}

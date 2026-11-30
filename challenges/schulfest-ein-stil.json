@@ -1,0 +1,157 @@
+{
+  "format": 1,
+  "id": "schulfest-ein-stil",
+  "title": {
+    "de": "Ein Stil für alle Schulfest-Seiten",
+    "en": "One style for all school fair pages"
+  },
+  "task": {
+    "de": "Die Schulfest-Seiten sollen alle gleich aussehen. Schreib ein CSS für alle: Jede Überschrift h1 ist grün (green). Alles mit der Klasse „hinweis“ ist fett und gelb hinterlegt (font-weight, background-color). Alles andere bleibt, wie es ist. Dein CSS wird auch auf anderen Seiten des Schulfests ausprobiert, die du nicht siehst: Es muss dort genauso passen.",
+    "en": "All school fair pages should look the same. Write one CSS for all of them: every heading h1 is green. Everything with the class “hinweis” is bold with a yellow background (font-weight, background-color). Everything else stays as it is. Your CSS is also tried on other pages of the school fair that you do not see: it must fit there too."
+  },
+  "world": {
+    "type": "html",
+    "version": 1,
+    "config": {
+      "html": "<h1>Schulfest der 9b</h1>\n<p>Samstag, 14 bis 18 Uhr</p>\n<h2>Programm</h2>\n<ul>\n  <li>14 Uhr: Eröffnung</li>\n  <li>15 Uhr: Fußballturnier</li>\n</ul>\n<p class=\"hinweis\">Bringt Kleingeld mit!</p>\n",
+      "css": "",
+      "bearbeiten": "css",
+      "erwartet": [
+        {
+          "selektor": "h1",
+          "stil": {
+            "color": "green"
+          },
+          "meldung": {
+            "de": "Jede Überschrift h1 soll grün (green) sein, auf allen Seiten.",
+            "en": "Every heading h1 should be green, on all pages."
+          }
+        },
+        {
+          "selektor": "p.hinweis",
+          "stil": {
+            "font-weight": "bold",
+            "background-color": "yellow"
+          },
+          "meldung": {
+            "de": "Alles mit der Klasse „hinweis“ soll fett und gelb sein, egal welches Element. Wähl mit .hinweis aus.",
+            "en": "Everything with the class “hinweis” should be bold and yellow, whatever element. Select with .hinweis."
+          }
+        },
+        {
+          "selektor": "ul li",
+          "stil": {
+            "font-weight": "normal",
+            "background-color": "transparent"
+          },
+          "meldung": {
+            "de": "Was nicht die Klasse „hinweis“ hat, bleibt, wie es ist.",
+            "en": "What does not have the class “hinweis” stays as it is."
+          }
+        },
+        {
+          "selektor": "h2",
+          "stil": {
+            "color": "black"
+          },
+          "meldung": {
+            "de": "Die Überschrift h2 bleibt schwarz. Nur h1 wird grün.",
+            "en": "The heading h2 stays black. Only h1 becomes green."
+          }
+        }
+      ]
+    }
+  },
+  "toolbox": ["color", "font-weight", "background-color"],
+  "start": null,
+  "limits": {},
+  "tests": [
+    {
+      "config": {
+        "html": "<h1>Bücherflohmarkt</h1>\n<p>Ab 16 Uhr in der Schulbibliothek.</p>\n<ul>\n  <li>Krimis</li>\n  <li class=\"hinweis\">Jedes Buch 1 €</li>\n</ul>\n",
+        "erwartet": [
+          {
+            "selektor": "li.hinweis",
+            "stil": {
+              "font-weight": "bold",
+              "background-color": "yellow"
+            },
+            "meldung": {
+              "de": "Alles mit der Klasse „hinweis“ soll fett und gelb sein, egal welches Element. Wähl mit .hinweis aus.",
+              "en": "Everything with the class “hinweis” should be bold and yellow, whatever element. Select with .hinweis."
+            }
+          },
+          {
+            "selektor": "p",
+            "stil": {
+              "font-weight": "normal",
+              "background-color": "transparent"
+            },
+            "meldung": {
+              "de": "Was nicht die Klasse „hinweis“ hat, bleibt, wie es ist.",
+              "en": "What does not have the class “hinweis” stays as it is."
+            }
+          },
+          {
+            "selektor": "li:nth-child(1)",
+            "stil": {
+              "font-weight": "normal",
+              "background-color": "transparent"
+            },
+            "meldung": {
+              "de": "Was nicht die Klasse „hinweis“ hat, bleibt, wie es ist.",
+              "en": "What does not have the class “hinweis” stays as it is."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "html": "<h1>Verlosung</h1>\n<h2 class=\"hinweis\">Ziehung um 17:30 Uhr</h2>\n<p>Ein Los kostet 1,50 €.</p>\n",
+        "erwartet": [
+          {
+            "selektor": "h2.hinweis",
+            "stil": {
+              "font-weight": "bold",
+              "background-color": "yellow"
+            },
+            "meldung": {
+              "de": "Alles mit der Klasse „hinweis“ soll fett und gelb sein, egal welches Element. Wähl mit .hinweis aus.",
+              "en": "Everything with the class “hinweis” should be bold and yellow, whatever element. Select with .hinweis."
+            }
+          },
+          {
+            "selektor": "p",
+            "stil": {
+              "font-weight": "normal",
+              "background-color": "transparent"
+            },
+            "meldung": {
+              "de": "Was nicht die Klasse „hinweis“ hat, bleibt, wie es ist.",
+              "en": "What does not have the class “hinweis” stays as it is."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "checks": ["syntax-ok", "dom-passt"],
+  "hints": [
+    {
+      "de": "p.hinweis findet nur Absätze. Auf den anderen Seiten hat auch ein Listenpunkt oder eine Überschrift die Klasse.",
+      "en": "p.hinweis finds paragraphs only. On the other pages a list item or a heading has the class too."
+    }
+  ],
+  "view": "text",
+  "back": {
+    "url": {
+      "de": "/informatik-html-css/webseite/trennen/",
+      "en": "/informatik-html-css/en/webseite/trennen/"
+    },
+    "label": {
+      "de": "Zurück zur Seite „Inhalt und Darstellung trennen“",
+      "en": "Back to the page “Separating content from presentation”"
+    }
+  }
+}
