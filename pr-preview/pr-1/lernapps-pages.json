@@ -3,6 +3,34 @@
   "strand": "informatik/sprachen-automaten",
   "pages": [
     {
+      "path": "regeln/quelltext/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": "informatik/textbasierte-programmierung"
+    },
+    {
+      "path": "regeln/syntax-und-semantik/",
+      "title": {
+        "de": "Syntax und Semantik",
+        "en": "Syntax and semantics"
+      },
+      "competencies": [
+        "syntax-und-semantik"
+      ]
+    },
+    {
+      "path": "regeln/syntaxfehler/",
+      "title": {
+        "de": "Syntaxfehler finden",
+        "en": "Finding syntax errors"
+      },
+      "competencies": [
+        "syntaxfehler-finden"
+      ]
+    },
+    {
       "path": "webseite/attribute-und-links/",
       "title": {
         "de": "Attribute und Links",
