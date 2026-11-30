@@ -49,7 +49,7 @@ Mit Attributen gibst du einem HTML-Element mehr Angaben: wohin ein Link führt u
 
 **Selin:** Das Grundgerüst steht schon. Jetzt brauchen wir Attribute.
 
-Hier lernst du, wie du einem HTML-Element mit einem **Attribut** mehr Angaben gibst: wohin ein Link führt und welches Bild erscheint. Du kennst schon Elemente mit Start-Tag und End-Tag aus dem Grundgerüst. Rate zuerst:
+Hier lernst du, wie ein **Attribut** einem HTML-Element mehr Angaben gibt: wohin ein Link führt, welches Bild erscheint. Rate zuerst:
 
 - Aufgabe `wohin-fuehrt-der-link` (unten)
 
@@ -61,9 +61,9 @@ Element a, im Start-Tag das Attribut href mit dem Wert flohmarkt.html, dazwische
 <a href="flohmarkt.html">Bücherflohmarkt</a>
 ```
 
-- **Attribut**: Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen. Mehrere Attribute trennt ein Leerzeichen.
+- **Attribut**: Eine zusätzliche Angabe zu einem HTML-Element. Es steht im Start-Tag, nie im End-Tag: Name, =, Wert in Anführungszeichen.
 
-Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr im Baustein [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). Der **Linktext** ist das, worauf man klickt. Er soll sagen, wohin es geht.
+Das Element **a** macht einen **Link**. **href** nennt das **Linkziel**: flohmarkt.html ist eine Datei im selben Ordner, eine Adresse mit https:// davor eine Seite irgendwo im Internet (mehr dazu im Thema [Aufbau einer URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) auf lernapps.net). Der **Linktext** ist das, worauf man klickt.
 
 Element img mit den Attributen src und alt, ohne End-Tag:
 
@@ -71,11 +71,11 @@ Element img mit den Attributen src und alt, ohne End-Tag:
 <img src="waffel.svg" alt="Eine Waffel">
 ```
 
-**img** zeigt ein Bild. Es ist ein **leeres Element**: nur ein Start-Tag, kein End-Tag. **src** nennt die Bilddatei. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader vorliest. Er beschreibt, was zu sehen ist, und ist kein Titel.
+**img** zeigt ein Bild. Es ist ein **leeres Element**: Zwischen Tags steht kein Inhalt, darum gibt es nur ein Start-Tag. Das Bild selbst kommt aus der Datei, die **src** nennt, hier waffel.svg im selben Ordner. Mehrere Attribute trennt ein Leerzeichen. **alt** ist der **Alternativtext**: Er ersetzt das Bild für alle, die es nicht sehen, zum Beispiel wenn ein Screenreader (ein Programm, das die Seite vorliest) sie vorliest. Er beschreibt, was zu sehen ist.
 
 ### Die Schulfest-Seite mit Link und Bild
 
-Selins Fassung: der Browser zeigt vor „Waffel 2,50 €“ das Bild und unterstreicht „Bücherflohmarkt“ als Link.:
+Selins Fassung mit Bild (Zeile 6) und Link (Zeile 13):
 
 ```html
 <h1>Schulfest der 9b</h1>
@@ -96,7 +96,7 @@ Selins Fassung: der Browser zeigt vor „Waffel 2,50 €“ das Bild und unterst
 
 **Merke: Hausregel der Werkstatt**
 
-HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer. So findet sie Fehler sicher.
+HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die Programmierwerkstatt verlangt sie immer: Mit Anführungszeichen sieht man genau, wo ein Wert anfängt und aufhört, auch wenn er ein Leerzeichen enthält wie alt="Eine Waffel".
 
 ### Übung
 
@@ -114,7 +114,7 @@ HTML erlaubt einfache Werte ohne Anführungszeichen (href=flohmarkt.html). Die P
 
 In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das HTML selbst und siehst die Seite sofort.
 
-- [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv)
+- [Aufgabe „Link und Bild für das Schulfest“ öffnen](https://lernapps.net/coding/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU)
 - Zum Üben: [Webseite 5: Ein Link](https://lernapps.net/coding/app/#html-5) und [Webseite 6: Ein Bild](https://lernapps.net/coding/app/#html-6)
 
 **Ali:** Link und Waffel sitzen. Aber die Preise gehen in dem ganzen Text unter.
@@ -128,7 +128,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zur Seite flohmarkt.html – Das Ziel steht im Start-Tag hinter href.
   - ✗ Zu einer Seite mit dem Namen „Zum Flohmarkt“ – „Zum Flohmarkt“ ist der Linktext, also das, worauf man klickt. Wohin es geht, steht woanders.
-  - ✗ Nirgendwohin, weil die Adresse nicht mit https beginnt – flohmarkt.html ist eine Datei im selben Ordner wie diese Seite. Dafür braucht man keine ganze Adresse.
+  - ✗ Nirgendwohin, weil die Adresse nicht mit https beginnt – flohmarkt.html liegt im selben Ordner. Dafür braucht man keine ganze Adresse.
 - Lösung: Zur Seite flohmarkt.html
 - Erklärung: href im Start-Tag sagt, wohin der Link führt. Der Linktext zwischen den Tags ist das, worauf man klickt.
 - Link: [../?via=tutor#wohin-fuehrt-der-link](../?via=tutor#wohin-fuehrt-der-link)
@@ -138,33 +138,34 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 - Aufgabe: Welche Angabe macht welches Attribut?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: href – wohin ein Link führt; src – welche Bilddatei erscheint; alt – was das Bild zeigt, als Text
-- Erklärung: href, src und alt stehen im Start-Tag. Der Linktext steht zwischen den Tags.
+- Erklärung: href, src und alt sind Attribute und stehen darum im Start-Tag. Der Linktext ist Inhalt, kein Attribut.
 - Tipp der App: Der Linktext ist kein Attribut. Er steht zwischen Start-Tag und End-Tag.
 - Link: [../?via=tutor#attribut-bedeutung](../?via=tutor#attribut-bedeutung)
 
 ### Aufgabe fehler-im-attribut
 
-- Aufgabe: Die Werkstatt meldet bei Bens Quelltext einen Syntaxfehler. In welcher Zeile steckt er?
+- Aufgabe: Die Werkstatt meldet in Bens Quelltext einen Syntaxfehler, also einen Fehler in den Schreibregeln. In welcher Zeile steckt er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zeile 2 – Diese Zeile ist richtig. img ist ein leeres Element und braucht kein End-Tag.
-  - ✗ Zeile 3 – Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.
-  - ✓ Zeile 4 – Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
-- Lösung: Zeile 4
+  - ✗ Zeile 1 – Das Start-Tag der Liste ist richtig.
+  - ✗ Zeile 2 – Das Start-Tag von img darf in Zeile 3 weitergehen. img braucht kein End-Tag.
+  - ✗ Zeile 4 – Das End-Tag schließt die Liste aus Zeile 1. Das ist richtig.
+  - ✓ Zeile 5 – Hinter flohmarkt.html fehlt das schließende Anführungszeichen.
+- Lösung: Zeile 5
 - Erklärung: Ein Wert steht zwischen zwei Anführungszeichen. Fehlt das zweite, weiß das Programm nicht, wo er endet.
 - Link: [../?via=tutor#fehler-im-attribut](../?via=tutor#fehler-im-attribut)
 
 ### Aufgabe richtiger-link
 
-- Aufgabe: Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welche Zeile macht das?
+- Aufgabe: Mia will, dass das Wort „Bücherflohmarkt“ zur Seite flohmarkt.html führt. Welcher Versuch macht das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zeile 1 – href steht im Start-Tag, der Linktext dazwischen.
-  - ✗ Zeile 2 – Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel.
-  - ✗ Zeile 3 – Ziel und Linktext sind vertauscht. Man klickt auf „flohmarkt.html“ und landet auf einer Seite, die es nicht gibt.
-  - ✗ Zeile 4 – src nennt bei img die Bilddatei. Das Ziel eines Links nennt href.
-- Lösung: Zeile 1
-- Erklärung: Das Linkziel steht in href im Start-Tag, der Linktext zwischen den Tags.
+  - ✓ Versuch 1 – So ist es richtig gebaut.
+  - ✗ Versuch 2 – Ein Attribut steht nie im End-Tag. So hat der Link kein Ziel.
+  - ✗ Versuch 3 – Ziel und Linktext sind vertauscht.
+  - ✗ Versuch 4 – src nennt bei img die Bilddatei. Das Ziel eines Links nennt href.
+- Lösung: Versuch 1
+- Erklärung: Nur Versuch 1 hat das Ziel in href im Start-Tag und das Wort „Bücherflohmarkt“ zum Klicken.
 - Link: [../?via=tutor#richtiger-link](../?via=tutor#richtiger-link)
 
 ### Aufgabe link-bauen
@@ -172,7 +173,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 - Aufgabe: Bring die Teile in die richtige Reihenfolge, sodass ein Link zum Flohmarkt entsteht.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. &lt;a, 2. href="flohmarkt.html", 3. >, 4. Bücherflohmarkt, 5. &lt;/a>
-- Erklärung: Start-Tag mit Attribut, dann der Linktext, dann das End-Tag.
+- Erklärung: Erst das ganze Start-Tag bis zu seinem > (zwischen &lt;a und href steht ein Leerzeichen), dann das Wort zum Klicken, dann das End-Tag.
 - Tipp der App: Das Attribut gehört ins Start-Tag, vor sein >.
 - Link: [../?via=tutor#link-bauen](../?via=tutor#link-bauen)
 
@@ -182,7 +183,7 @@ In der Programmierwerkstatt (einer Webseite von lernapps.net) schreibst du das H
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ `alt="Eine Waffel"` – Kurz, und sagt, was zu sehen ist.
-  - ✓ `alt="Waffel in Herzform"` – Sagt, was zu sehen ist, sogar die Form.
+  - ✓ `alt="Waffel in Herzform"` – Sagt, was zu sehen ist, sogar die Form, und ist trotzdem kurz.
   - ✗ `alt="waffel.svg"` – Der Dateiname steht schon in src. Was das Bild zeigt, erfährt so niemand.
   - ✗ `alt="Bild"` – Dass es ein Bild ist, sagt der Screenreader schon. Was darauf ist, fehlt.
 - Lösung: `alt="Eine Waffel"`; `alt="Waffel in Herzform"`

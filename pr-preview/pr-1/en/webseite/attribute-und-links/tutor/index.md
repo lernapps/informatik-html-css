@@ -49,7 +49,7 @@ With attributes you give an HTML element more details: where a link leads and wh
 
 **Selin:** The basic structure is done. Now we need attributes.
 
-Here you learn how to give an HTML element more details with an **attribute**: where a link leads and which picture appears. You already know elements with an opening tag and a closing tag from the basic structure. Guess first:
+Here you learn how an **attribute** gives an HTML element more details: where a link leads, which picture appears. Guess first:
 
 - Exercise `wohin-fuehrt-der-link` (below)
 
@@ -61,9 +61,9 @@ Element a, in the opening tag the attribute href with the value flohmarkt.html, 
 <a href="flohmarkt.html">Bücherflohmarkt</a>
 ```
 
-- **attribute**: An extra detail for an HTML element. It goes in the opening tag, never in the closing tag: name, =, value in quotation marks. A space separates several attributes.
+- **attribute**: An extra detail for an HTML element. It goes in the opening tag (also called start tag), never in the closing tag (end tag): name, =, value in quotation marks.
 
-The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/)). The **link text** is what you click. It should say where you go.
+The element **a** makes a **link**. **href** names the **link target**: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic [structure of a URL](https://lernapps.net/apps/map/informatik/c/url-aufbau/) on lernapps.net). The **link text** is what you click.
 
 Element img with the attributes src and alt, without a closing tag:
 
@@ -71,11 +71,11 @@ Element img with the attributes src and alt, without a closing tag:
 <img src="waffel.svg" alt="Eine Waffel">
 ```
 
-**img** shows a picture. It is a **void element**: only an opening tag, no closing tag. **src** names the picture file. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for example when a screen reader reads aloud. It describes what can be seen and is not a title.
+**img** shows a picture. It is a **void element**: there is no content between tags, so it has only an opening tag. The picture itself comes from the file that **src** names, here waffel.svg in the same folder. A space separates several attributes. **alt** is the **alt text**: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads the page aloud) reads it. It describes what can be seen.
 
 ### The school fair page with a link and a picture
 
-Selin's version: the browser shows the picture in front of “Waffel 2,50 €” and underlines “Bücherflohmarkt” as a link.:
+Selin's version with the picture (line 6) and the link (line 13):
 
 ```html
 <h1>Schulfest der 9b</h1>
@@ -96,7 +96,7 @@ Selin's version: the browser shows the picture in front of “Waffel 2,50 €”
 
 **Remember: The workshop rule**
 
-HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them. That way it finds mistakes safely.
+HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them: with quotation marks you see exactly where a value starts and ends, even if it holds a space as in alt="A waffle".
 
 ### Practice
 
@@ -114,7 +114,7 @@ HTML allows simple values without quotation marks (href=flohmarkt.html). The pro
 
 In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once.
 
-- [Open the task “A link and a picture for the school fair”](https://lernapps.net/coding/en/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv)
+- [Open the task “A link and a picture for the school fair”](https://lernapps.net/coding/en/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU)
 - For practice: [Web page 5: A link](https://lernapps.net/coding/en/app/#html-5) and [Web page 6: A picture](https://lernapps.net/coding/en/app/#html-6)
 
 **Ali:** The link and the waffle are in place. But the prices get lost in all the text.
@@ -128,7 +128,7 @@ In the programming workshop (a web page of lernapps.net) you write the HTML your
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ To the page flohmarkt.html – The target is in the opening tag after href.
   - ✗ To a page called “Zum Flohmarkt” – “Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else.
-  - ✗ Nowhere, because the address does not start with https – flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that.
+  - ✗ Nowhere, because the address does not start with https – flohmarkt.html is in the same folder. You do not need a whole address for that.
 - Solution: To the page flohmarkt.html
 - Explanation: href in the opening tag says where the link leads. The link text between the tags is what you click.
 - Link: [../?via=tutor#wohin-fuehrt-der-link](../?via=tutor#wohin-fuehrt-der-link)
@@ -138,33 +138,34 @@ In the programming workshop (a web page of lernapps.net) you write the HTML your
 - Task: Which detail does each attribute give?
 - Answer format: match each item on the left with one on the right
 - Solution: href – where a link leads; src – which picture file appears; alt – what the picture shows, as text
-- Explanation: href, src and alt go in the opening tag. The link text stands between the tags.
+- Explanation: href, src and alt are attributes, so they go in the opening tag. The link text is content, not an attribute.
 - The app's hint: The link text is not an attribute. It stands between the opening tag and the closing tag.
 - Link: [../?via=tutor#attribut-bedeutung](../?via=tutor#attribut-bedeutung)
 
 ### Exercise fehler-im-attribut
 
-- Task: The workshop reports a syntax error in Ben's source code. Which line is it in?
+- Task: The workshop reports a syntax error in Ben's source code, a mistake in the rules for writing. Which line is it in?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Line 2 – This line is right. img is a void element and needs no closing tag.
-  - ✗ Line 3 – The closing tag closes the list from line 1. That is right.
-  - ✓ Line 4 – The closing quotation mark is missing after flohmarkt.html.
-- Solution: Line 4
+  - ✗ Line 1 – The opening tag of the list is right.
+  - ✗ Line 2 – The opening tag of img may continue in line 3. img needs no closing tag.
+  - ✗ Line 4 – The closing tag closes the list from line 1. That is right.
+  - ✓ Line 5 – The closing quotation mark is missing after flohmarkt.html.
+- Solution: Line 5
 - Explanation: A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.
 - Link: [../?via=tutor#fehler-im-attribut](../?via=tutor#fehler-im-attribut)
 
 ### Exercise richtiger-link
 
-- Task: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which line does that?
+- Task: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which attempt does that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Line 1 – href goes in the opening tag, the link text in between.
-  - ✗ Line 2 – An attribute never goes in the closing tag. This way the link has no target.
-  - ✗ Line 3 – Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.
-  - ✗ Line 4 – src names the picture file for img. The target of a link is named by href.
-- Solution: Line 1
-- Explanation: The link target is in href in the opening tag, the link text between the tags.
+  - ✓ Attempt 1 – This is how it is built correctly.
+  - ✗ Attempt 2 – An attribute never goes in the closing tag. This way the link has no target.
+  - ✗ Attempt 3 – Target and link text are swapped.
+  - ✗ Attempt 4 – src names the picture file for img. The target of a link is named by href.
+- Solution: Attempt 1
+- Explanation: Only attempt 1 has the target in href in the opening tag and the word “Bücherflohmarkt” to click.
 - Link: [../?via=tutor#richtiger-link](../?via=tutor#richtiger-link)
 
 ### Exercise link-bauen
@@ -172,7 +173,7 @@ In the programming workshop (a web page of lernapps.net) you write the HTML your
 - Task: Put the parts in the right order so that they make a link to the book sale.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. &lt;a, 2. href="flohmarkt.html", 3. >, 4. Bücherflohmarkt, 5. &lt;/a>
-- Explanation: The opening tag with the attribute, then the link text, then the closing tag.
+- Explanation: First the whole opening tag up to its > (a space between &lt;a and href), then the word to click, then the closing tag.
 - The app's hint: The attribute belongs in the opening tag, before its >.
 - Link: [../?via=tutor#link-bauen](../?via=tutor#link-bauen)
 
@@ -181,10 +182,10 @@ In the programming workshop (a web page of lernapps.net) you write the HTML your
 - Task: Lea puts this picture in front of “Waffel 2,50 €”. Which alt texts are good?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ `alt="Eine Waffel"` – Short, and says what can be seen.
-  - ✓ `alt="Waffel in Herzform"` – Says what can be seen, even the shape.
+  - ✓ `alt="A waffle"` – Short, and says what can be seen.
+  - ✓ `alt="Heart-shaped waffle"` – Says what can be seen, even the shape, and is still short.
   - ✗ `alt="waffel.svg"` – The file name is already in src. Nobody learns what the picture shows.
-  - ✗ `alt="Bild"` – The screen reader already says that it is a picture. What it shows is missing.
-- Solution: `alt="Eine Waffel"`; `alt="Waffel in Herzform"`
+  - ✗ `alt="Picture"` – The screen reader already says that it is a picture. What it shows is missing.
+- Solution: `alt="A waffle"`; `alt="Heart-shaped waffle"`
 - Explanation: A good alt text replaces the picture. It briefly describes what can be seen.
 - Link: [../?via=tutor#guter-alternativtext](../?via=tutor#guter-alternativtext)

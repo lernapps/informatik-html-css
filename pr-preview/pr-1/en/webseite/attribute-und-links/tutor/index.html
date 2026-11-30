@@ -51,7 +51,7 @@
 <p><strong>Mia:</strong> Our school fair page says “Bücherflohmarkt” (book sale). Can you click on it and get to the page of the book sale?</p>
 <p><strong>Lea:</strong> And our waffle picture should go in front of the waffle in the list.</p>
 <p><strong>Selin:</strong> The basic structure is done. Now we need attributes.</p>
-<p>Here you learn how to give an HTML element more details with an <strong>attribute</strong>: where a link leads and which picture appears. You already know elements with an opening tag and a closing tag from the basic structure. Guess first:</p>
+<p>Here you learn how an <strong>attribute</strong> gives an HTML element more details: where a link leads, which picture appears. Guess first:</p>
 <ul>
 <li>Exercise <code>wohin-fuehrt-der-link</code> (below)</li>
 </ul>
@@ -60,15 +60,15 @@
 <pre><code class="language-html">&lt;a href=&quot;flohmarkt.html&quot;&gt;Bücherflohmarkt&lt;/a&gt;
 </code></pre>
 <ul>
-<li><strong>attribute</strong>: An extra detail for an HTML element. It goes in the opening tag, never in the closing tag: name, =, value in quotation marks. A space separates several attributes.</li>
+<li><strong>attribute</strong>: An extra detail for an HTML element. It goes in the opening tag (also called start tag), never in the closing tag (end tag): name, =, value in quotation marks.</li>
 </ul>
-<p>The element <strong>a</strong> makes a <strong>link</strong>. <strong>href</strong> names the <strong>link target</strong>: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">structure of a URL</a>). The <strong>link text</strong> is what you click. It should say where you go.</p>
+<p>The element <strong>a</strong> makes a <strong>link</strong>. <strong>href</strong> names the <strong>link target</strong>: flohmarkt.html is a file in the same folder, an address with https:// in front a page somewhere on the internet (more in the topic <a href="https://lernapps.net/apps/map/informatik/c/url-aufbau/">structure of a URL</a> on lernapps.net). The <strong>link text</strong> is what you click.</p>
 <p>Element img with the attributes src and alt, without a closing tag:</p>
 <pre><code class="language-html">&lt;img src=&quot;waffel.svg&quot; alt=&quot;Eine Waffel&quot;&gt;
 </code></pre>
-<p><strong>img</strong> shows a picture. It is a <strong>void element</strong>: only an opening tag, no closing tag. <strong>src</strong> names the picture file. <strong>alt</strong> is the <strong>alt text</strong>: it replaces the picture for everyone who cannot see it, for example when a screen reader reads aloud. It describes what can be seen and is not a title.</p>
+<p><strong>img</strong> shows a picture. It is a <strong>void element</strong>: there is no content between tags, so it has only an opening tag. The picture itself comes from the file that <strong>src</strong> names, here waffel.svg in the same folder. A space separates several attributes. <strong>alt</strong> is the <strong>alt text</strong>: it replaces the picture for everyone who cannot see it, for example when a screen reader (a program that reads the page aloud) reads it. It describes what can be seen.</p>
 <h3>The school fair page with a link and a picture</h3>
-<p>Selin&#39;s version: the browser shows the picture in front of “Waffel 2,50 €” and underlines “Bücherflohmarkt” as a link.:</p>
+<p>Selin&#39;s version with the picture (line 6) and the link (line 13):</p>
 <pre><code class="language-html">&lt;h1&gt;Schulfest der 9b&lt;/h1&gt;
 &lt;p&gt;Samstag, 14 bis 18 Uhr&lt;/p&gt;
 &lt;h2&gt;Unsere Stände&lt;/h2&gt;
@@ -85,7 +85,7 @@
 &lt;/p&gt;
 </code></pre>
 <p><strong>Remember: The workshop rule</strong></p>
-<p>HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them. That way it finds mistakes safely.</p>
+<p>HTML allows simple values without quotation marks (href=flohmarkt.html). The programming workshop always asks for them: with quotation marks you see exactly where a value starts and ends, even if it holds a space as in alt=&quot;A waffle&quot;.</p>
 <h3>Practice</h3>
 <ul>
 <li><p>Exercise <code>attribut-bedeutung</code> (below)</p>
@@ -102,7 +102,7 @@
 <h3>Build it yourself in the workshop</h3>
 <p>In the programming workshop (a web page of lernapps.net) you write the HTML yourself and see the page at once.</p>
 <ul>
-<li><a href="https://lernapps.net/coding/en/app/?c=nVZNb-M2EP0rA57aQrbroC1awTGQxeZQYA8FsosFusmBkkYSYYp0yZGdODBg9Hdk97TYU39Cbvkn_iXFkLb8lSBoTxZMkfPemzdPvBeldY0kkQ4ToQqRCp_XrS7RU08rM_EiEaRIo0jvRYEiFe-UmUBrCnijdAHl06ODQnq42m4TiUAjUnEBvB-kKUDCVOXUOoTSOqAawee1tRpKqZxYJoKkn3QFLl319NUsEAqFu2N7V6gIoW1gMUcFb5WpsA_DPvzeADpPaOCd4p9payYEnrAmmFkH69WXj7IsUa9XDwFpwD0Pf_X9rEqgUQSoDDZwoQmdkaRmhLcUyUmtMQlYus1G5TWBxxpNH84CBI20YAwXmZe0gLlyRXj_o3XEEN48PeY1ulLbupFuQgwGFWM2E1i0DiK9br1fU6P7nZZFATS3QLUylQeyxyLCVG7lMGGtVM4TaOUJFGGThD-3XdiRh9w26CHD0jqE9ephK9XnBOaKapAGpCaIclgHOEN3Zw3CvLaQS2MsC4H7x0dJIgwtPcFUOlk5Oa0jirl1BZc6leQzZBgByWieDVEmdyLNMhFz63TBvqG7KTuHF0QiZui8siZYOremVBW_ExZTMaqH485UUKCD37LRoB6Or81oOr6SjSdZJTD8CTLlYfgrfKjdaDDl5fps_MF4dAhX9PTVFDga1Ge80OrxtQEYaTWO-sFZ8vOPsP77n9FAq27tSpYEw8OV0SBsHk3HHxoY_sLVIMNKGRPBHYvUj1hEInLvRSpEIjKULmP3mJ0E6ObSEZJIP90LjxonZJ1IRatBq9RQ3ctrpYvvht-DaiqRCEnkVNYSK-VdLlKxMwlL3aAuWlN1Q_r81JVYa9rNyUg11TiMl3f5-fXekdei8_b7PWPGDcF4pztAeWiU98pUoJ51eV8sl8kB31NyUpNIxQ_PcXq7xZ052fKEM5GLzd4wBrukeI-3lIQOeVlRAnPpYdHGTADl6Vl6BrHwAfgWEYZj46TFIaNaEnh552HOT7k0kCGPmHmRnVnIWge3HzO69OCt1lChkW3Im8BPtmWAHjPHozL7cB2Cr23LOiDgrcxJ3wGP_JaGNd1UnmIKDttDdZYI5hU0f0ZyhdFAEaeqHcZ8_4P9hEFwlhoyrKUmPAAaG7_BOkGcgiIfcpLN4KOsXPwU5RTkkS9qh6VIxWHKvOD8TcgHyF2Ij2S0Oh90fn100LUIX6Qj_F0wbknUcobb7OPzAoMXDnyJ1Ebt4-B4Tnx0AXrwHUtZSJ9wPLM_GmlgolU-oRRM6179mMUP7mKufM4jMJKwXn0bh4vCaCDHR33jbI9Vo83vbAs5V0vBGn336neisuGrRXPcqyW7WsfKyP86JqGj_3NMArujGblZ8i3HWp3ZW5F-2k6uSEQYlqm4SYQn6UikptWa_24UeZHe8z70_PjpJhF5jfmEn4W_MyRve3YiElHYpjeV3hMfUysT3t5yU2aXYbFJqoErrtV7Lze3n_PQpwIb-IiOOF0vTPn0WLvWVH6BiluahnTe5PJ69e1acHZtn3cNvjB76Rb6tAlrO0XD2R2-r8HZ56FlvDaTukV-8a_WkiRlDXCv_atFudGBZ_x0sIu5fxrRoYdLjQ0aSuHSA9tswmuXpmDmfTjw_6l_N3MXK50aeVsQJMysKgC3tTgDpAdjIdfWbxj34dD4xwY-LLbn5JtEzBTORRoHOxGZzMNduXW6M_BAmXiNV5Mep0Mv934wx8yzcwddO3qtKeKtfrBl8exONK9sXiZCywx3AP5s3dNjvn-TXa--XHQ2YPFYab9ePWwrv5H54QVvvXrodvgggY5bPovlcvkv">Open the task “A link and a picture for the school fair”</a></li>
+<li><a href="https://lernapps.net/coding/en/app/?c=nVbNbhs3EH6VwZzsYiVVRlu0C1mAgxiFgR4KOEGAxD5wd0dLYrmkSs5a_oEAoc_h5BTk1EfwzW-iJynIlVY_VmC0F3shcjjzzXzfRz7gxLpaMKbDBFWBKfpcNnpCnntamcpjgqxYE6YPWBCm-IcyFTSmgDdKFzB5fnJQCA-X6zBMkAymeAYhHoQpQMBU5dw4gol1wJLA59JaDROhHM4TZOGrLsG5K5-_mnuCQtHm2N4lKSZoarifkYK3ypTUh2EfLgwUZICcZzLwhwr_po2pGCpb1xyLi6XOxGRCuu9vSqgVQ0E1nGkmZwSrG6ZbhuXiy7kyBB_izuXisQ8nfbioQRPfh9PPMi_4HmbKFfHcD9bFqDfPT7kkN9FW1sJVvFw8AqlQjangvnHQFt-t9yXXut91qiiAZxZYKlN6YLvfIpiKkuBIMSgPysDv5GphjiP8d5K67m4hLC2FrauzJsp5Bq08g2KqE5gplnFFaIYV9scd7J_hSMQDNR23bTAxQAvPMBVOlE5MZRJ_m1lXhANetuEzHGXWVuCFpmPIKLc1eRAtNVbFRXD7rZknOLNOF4EVfDcNvAgLmOANOa-siYTNrZmoMuyJiymO5HDcUQYKcvBbNhrI4fjKjKbjS1F7FmUCw58gUx6Gv8J76UaDaViWJ-P3xpMjuOTnr6ag0UCehIVGj68MwEircdscOEl-_hGWf_8zGmjVrV2KCcNwd2U0iMGj6fh9DcNfQjbIqFTGtMXtN6zf1oIJ5t5jiphgRsJlgT1m0wJyM-GYGNNPD-hJU8XWYYqNBq1Sw7KXS6WLo-ExqLrEBAWzU1nDoVPe5Zjihiqh1TXpojFlJ8GL-pCeJiT1lp5Gqi7HUUre5adXW0deYcftbXq2AZF6LyMCtWvlvTJloPgB1vZxPk928L4EJzQHB9kQ-RC6t2sEmRNNLltIZ6tToiLW_vDusCscAmeICt9KanVSK65OaYdV9l1Q5l5IHUm-X_65B2-1hpKMaKLNRDCimUROtVbjSZntOh2Bl7YJoAnoVuSs78CaTf3WdGJ8WVMk1lZVJwkGOJjiD3igv4pa3rR1KumoNe0_A40odjd2NiMpNNNOoe28V7VWRFNQ7KM9Bg74VT_pll9WOQWBXWH70jpUJ7no0HEyIWshfBLMLLSyFgYqrfKKUzCNe9XuPZNkuJ8pn0syMBKwXHwbx4tyNBDjPYjB_dqsMJOC4c42kIdsKVij71511WjvGfGMtnKJLtfhzmwLRTqaYIq7tvsdK1jdenGY3a02EuOImUw_UM7AR0V61QVVb-QUEqXx7-nVXrp9m1hfKuvpS3FD67tiJMZ9uAhMEK4kXt9ve4J7Jdl-W8R_FVpE_j-FFmHsqex6Hh4_1urM3mL6aa19TDDKbYrXCXoWjjE1jdbh51qxx_QhxJEPn5-uE8wl5VX4Rn9nWNz2bIUJFrbuTYX3HI6RysTda2zKbGbUTe0y5Oq9C1dkEOlppG8wwg_kOLT7zEyen6RrTOnvSQWmp9HWV4a-XHy7wmB76-8N78_M1py2p2enZILpx4s5qvs0Mjms3QjdUNj4V2NZsLIGwkT9q0nDoCPO9s4J4g7z00SOPJxrqslwCucegvqqsHZuioC8Dzu28FLWK3a1mV7qe50QBNxYVQCtcykGKTwYC7m2foW4fb9t_GBf17vJtgR-neCNohmmrd8lmIk8PqEbpzsCD5RpX_eq6gUN9HLvBzPKfGDuoBtHrzFF-9gfrFEcjCTzSvA8QS0y2hTwsXHPT_n2E3i5-HLW0SA0L3TaLxeP68xvRL77MlwuHrsIH1ug25DPOJ_P_wU">Open the task “A link and a picture for the school fair”</a></li>
 <li>For practice: <a href="https://lernapps.net/coding/en/app/#html-5">Web page 5: A link</a> and <a href="https://lernapps.net/coding/en/app/#html-6">Web page 6: A picture</a></li>
 </ul>
 <p><strong>Ali:</strong> The link and the waffle are in place. But the prices get lost in all the text.</p>
@@ -114,7 +114,7 @@
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
 <li>✓ To the page flohmarkt.html – The target is in the opening tag after href.</li>
 <li>✗ To a page called “Zum Flohmarkt” – “Zum Flohmarkt” is the link text, the thing you click. Where you go is written somewhere else.</li>
-<li>✗ Nowhere, because the address does not start with https – flohmarkt.html is a file in the same folder as this page. You do not need a whole address for that.</li>
+<li>✗ Nowhere, because the address does not start with https – flohmarkt.html is in the same folder. You do not need a whole address for that.</li>
 </ul>
 </li>
 <li>Solution: To the page flohmarkt.html</li>
@@ -126,37 +126,38 @@
 <li>Task: Which detail does each attribute give?</li>
 <li>Answer format: match each item on the left with one on the right</li>
 <li>Solution: href – where a link leads; src – which picture file appears; alt – what the picture shows, as text</li>
-<li>Explanation: href, src and alt go in the opening tag. The link text stands between the tags.</li>
+<li>Explanation: href, src and alt are attributes, so they go in the opening tag. The link text is content, not an attribute.</li>
 <li>The app&#39;s hint: The link text is not an attribute. It stands between the opening tag and the closing tag.</li>
 <li>Link: <a href="../?via=tutor#attribut-bedeutung">../?via=tutor#attribut-bedeutung</a></li>
 </ul>
 <h3>Exercise fehler-im-attribut</h3>
 <ul>
-<li>Task: The workshop reports a syntax error in Ben&#39;s source code. Which line is it in?</li>
+<li>Task: The workshop reports a syntax error in Ben&#39;s source code, a mistake in the rules for writing. Which line is it in?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✗ Line 2 – This line is right. img is a void element and needs no closing tag.</li>
-<li>✗ Line 3 – The closing tag closes the list from line 1. That is right.</li>
-<li>✓ Line 4 – The closing quotation mark is missing after flohmarkt.html.</li>
+<li>✗ Line 1 – The opening tag of the list is right.</li>
+<li>✗ Line 2 – The opening tag of img may continue in line 3. img needs no closing tag.</li>
+<li>✗ Line 4 – The closing tag closes the list from line 1. That is right.</li>
+<li>✓ Line 5 – The closing quotation mark is missing after flohmarkt.html.</li>
 </ul>
 </li>
-<li>Solution: Line 4</li>
+<li>Solution: Line 5</li>
 <li>Explanation: A value stands between two quotation marks. If the second one is missing, the program does not know where it ends.</li>
 <li>Link: <a href="../?via=tutor#fehler-im-attribut">../?via=tutor#fehler-im-attribut</a></li>
 </ul>
 <h3>Exercise richtiger-link</h3>
 <ul>
-<li>Task: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which line does that?</li>
+<li>Task: Mia wants the word “Bücherflohmarkt” to lead to the page flohmarkt.html. Which attempt does that?</li>
 <li>Answer format: choose one answer</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ Line 1 – href goes in the opening tag, the link text in between.</li>
-<li>✗ Line 2 – An attribute never goes in the closing tag. This way the link has no target.</li>
-<li>✗ Line 3 – Target and link text are swapped. You click on “flohmarkt.html” and get to a page that does not exist.</li>
-<li>✗ Line 4 – src names the picture file for img. The target of a link is named by href.</li>
+<li>✓ Attempt 1 – This is how it is built correctly.</li>
+<li>✗ Attempt 2 – An attribute never goes in the closing tag. This way the link has no target.</li>
+<li>✗ Attempt 3 – Target and link text are swapped.</li>
+<li>✗ Attempt 4 – src names the picture file for img. The target of a link is named by href.</li>
 </ul>
 </li>
-<li>Solution: Line 1</li>
-<li>Explanation: The link target is in href in the opening tag, the link text between the tags.</li>
+<li>Solution: Attempt 1</li>
+<li>Explanation: Only attempt 1 has the target in href in the opening tag and the word “Bücherflohmarkt” to click.</li>
 <li>Link: <a href="../?via=tutor#richtiger-link">../?via=tutor#richtiger-link</a></li>
 </ul>
 <h3>Exercise link-bauen</h3>
@@ -164,7 +165,7 @@
 <li>Task: Put the parts in the right order so that they make a link to the book sale.</li>
 <li>Answer format: put the items in the right order (the app shows them shuffled)</li>
 <li>Solution: 1. &lt;a, 2. href=&quot;flohmarkt.html&quot;, 3. &gt;, 4. Bücherflohmarkt, 5. &lt;/a&gt;</li>
-<li>Explanation: The opening tag with the attribute, then the link text, then the closing tag.</li>
+<li>Explanation: First the whole opening tag up to its &gt; (a space between &lt;a and href), then the word to click, then the closing tag.</li>
 <li>The app&#39;s hint: The attribute belongs in the opening tag, before its &gt;.</li>
 <li>Link: <a href="../?via=tutor#link-bauen">../?via=tutor#link-bauen</a></li>
 </ul>
@@ -173,13 +174,13 @@
 <li>Task: Lea puts this picture in front of “Waffel 2,50 €”. Which alt texts are good?</li>
 <li>Answer format: choose all right answers</li>
 <li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
-<li>✓ <code>alt=&quot;Eine Waffel&quot;</code> – Short, and says what can be seen.</li>
-<li>✓ <code>alt=&quot;Waffel in Herzform&quot;</code> – Says what can be seen, even the shape.</li>
+<li>✓ <code>alt=&quot;A waffle&quot;</code> – Short, and says what can be seen.</li>
+<li>✓ <code>alt=&quot;Heart-shaped waffle&quot;</code> – Says what can be seen, even the shape, and is still short.</li>
 <li>✗ <code>alt=&quot;waffel.svg&quot;</code> – The file name is already in src. Nobody learns what the picture shows.</li>
-<li>✗ <code>alt=&quot;Bild&quot;</code> – The screen reader already says that it is a picture. What it shows is missing.</li>
+<li>✗ <code>alt=&quot;Picture&quot;</code> – The screen reader already says that it is a picture. What it shows is missing.</li>
 </ul>
 </li>
-<li>Solution: <code>alt=&quot;Eine Waffel&quot;</code>; <code>alt=&quot;Waffel in Herzform&quot;</code></li>
+<li>Solution: <code>alt=&quot;A waffle&quot;</code>; <code>alt=&quot;Heart-shaped waffle&quot;</code></li>
 <li>Explanation: A good alt text replaces the picture. It briefly describes what can be seen.</li>
 <li>Link: <a href="../?via=tutor#guter-alternativtext">../?via=tutor#guter-alternativtext</a></li>
 </ul>
